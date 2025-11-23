@@ -1,0 +1,56 @@
+# Audit d'Architecture : Souveraineté du Poste de Travail
+
+Ce dépôt contient le code source **Typst** du rapport d'audit évaluant la dépendance aux éditeurs propriétaires (notamment Microsoft) et analysant les alternatives souveraines pour le poste bureautique.
+
+## Objectifs du rapport
+
+1. **Cartographier** la dépendance technologique actuelle dans la gestion d'un parc bureautique Windows.
+1. **Définir** un Indicateur de Résilience Numérique (IRN).
+1. **Comparer** les briques logicielles (OS, Office, Collab) selon l'IRN.
+1. **Proposer** des scénarios d'architecture alternatifs.
+
+## Prérequis techniques
+
+Pour compiler ce rapport, vous devez avoir installé [Typst](https://github.com/typst/typst).
+
+```bash
+# Installation (via Cargo)
+cargo install typst-cli
+```
+
+## Structure du projet
+
+- `main.typ` : Point d'entrée du document (structure globale).
+- `conf.typ` : Configuration du template (styles, polices, macros).
+- `chapters/` : Contenu rédactionnel découpé par section.
+  - 00-cover-page.typ
+  - 01-contexte.typ
+  - 02-methodologie.typ
+  - 03-comparatifs.typ
+  - ...
+- `assets/` : Images, graphiques et schémas d'architecture.
+- `data/` : Données brutes pour les tableaux comparatifs (si externalisées en CSV/JSON).
+
+## Utilisation
+
+### Générer le PDF
+
+Pour compiler le rapport en un fichier PDF unique :
+
+```bash
+typst compile main.typ rapport_audit.pdf
+```
+
+### Mode "Watch" (Développement)
+
+Pour recompiler automatiquement à chaque modification de fichier :
+
+```bash
+typst watch main.typ
+```
+
+## Licence
+
+Ce projet est mis à disposition selon les termes de la **Licence Creative Commons Attribution - Partage dans les Mêmes Conditions 4.0 International (CC BY-SA 4.0)**.
+
+[![Licence CC BY-SA 4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/deed.fr)

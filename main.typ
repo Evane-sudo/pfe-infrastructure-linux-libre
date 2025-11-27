@@ -12,7 +12,7 @@
 
 // --- Inclusion des chapitres ---
 
-// #include "chapters/01-contexte.typ"
+#include "chapters/02-context.typ"
 #include "chapters/03-methodology.typ"
 #include "chapters/04-state-of-play.typ"
 #include "chapters/05-compare.typ"

@@ -9,15 +9,6 @@ Ce dépôt contient le code source **Typst** du rapport d'audit évaluant la dé
 1. **Comparer** les briques logicielles (OS, Office, Collab) selon l'IRN.
 1. **Proposer** des scénarios d'architecture alternatifs.
 
-## Prérequis techniques
-
-Pour compiler ce rapport, vous devez avoir installé [Typst](https://github.com/typst/typst).
-
-```bash
-# Installation (via Cargo)
-cargo install typst-cli
-```
-
 ## Structure du projet
 
 - `main.typ` : Point d'entrée du document (structure globale).
@@ -33,6 +24,15 @@ cargo install typst-cli
 
 ## Utilisation
 
+### Prérequis techniques
+
+Pour compiler ce rapport, vous devez avoir installé [Typst](https://github.com/typst/typst).
+
+```bash
+# Installation (via Cargo)
+cargo install typst-cli
+```
+
 ### Générer le PDF
 
 Pour compiler le rapport en un fichier PDF unique :
@@ -47,6 +47,34 @@ Pour recompiler automatiquement à chaque modification de fichier :
 
 ```bash
 typst watch main.typ
+```
+
+### Avec Nix
+
+Ce dépôt est compatible avec [Nix](https://nixos.org/).
+
+Pour compiler le rapport (un lien symbolique `result` pointant vers le document produit est placé
+dans le dossier courant) :
+
+```sh
+nix build
+```
+
+Pour lancer le mode watch de Typst :
+
+```sh
+nix run
+```
+
+Un environnement de développement est aussi mis à disposition. Il met dans le `PATH` le binaire
+`typst`, ainsi qu'un script de commodité `typst-watch`, équivalent à `nix run`, qui permet
+d'exécuter `typst watch` avec les bons paramètres (notamment les variables d'environnement vers les
+polices d'écritures).
+
+Pour entrer dans l'environnement de développement :
+
+```sh
+nix develop
 ```
 
 ## Licence

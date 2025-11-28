@@ -1,1 +1,3 @@
 *.pdf
+# produced by `nix build`:
+result

@@ -1,0 +1,10 @@
+compilation:
+  stage: build
+  image: nixos/nix
+  script:
+    - nix --extra-experimental-features 'nix-command flakes' build
+    # copy the symlinked PDF to the current directory
+    - cp result result.pdf
+  artifacts:
+    paths:
+      - result.pdf

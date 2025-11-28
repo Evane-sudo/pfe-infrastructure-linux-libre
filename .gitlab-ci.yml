@@ -1,5 +1,9 @@
+flake-check:
+  image: nixos/nix
+  script:
+    - nix --extra-experimental-features 'nix-command flakes' flake check
+
 compilation:
-  stage: build
   image: nixos/nix
   script:
     - nix --extra-experimental-features 'nix-command flakes' build

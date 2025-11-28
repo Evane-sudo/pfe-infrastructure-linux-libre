@@ -6,6 +6,10 @@
       url = "github:loqusion/typix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    treefmt = {
+      url = "github:numtide/treefmt-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -14,6 +18,7 @@
       nixpkgs,
       flake-utils,
       typix,
+      treefmt,
     }:
     let
       forAllSystems =
@@ -23,6 +28,24 @@
         );
 
       typstWatch = forAllSystems (pkgs: typix.lib.${pkgs.system}.watchTypstProject { });
+
+      treefmtEval = forAllSystems (
+        pkgs:
+        treefmt.lib.evalModule pkgs {
+          # treefmt configuration
+          programs = {
+            nixfmt.enable = true;
+            # in our case, prettier is only used to format markdown files
+            prettier.enable = true;
+            # in our case, texfmt is only used to format bibliography files
+            texfmt.enable = true;
+            typstyle.enable = true;
+          };
+          # disable long line wrapping in texfmt to avoid awkward formatting of long URLs
+          # (https://github.com/WGUNDERWOOD/tex-fmt#:~:text=%2D%2Dnowrap)
+          settings.formatter.texfmt.options = [ "--nowrap" ];
+        }
+      );
     in
     {
       packages = forAllSystems (
@@ -56,12 +79,22 @@
         };
       });
 
+      formatter = forAllSystems (pkgs: treefmtEval.${pkgs.system}.config.build.wrapper);
+
+      checks = forAllSystems (pkgs: {
+        formatting = treefmtEval.${pkgs.system}.config.build.check self;
+      });
+
       devShells = forAllSystems (pkgs: {
         default = typix.lib.${pkgs.system}.devShell {
           packages = [
             # a script named `typst-watch` that wraps the typst binary with the appropriate options
             typstWatch.${pkgs.system}
-          ];
+            # a script named `treefmt` that wraps the treefmt binary with the appropriate options
+            treefmtEval.${pkgs.system}.config.build.wrapper
+          ]
+          # the packages for the different formatters invoked by the `treefmt` wrapper
+          ++ (builtins.attrValues treefmtEval.${pkgs.system}.config.build.programs);
         };
       });
     };

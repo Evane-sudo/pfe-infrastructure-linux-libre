@@ -66,10 +66,17 @@ Pour lancer le mode watch de Typst :
 nix run
 ```
 
+Pour formater le code source :
+
+```sh
+nix fmt
+```
+
 Un environnement de développement est aussi mis à disposition. Il met dans le `PATH` le binaire
 `typst`, ainsi qu'un script de commodité `typst-watch`, équivalent à `nix run`, qui permet
 d'exécuter `typst watch` avec les bons paramètres (notamment les variables d'environnement vers les
-polices d'écritures).
+polices d'écritures). Un autre script de commodité `treefmt`, équivalent à `nix fmt`, est aussi
+présent pour formater le code (à utiliser à la racine du projet, sans arguments).
 
 Pour entrer dans l'environnement de développement :
 

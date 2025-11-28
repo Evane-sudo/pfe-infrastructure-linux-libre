@@ -1,4 +1,4 @@
-#import "../conf.typ" : *
+#import "../conf.typ": *
 
 = État des lieux de l'architecture Poste de Travail
 

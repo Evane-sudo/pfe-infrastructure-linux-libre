@@ -21,9 +21,7 @@ La nature de la licence détermine le niveau de contrôle réel sur l'outil (les
     fill: (_, row) => if calc.odd(row) { luma(240) } else { white },
     align: (col, row) => if col == 0 { left + horizon } else { left + top },
     stroke: none,
-    table.header(
-      [*Type*], [*Caractéristiques*], [*Impact Souveraineté*]
-    ),
+    table.header([*Type*], [*Caractéristiques*], [*Impact Souveraineté*]),
     [*Propriétaire*],
     [Code fermé ("Boîte noire"), interdiction de modification, droit d'usage révocable.],
     [#text(fill: red)[*Dépendance totale*]. Audit de sécurité impossible par un tiers de confiance.],
@@ -36,7 +34,7 @@ La nature de la licence détermine le niveau de contrôle réel sur l'outil (les
     [Modèle éthique et juridique. Liberté d'utiliser, étudier, modifier et redistribuer (GPL, MIT, etc.).],
     [#text(fill: green)[*Maîtrise totale*]. Garantie de pérennité (fork possible) et d'indépendance.],
   ),
-  caption: [Comparaison des modèles de distribution logicielle]
+  caption: [Comparaison des modèles de distribution logicielle],
 )
 
 === Souveraineté Numérique vs Autonomie Stratégique
@@ -65,11 +63,18 @@ Cet indicateur permet d'objectiver le choix des briques logicielles selon six pi
 
     // Header
     table.header(
-      [*Pilier*], [*Critique (1/5)* \ _Risque Bloquant_], [*Mitigé (3/5)* \ _Risque Accepté_], [*Souverain (5/5)* \ _Cible_]
+      [*Pilier*],
+      [*Critique (1/5)* \ _Risque Bloquant_],
+      [*Mitigé (3/5)* \ _Risque Accepté_],
+      [*Souverain (5/5)* \ _Cible_],
     ),
 
     // Row 1: Souveraineté
-    table.cell(rowspan: 1, fill: luma(245), [*Maîtrise des données & Juridiction*]),
+    table.cell(
+      rowspan: 1,
+      fill: luma(245),
+      [*Maîtrise des données & Juridiction*],
+    ),
     [#critical \ Soumis Cloud Act/FISA. Hébergement hors UE. Pas de chiffrement côté client.],
     [#medium \ Hébergement UE via opérateur non souverain (Azure/AWS). Chiffrement partiel.],
     [#sovereign \ Solution UE/FR. Compatible SecNumCloud. Isolation juridique.],
@@ -104,6 +109,6 @@ Cet indicateur permet d'objectiver le choix des briques logicielles selon six pi
     [#medium \ Communauté active. Releases régulières. Financement partiel/non-divers.],
     [#sovereign \ Large communauté. Financements divers. Éco-conçu/rétro-compatible],
   ),
-  caption: [Grille d'évaluation de l'Indice de Résilience Numérique]
+  caption: [Grille d'évaluation de l'Indice de Résilience Numérique],
 )
 

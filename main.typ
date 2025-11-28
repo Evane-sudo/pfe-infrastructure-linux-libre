@@ -5,7 +5,14 @@
 #show: project.with(
   title: "Audit de souveraineté : Poste de Travail",
   subtitle: "Analyse de dépendance et scénarios de migration autour du poste bureautique Linux",
-  authors: ("Luca Soler", "Antoine Grenouillet", "Matteo Demichele", "Naël Michot", "Alexis Lulin", "Evane Lipou"),
+  authors: (
+    "Luca Soler",
+    "Antoine Grenouillet",
+    "Matteo Demichele",
+    "Naël Michot",
+    "Alexis Lulin",
+    "Evane Lipou",
+  ),
   version: "1.0",
   date: "24 Novembre 2025",
 )

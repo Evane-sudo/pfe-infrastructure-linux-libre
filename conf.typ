@@ -12,7 +12,7 @@
   authors: (),
   version: "1.0",
   date: none,
-  body
+  body,
 ) = {
   // 1. Configuration des métadonnées PDF
   set document(author: authors, title: title)
@@ -27,12 +27,11 @@
         set text(size: 9pt, fill: secondary-color)
         grid(
           columns: (1fr, 1fr),
-          align(left)[#title],
-          align(right)[#date | v#version]
+          align(left)[#title], align(right)[#date | v#version],
         )
         line(length: 100%, stroke: 0.5pt + gray)
       }
-    }
+    },
   )
 
   // 3. Configuration du texte
@@ -60,7 +59,13 @@
   // --- Page de Garde ---
   align(center)[
     #v(3em)
-    #rect(width: 100%, stroke: none, fill: primary-color.lighten(90%), inset: 2em, radius: 5pt)[
+    #rect(
+      width: 100%,
+      stroke: none,
+      fill: primary-color.lighten(90%),
+      inset: 2em,
+      radius: 5pt,
+    )[
       #text(size: 24pt, weight: "bold", fill: primary-color)[#title]
       #v(1em)
       #text(size: 16pt, style: "italic", fill: secondary-color)[#subtitle]
@@ -94,7 +99,12 @@
 
 // Macros utilitaires pour le rapport
 #let note(content) = {
-  block(fill: luma(240), stroke: (left: 2pt + primary-color), inset: 1em, radius: 2pt)[
+  block(
+    fill: luma(240),
+    stroke: (left: 2pt + primary-color),
+    inset: 1em,
+    radius: 2pt,
+  )[
     *Note :* #content
   ]
 }
@@ -108,7 +118,7 @@
   fill: color,
   outset: 3pt,
   radius: 2pt,
-  text(weight: "bold", fill: text-color, size: 0.8em)[#score]
+  text(weight: "bold", fill: text-color, size: 0.8em)[#score],
 )
 
 #let critical = score-badge("1/5", rgb("#e74c3c")) // Rouge

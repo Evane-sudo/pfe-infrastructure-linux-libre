@@ -124,3 +124,94 @@
 #let critical = score-badge("1/5", rgb("#e74c3c")) // Rouge
 #let medium = score-badge("3/5", rgb("#f39c12"))   // Orange
 #let sovereign = score-badge("5/5", rgb("#27ae60")) // Vert
+
+// Définition de fonctions helper pour le style et le calcul de score
+#let score-badge(val) = {
+  let color = if val < 2.5 { rgb("#d32f2f") } else if val < 4.0 {
+    rgb("#f57c00")
+  } else { rgb("#388e3c") }
+  box(
+    fill: color.lighten(90%),
+    stroke: 1pt + color,
+    inset: (x: 6pt, y: 3pt),
+    radius: 4pt,
+    baseline: 20%,
+  )[
+    #text(fill: color, weight: "bold")[IASSN : #val / 5]
+  ]
+}
+
+#let fact-sheet(name, origin, license, cost, iassn-score, details, analysis) = {
+  block(
+    fill: luma(250),
+    stroke: (left: 4pt + luma(100)),
+    inset: 12pt,
+    width: 100%,
+    below: 2em,
+    [
+      #grid(
+        columns: (1fr, auto),
+        align: (left, right),
+        [#text(fill: primary-color, weight: "bold", size: 12pt)[#name]],
+        score-badge(iassn-score),
+      )
+
+      #v(0.5em)
+      *Origine :* #origin \
+      *Licence :* #license \
+      *Modèle Économique :* #cost
+
+      #line(length: 100%, stroke: 0.5pt + luma(200))
+
+      *Analyse IASSN :*
+      #details
+
+      #v(0.5em)
+      #text(style: "italic")[#analysis]
+    ],
+  )
+}
+
+#import "@preview/echarm:0.3.1"
+
+#let radar_solutions(titre: "Comparatifs des solutions", produits: ()) = {
+  // Définition fixe des axes
+  let axes_fixes = (
+    (name: "Maîtrise Données\n& Juridiction", max: 5),
+    (name: "Gouvernance", max: 5),
+    (name: "Licence & Ouverture", max: 5),
+    (name: "Interopérabilité", max: 5),
+    (name: "Coût & Support", max: 5),
+    (name: "Pérennité & Sobriété", max: 5),
+  )
+
+  echarm.render(width: 100%, height: 100%, options: (
+    title: (
+      text: titre,
+      left: "center",
+      textStyle: (fontSize: 18, fontWeight: "bold"),
+    ),
+    legend: (
+      top: "10%",
+      data: produits.map(p => p.name),
+    ),
+    radar: (
+      indicator: axes_fixes,
+      shape: "circle",
+      radius: "60%",
+      splitArea: ("show": false),
+    ),
+    series: (
+      (
+        type: "radar",
+        symbol: "none",
+        data: produits.map(p => (
+          name: p.name,
+          value: p.value,
+          itemStyle: (color: p.color),
+          areaStyle: (opacity: 0.2, color: p.color),
+        )),
+      ),
+    ),
+  ))
+}

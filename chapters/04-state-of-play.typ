@@ -53,11 +53,11 @@ L'étude se concentrera sur les composants logiciels en interaction directe avec
 
 Les couches d'infrastructure basse et de gestion des identités ne font pas partie de cette étude comparative. Ainsi, l'annuaire d'entreprise (*Identity Access Management* - IAM, AD/Entra ID), les services réseaux (DNS, DHCP) et la gestion des certificats (PKI) sont considérés comme des prérequis existants auxquels la nouvelle solution devra s'interfacer.
 
-== Évaluation IASSN et Conclusion
+== Évaluation et Conclusion
 
-L’application de notre grille d’Indice d’Autonomie Stratégique et de Souveraineté Numérique (IASSN) aux briques déployées révèle un score de souveraineté globalement *critique*.
+L’application de notre grille d'évaluation, ainsi que l'application de l’Indice d’Autonomie Stratégique (IAS) aux briques déployées révèle un score de souveraineté globalement *critique*.
 
-Malgré la persistance de briques locales (ADDS, SCCM), la bascule vers le *Cloud First* opère un transfert de maîtrise significatif vers l'éditeur américain, concernant à la fois les identités, les données et les clés de chiffrement.
+Malgré la persistance de briques locales (ADDS, SCCM), la bascule vers le *Cloud First* opère un transfert de maîtrise significatif vers l'éditeur américain Microsoft, concernant à la fois les identités, les données et les clés de chiffrement.
 
 La dépendance identifiée est double :
 

@@ -6,11 +6,11 @@ Dans le cadre de la transition des postes de travail vers un écosystème Linux,
 
 Cette section évalue trois solutions majeures du marché : *Ansible*, *Puppet* et *Rudder*, à l'aune de l'Indice d'Autonomie Stratégique.
 
-La grille d'évaluation complète est accessible ici @grille_eval_ias_outil_conf_poste.
+La grille d'évaluation complétée est accessible ici @grille_eval_ias_outil_conf_poste.
 
 === Ansible
 
-Ansible est la solution la plus répandue pour l'automatisation. Elle fonctionne sans agent (via SSH).
+Ansible est une solution libre sans-agent pour l'automatisation de la configuration d'ordinateurs.
 
 #fact-sheet(
   "Ansible (Red Hat / IBM)",
@@ -92,7 +92,11 @@ L'analyse des différentes solutions de configuration du poste de travail met en
   caption: [Comparatif synthétique des scores IASSN],
 )
 
-*Recommandation :* Pour un Opérateur d'Importance Vitale, l'usage d'*Ansible* reste pertinent pour l'orchestration et la configuration d'un parc informatique grâce à sa standardisation. Cependant, en terme de *Maintien en Condition de Sécurité (MCS)*, *Rudder* semble également pertinent, son interface graphique pourrait être particulièrement adaptée pour des équipes ops peu enclines à de l'infrastructure as code (IaC). C'est une piste à étudier, en faisant attention à la tarification par noeud qui pourrait freiner ce choix.
+*Recommandation :*
+L'analyse croisée des solutions d’orchestration révèle l’absence de leader hégémonique sur l'ensemble des piliers de l'Indice d’Autonomie Stratégique. Le choix final de la brique dépendra donc d’un arbitrage entre maturité technologique et impératifs de souveraineté.
+Ansible s’impose comme le choix de la standardisation opérationnelle. Son architecture sans agent et l'omniprésence de ses compétences sur le marché facilitent une intégration rapide et garantissent une excellente interopérabilité. Toutefois, sa gouvernance centralisée aux États-Unis impose une acceptation du risque lié aux législations extraterritoriales.
+À l’inverse, Rudder se distingue par son adéquation aux enjeux de Maintien en Condition de Sécurité (MCS). En tant que solution française, elle offre les meilleures garanties en matière de souveraineté juridique. Son interface graphique constitue un levier d'adoption pertinent pour les équipes moins familières avec l'approche "Infrastructure as Code", bien que son modèle de tarification par nœud doive être mis en perspective avec les volumes du parc à gérer.
+Enfin, pour les infrastructures privilégiant une autonomie totale vis-à-vis des éditeurs commerciaux, OpenVox représente une alternative résiliente. En tant que fork libre, il permet de pérenniser les environnements basés sur Puppet tout en s'affranchissant des risques de fermeture de l'écosystème.
 
 #radar_solutions(
   titre: "Comparatif des solutions de configuration des postes",

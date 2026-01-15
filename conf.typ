@@ -232,10 +232,22 @@
 
 #import "@preview/echarm:0.3.1"
 
-#let radar_solutions(titre: "Comparatifs des solutions", produits: ()) = {
-  // Définition fixe des axes
+#let radar_solutions(
+  titre: "Comparatif des solutions",
+  produits: (),
+  label: none,
+) = {
   let axes_fixes = (
-    (name: "Maîtrise Données\n& Juridiction", max: 5),
+    (
+      name: "Maîtrise Données\n& Juridiction",
+      max: 5,
+      axisLabel: (
+        "show": true,
+        fontSize: 10,
+        color: "#333333",
+        showMaxLabel: true,
+      ),
+    ),
     (name: "Gouvernance", max: 5),
     (name: "Licence & Ouverture", max: 5),
     (name: "Interopérabilité", max: 5),
@@ -243,33 +255,35 @@
     (name: "Pérennité & Sobriété", max: 5),
   )
 
-  echarm.render(width: 100%, height: 100%, options: (
-    title: (
-      text: titre,
-      left: "center",
-      textStyle: (fontSize: 18, fontWeight: "bold"),
-    ),
-    legend: (
-      top: "10%",
-      data: produits.map(p => p.name),
-    ),
-    radar: (
-      indicator: axes_fixes,
-      shape: "circle",
-      radius: "60%",
-      splitArea: ("show": false),
-    ),
-    series: (
-      (
-        type: "radar",
-        symbol: "none",
-        data: produits.map(p => (
-          name: p.name,
-          value: p.value,
-          itemStyle: (color: p.color),
-          areaStyle: (opacity: 0.2, color: p.color),
-        )),
-      ),
-    ),
-  ))
+  (
+    figure(
+      echarm.render(width: 100%, height: 400pt, options: (
+        legend: (
+          top: "0%",
+          data: produits.map(p => p.name),
+        ),
+        radar: (
+          indicator: axes_fixes,
+          shape: "circle",
+          radius: "60%",
+          splitNumber: 5,
+          splitArea: ("show": false),
+        ),
+        series: (
+          (
+            type: "radar",
+            symbol: "none",
+            data: produits.map(p => (
+              name: p.name,
+              value: p.value,
+              itemStyle: (color: p.color),
+              areaStyle: (opacity: 0.2, color: p.color),
+            )),
+          )
+        ),
+      )),
+      caption: titre,
+    )
+      + label
+  )
 }

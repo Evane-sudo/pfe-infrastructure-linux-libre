@@ -8,7 +8,7 @@ Cette section détaille le cadre théorique et les métriques utilisées pour é
 
 == Définition des notions clés
 
-La précision terminologique est critique dans un contexte où le terme "souveraineté" est de plus en plus souvent utilisé comme un argument marketing ("sovereign washing" @tuta).
+La précision terminologique est critique dans un contexte où le terme "souveraineté" est de plus en plus souvent utilisé comme un argument marketing, du "sovereign washing" @tuta.
 
 === Logiciel Libre, Open Source et Propriétaire
 
@@ -24,15 +24,15 @@ Chaque logiciel est publié accompagné d'une licence, la nature de la licence d
     table.header([*Type*], [*Caractéristiques*], [*Impact*]),
     [*Propriétaire*],
     [Code fermé ("Boîte noire"), interdiction de modification, droit d'usage révocable.],
-    [#text(fill: red)[*Dépendance totale*]. Audit de sécurité impossible par un tiers de confiance.],
+    [#text(fill: red)[*Dépendance totale*]. \ Audit de sécurité impossible par un tiers de confiance.],
 
     [*Open Source*],
     [Modèle de développement. Code visible, souvent pragmatique, mais parfois restrictif (Open Core).],
-    [#text(fill: orange)[*Transparence partielle*]. Des briques propriétaires peuvent être cachées. Ce mode ne permet pas de garantir la pérennité d'accès et d'utilisation du logiciel.],
+    [#text(fill: orange)[*Transparence partielle*]. \ Des briques propriétaires peuvent être cachées. Ce mode ne permet pas de garantir la pérennité d'accès et d'utilisation du logiciel.],
 
     [*Logiciel Libre*],
     [Approche philosophique Liberté d'utiliser, étudier, modifier et redistribuer.],
-    [#text(fill: green)[*Maîtrise totale*]. Garantie de pérennité (fork possible) et d'indépendance.],
+    [#text(fill: green)[*Maîtrise totale*]. \ Garantie de pérennité (fork possible) et d'indépendance.],
   ),
   caption: [Comparaison des modèles de distribution logicielle],
 )
@@ -46,8 +46,6 @@ Il est impératif de distinguer la posture politique de la capacité opérationn
 
 L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le choix de ses outils numériques afin d'assurer une maîtrise des dépendances critiques.
 
-#pagebreak(weak: true)
-
 == Construction de l'Indice d'Autonomie Stratégique (IAS)
 
 Dans un contexte géopolitique instable, la dépendance technologique constitue un risque critique pour un Opérateur d'Importance Vitale (OIV). Inspiré par les travaux du Cigref @cigref2025, du "Cloud Sovereignty Framework" @eu_cloud_sov de l'UE et du référentiel SecNumCloud @anssi_secnumcloud de l'ANSSI, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
@@ -56,83 +54,35 @@ Cet indicateur permet d'objectiver le choix des briques logicielles selon six pi
 
 Nous avons fait le choix méthodologique d'une échelle discrète, interdisant les notes intermédiaires (comme 2 ou 4) lors de l'évaluation unitaire des critères. Ce parti pris répond à trois objectifs stratégiques :
 
-- Forcer la décision : Cette contrainte oblige l'auditeur à trancher.
-
+- Forcer la décision : Cette contrainte oblige l'auditeur à arbitrer.
 - Valoriser les sauts qualitatifs : L'échelle 0-1-3-5 permet de pondérer plus lourdement les progrès qu'une échelle linéaire classique. Le passage du statut "Risque Élévé" (1) au statut "Risque Mitigé" (3) représente un saut de maturité majeur qui mérite d'être mathématiquement valorisé.
+- Garantir la nuance finale : Si l'évaluation de chaque pilier est stricte ("en escalier"), la note globale de la solution (le total des 6 piliers) offre, elle, une finesse de lecture sur 100.
 
-- Garantir la nuance finale : Si l'évaluation de chaque pilier est stricte ("en escalier"), la note globale de la solution (la moyenne des 6 piliers) offre, elle, une finesse de lecture sur 100. Par exemple, une note finale de 90/100 est immédiatement interprétable comme un score d'excellence, tout en étant le fruit d'une évaluation rigoureuse et sans concession sur les critères de fond.
+L’indice final est ramené sur une base 100 afin de permettre une comparaison homogène entre différentes catégories de produits.
 
-== Les 6 Piliers de la Résilience Numérique
+Contrairement à une approche par coefficients fixes, l’IAS utilise une pondération dynamique basée sur la pertinence : si un critère est jugé "Non Concerné" pour une brique logicielle donnée, il est exclu du calcul. Cette exclusion recalibre automatiquement le poids relatif des autres piliers, garantissant que la note finale ne reflète que les enjeux réels de la solution auditée.
 
-L'évaluation de chaque solution logicielle (OS, Bureautique, EDR, etc.) repose sur l'analyse croisée de six piliers fondamentaux :
+#set align(center)
+$
+  upright("Score IAS") = ((sum upright("Points obtenus")) / (sum upright("Points max des critères applicables"))) times 100
+$
+#set align(left)
 
-+ Maîtrise des Données & Juridiction
-+ Gouvernance
-+ Licence & Ouverture
-+ Interopérabilité
-+ Coût & Support
-+ Pérennité & Sobriété
+== Les 6 Piliers de l'Indice d'Autonomie Stratégique
 
-// --- Configuration des styles ---
-#let crit_style(color) = (
-  rect.with(
-    fill: color.lighten(80%),
-    stroke: 0.5pt + color,
-    inset: 5pt,
-    radius: 3pt,
-  )
-)
+L'évaluation des solutions repose sur une décomposition multidimensionnelle de la "Souveraineté". Chaque pilier répond à une question vitale pour l'organisation :
 
-#let score_0 = rgb("#b42b2b") // Rouge
-#let score_1 = rgb("#e67e22") // Orange
-#let score_3 = rgb("#f1c40f") // Jaune
-#let score_5 = rgb("#27ae60") // Vert
+1. *AS1 | Maîtrise des données et Juridiction* : Sommes-nous protégés contre l'ingérence d'États tiers ? (Analyse de la nationalité, de l'hébergement et du chiffrement).
+2. *AS2 | Gouvernance* : Qui décide du futur de nos outils ? (Structure de l'éditeur, transparence de la roadmap et contrôle de l'actionnariat).
+3. *AS3 | Licence & Ouverture* : Avons-nous le droit de voir, modifier et repartir avec le code ? (Nature de la licence et accessibilité réelle du code source).
+4. *AS4 | Interopérabilité & Réversibilité* : Pouvons-nous changer de solution sans douleur ? (Usage de standards ouverts, qualité des API et facilité d'export des données).
+5. *AS5 | Coût & Support* : Maîtrisons-nous la trajectoire financière ? (Modèle de facturation et existence d'un écosystème d'experts indépendant de l'éditeur).
+6. *AS6 | Pérennité & Sobriété* : La solution est-elle durable et responsable ? (Dynamisme de la communauté, diversité des financements et éco-conception).
 
-#let pillar_box(title, objective, body) = {
-  block(width: 100%, breakable: true, {
-    rect(
-      fill: luma(240),
-      width: 100%,
-      stroke: (bottom: 1pt + luma(150)),
-      inset: 10pt,
-    )[
-      #text(size: 14pt, weight: "bold")[#title] \
-      #text(size: 10pt, style: "italic", fill: luma(100))[#objective]
-    ]
-    body
-    v(20pt)
-  })
-}
+L'évaluation des solutions du marché pour chaque brique logicielle repose sur l'analyse croisée de six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargeable ici @grille_eval_ias.
 
-#let criteria_table(id, name, desc, s0, s1, s3, s5) = {
-  stack(
-    dir: ttb,
-    spacing: 5pt,
-    block(inset: (left: 10pt, top: 8pt))[
-      #text(weight: "bold")[#id : #name] \
-      #text(size: 9pt, fill: luma(80))[#desc]
-    ],
-    table(
-      columns: (1fr, 1fr, 1fr, 1fr),
-      stroke: 0.5pt + luma(220),
-      inset: 8pt,
-      fill: (x, y) => if x == 0 { score_0.lighten(90%) } else if x == 1 {
-        score_1.lighten(90%)
-      } else if x == 2 { score_3.lighten(90%) } else { score_5.lighten(90%) },
-      [*0 - Non-Autonome*],
-      [*1 - Risque Élevé*],
-      [*3 - Risque Mitigé*],
-      [*5 - Contrôlé*],
+#pagebreak(weak: true)
 
-      [#text(size: 8.5pt)[#s0]],
-      [#text(size: 8.5pt)[#s1]],
-      [#text(size: 8.5pt)[#s3]],
-      [#text(size: 8.5pt)[#s5]],
-    ),
-  )
-}
-
-// --- CONTENU DU RÉFÉRENTIEL ---
 #pillar_box(
   "AS1 : Maîtrise des données et juridiction",
   "Objectif : Évaluer l'exposition aux lois extra-européennes et le contrôle technique sur les données.",

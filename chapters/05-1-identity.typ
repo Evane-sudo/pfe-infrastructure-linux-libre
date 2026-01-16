@@ -3,7 +3,7 @@
 == Brique fonctionnelle : IAM (Identity & Access Management)
 #v(0.6em)
 
-Cette section analyse les solutions de gestion des identités et des accès (IAM) destinées à un parc de postes GNU/Linux à grande échelle.  
+Cette section analyse les solutions de gestion des identités et des accès (IAM) destinées à un parc de postes GNU/Linux à grande échelle.
 L’objectif est de remplacer les infrastructures propriétaires de type *Active Directory* par une solution *libre, souveraine et interopérable*, garantissant un contrôle total des identités et des politiques d’accès.
 
 L’analyse se concentre sur la capacité des solutions à assurer l’authentification centralisée, la gestion des identités, l’intégration Linux native (LDAP / Kerberos / SSSD) et la soutenabilité dans un système d’information 100 % libre.
@@ -11,7 +11,7 @@ L’analyse se concentre sur la capacité des solutions à assurer l’authentif
 === FreeIPA
 #v(0.6em)
 
-FreeIPA est une solution IAM libre et intégrée combinant annuaire LDAP, authentification Kerberos, gestion des politiques d’accès et PKI interne.  
+FreeIPA est une solution IAM libre et intégrée combinant annuaire LDAP, authentification Kerberos, gestion des politiques d’accès et PKI interne.
 Elle est conçue nativement pour les environnements GNU/Linux.
 
 #fact-sheet(
@@ -92,8 +92,8 @@ L’association OpenLDAP et Kerberos constitue une approche modulaire offrant un
   caption: [Comparatif synthétique des solutions IAM],
 )
 
-*Recommandation :* *FreeIPA* est retenue comme solution IAM cible (Note 28/30).  
-Elle offre le meilleur compromis entre sécurité, souveraineté, intégration Linux et simplicité opérationnelle.  
+*Recommandation :* *FreeIPA* est retenue comme solution IAM cible (Note 28/30).
+Elle offre le meilleur compromis entre sécurité, souveraineté, intégration Linux et simplicité opérationnelle.
 *Samba AD* reste envisageable dans un contexte de coexistence Active Directory, tandis que *OpenLDAP + Kerberos* est écarté en raison de sa complexité.
 
 #radar_solutions(
@@ -118,5 +118,5 @@ Elle offre le meilleur compromis entre sécurité, souveraineté, intégration L
 )
 
 #v(0.6em)
-La brique IAM repose sur *FreeIPA*, solution libre et souveraine combinant gestion des identités, authentification Kerberos et PKI intégrée.  
+La brique IAM repose sur *FreeIPA*, solution libre et souveraine combinant gestion des identités, authentification Kerberos et PKI intégrée.
 Elle constitue le *socle technique structurant* du système d’information, conditionnant l’accès aux postes, aux services et aux applications, et garantissant la cohérence globale du parc GNU/Linux.

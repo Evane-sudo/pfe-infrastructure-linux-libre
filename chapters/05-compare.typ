@@ -3,6 +3,7 @@
 = Analyse comparative des alternatives
 
 #include "05-1-identity.typ"
+#include "05-8-provisioning.typ"
 #include "05-2-fleet-management.typ"
 #include "05-3-network.typ"
 #include "05-4-storage.typ"

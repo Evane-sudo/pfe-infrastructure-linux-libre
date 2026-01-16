@@ -24,4 +24,5 @@
 #include "chapters/04-state-of-play.typ"
 #include "chapters/05-compare.typ"
 
+
 #bibliography("data/references.bib", title: "Bibliographie", style: "ieee")

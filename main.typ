@@ -1,5 +1,3 @@
-// main.typ
-
 #import "conf.typ": project
 
 #show: project.with(
@@ -17,12 +15,9 @@
   date: "24 Novembre 2025",
 )
 
-// --- Inclusion des chapitres ---
-
 #include "chapters/02-context.typ"
 #include "chapters/03-methodology.typ"
 #include "chapters/04-state-of-play.typ"
 #include "chapters/05-compare.typ"
-
 
 #bibliography("data/references.bib", title: "Bibliographie", style: "ieee")

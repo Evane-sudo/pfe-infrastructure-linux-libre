@@ -1,5 +1,3 @@
-// conf.typ
-
 // Définition des variables globales (Couleurs, etc.)
 #let primary-color = rgb("#0055AA") // Bleu institutionnel/Souverain
 #let secondary-color = rgb("#444444")

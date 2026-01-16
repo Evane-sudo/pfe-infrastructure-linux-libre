@@ -121,7 +121,6 @@ Il offre le meilleur compromis entre expérience utilisateur, intégration IAM, 
   ),
 )
 
-
 #v(0.6em)
 La brique Stockage et Partage repose sur *Nextcloud*, solution libre et européenne offrant un stockage centralisé, sécurisé et collaboratif.
 Elle constitue un pilier essentiel de l’expérience utilisateur et un levier majeur pour l’adoption d’un poste de travail GNU/Linux souverain.

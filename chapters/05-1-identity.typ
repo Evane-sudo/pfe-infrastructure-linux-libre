@@ -1,6 +1,5 @@
 #import "../conf.typ": *
 
-
 == Brique fonctionnelle : IAM (Identity & Access Management)
 #v(0.6em)
 
@@ -117,7 +116,6 @@ Elle offre le meilleur compromis entre sécurité, souveraineté, intégration L
     ),
   ),
 )
-
 
 #v(0.6em)
 La brique IAM repose sur *FreeIPA*, solution libre et souveraine combinant gestion des identités, authentification Kerberos et PKI intégrée.  

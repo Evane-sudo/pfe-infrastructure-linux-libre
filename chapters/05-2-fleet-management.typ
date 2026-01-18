@@ -2,11 +2,148 @@
 
 == Brique fonctionnelle : Gestion des politiques et configurations du parc
 
-Dans le cadre de la transition des postes de travail vers un écosystème Linux, l'abandon des outils Microsoft (MECM/SCCM, Intune) nécessite l'adoption de solutions "Infrastructure as Code" (IaC).
+Dans le cadre de la transition des postes de travail vers un écosystème GNU/Linux, l’abandon des outils Microsoft
+(MECM/SCCM, Intune) nécessite une refonte complète des mécanismes de gestion du parc.
 
-Cette section évalue trois solutions majeures du marché : *Ansible*, *Puppet* et *Rudder*, à l'aune de l'Indice d'Autonomie Stratégique.
+Cette brique couvre l’ensemble des mécanismes permettant d’industrialiser le cycle de vie des postes de travail :
+déploiement initial (provisioning), configuration continue, maintien en condition opérationnelle et conformité.
 
-La grille d'évaluation complétée est accessible ici @grille_eval_ias_outil_conf_poste.
+Dans ce contexte, l’adoption d’approches de type *Infrastructure as Code* (IaC) permet de garantir la
+reproductibilité, la traçabilité et la cohérence des configurations à grande échelle.
+
+Cette section évalue les solutions majeures du marché pour la configuration et l’orchestration du parc
+(*Ansible*, *Puppet* et *Rudder*), à l’aune de l’Indice d’Autonomie Stratégique.
+
+La grille d’évaluation IAS détaillée est accessible ici : @grille_eval_ias_outil_conf_poste
+
+=== Provisioning des postes (déploiement initial)
+#v(0.6em)
+
+Le provisioning correspond à la phase initiale du cycle de vie du poste de travail.
+Il regroupe l’ensemble des mécanismes permettant de déployer automatiquement un poste GNU/Linux
+depuis un état vierge, sans intervention manuelle.
+
+Cette étape couvre le démarrage réseau (PXE / iPXE), l’installation automatisée du système
+(Debian / Scibian), l’application des premières configurations et l’intégration du poste
+dans les briques centrales du système d’information (IAM, inventaire, configuration).
+
+Contrairement à la configuration continue, le provisioning est une opération ponctuelle
+qui vise à produire un poste conforme, reproductible et prêt à être pris en charge
+par les outils de gestion du parc.
+
+Dans une logique de souveraineté et de maîtrise de la chaîne technique, cette sous-brique
+s’appuie exclusivement sur des outils libres, standards et auto-hébergés.
+
+
+=== iPXE + Preseed + scripts
+#v(0.6em)
+
+Une chaîne iPXE + Preseed + scripts de post-installation permet d’automatiser intégralement l’installation Debian/Scibian : boot réseau, installation non interactive, configuration initiale, puis intégration aux briques centrales (IAM, inventaire, durcissement).
+
+#fact-sheet(
+  "iPXE + Preseed + scripts",
+  "Communautaire",
+  "Libre (standards PXE/DHCP/TFTP/HTTP + outils GPL)",
+  "Communautaire",
+  4.7,
+  [
+    - *Données (5/5)* : Déploiement entièrement On-Premise. Aucun flux vers un cloud tiers. Contrôle total des images, scripts et artefacts.
+    - *Gouvernance (5/5)* : Outils standards et communautaires, gouvernance ouverte et transparente.
+    - *Licence (5/5)* : Chaîne basée sur des composants libres et auditable. Aucune dépendance à un outil propriétaire.
+    - *Interopérabilité (4/5)* : Excellente compatibilité Debian-like. Intégration facilitée avec IAM et inventaire via scripts/CLI/API.
+    - *Coût (5/5)* : Licence 0€. Coût limité à l’infrastructure (PXE/HTTP) et à l’exploitation.
+    - *Pérennité (4/5)* : Socle simple, durable et sobre. Risque limité, mais dépendance à l’ingénierie interne pour maintenir les templates.
+  ],
+  "Cette chaîne constitue le socle le plus cohérent pour un provisioning souverain Debian/Scibian : légère, maîtrisable et reproductible. Elle permet d’industrialiser rapidement le déploiement tout en gardant une maîtrise totale de la chaîne technique.",
+)
+
+=== FAI (Fully Automated Install)
+#v(0.6em)
+
+FAI est un outil historique Debian permettant des installations totalement automatisées via des classes de configuration. Très flexible, il demande en contrepartie une expertise plus élevée.
+
+#fact-sheet(
+  "FAI (Fully Automated Install)",
+  "Communautaire",
+  "GPLv2",
+  "Communautaire",
+  4.0,
+  [
+    - *Données (5/5)* : Déploiement On-Premise, contrôle total.
+    - *Gouvernance (4/5)* : Projet stable, mais moins “mainstream” que d’autres outils.
+    - *Licence (5/5)* : GPLv2, audit complet.
+    - *Interopérabilité (4/5)* : Très adapté Debian. Intégration possible avec IAM/inventaire via scripts.
+    - *Coût (5/5)* : Licence 0€, coût d’exploitation lié à la complexité.
+    - *Pérennité (4/5)* : Durable, mais dépend fortement de la compétence interne.
+  ],
+  "FAI est un excellent complément pour des déploiements avancés, mais sa complexité opérationnelle le rend moins adapté comme socle initial si l’objectif prioritaire est la simplicité et la montée en charge rapide.",
+)
+
+=== Foreman + Katello
+#v(0.6em)
+
+Foreman est une plateforme de provisioning et de gestion de cycle de vie (dashboard, API, orchestration). Très complète, mais plus lourde à opérer dans un contexte de poste Debian-like.
+
+#fact-sheet(
+  "Foreman + Katello",
+  "International",
+  "GPLv3",
+  "Communautaire. Support pro disponible.",
+  3.9,
+  [
+    - *Données (5/5)* : Déploiement On-Premise possible.
+    - *Gouvernance (4/5)* : Projets structurés, roadmaps actives.
+    - *Licence (5/5)* : GPLv3, audit complet.
+    - *Interopérabilité (4/5)* : Puissant via API, mais orientation forte “fleet/infra” et intégration Debian à cadrer.
+    - *Coût (3/5)* : Licence 0€ mais OPEX plus élevé (stack lourde).
+    - *Pérennité (4/5)* : Projets pérennes, mais complexité et dépendances plus importantes.
+  ],
+  "Foreman est très pertinent pour des besoins d’orchestration et de gestion de parc à grande échelle, mais il peut être surdimensionné pour un provisioning Debian/Scibian orienté sobriété et maîtrise opérationnelle.",
+)
+
+=== Synthèse et Recommandation Provisioning
+#v(0.6em)
+
+#figure(
+  table(
+    columns: (auto, 1fr, 1fr, 1fr),
+    inset: 10pt,
+    stroke: none,
+    table.header([], [*iPXE + Preseed*], [*FAI*], [*Foreman*]),
+    table.hline(stroke: 0.5pt + black),
+    [*Score IASSN*], score-badge(4.7), score-badge(4.0), score-badge(3.9),
+    [*Licence*], [Libre], [GPLv2], [GPLv3],
+    [*Orientation*], [Léger & souverain], [Debian expert], [Plateforme complète],
+  ),
+  caption: [Comparatif synthétique des solutions de provisioning],
+)
+
+*Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note 28/30).  
+Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et limite la complexité opérationnelle.  
+*FAI* est une alternative crédible pour des scénarios avancés. *Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API) devient prioritaire.
+
+#radar_solutions(
+  titre: "Comparatif des solutions de provisioning",
+  produits: (
+    (
+      name: "iPXE + Preseed",
+      value: (5, 5, 5, 4, 5, 4),
+      color: "rgb(46, 204, 113)",
+    ),
+    (
+      name: "FAI",
+      value: (5, 4, 5, 4, 5, 4),
+      color: "rgb(52, 152, 219)",
+    ),
+    (
+      name: "Foreman",
+      value: (5, 4, 5, 4, 3, 4),
+      color: "rgb(241, 196, 15)",
+    ),
+  ),
+)
+
+#v(0.6em)
 
 === Ansible
 

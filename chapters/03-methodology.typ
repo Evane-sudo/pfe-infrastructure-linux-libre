@@ -81,6 +81,20 @@ L'évaluation des solutions repose sur une décomposition multidimensionnelle de
 
 L'évaluation des solutions du marché pour chaque brique logicielle repose sur l'analyse croisée de six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargeable ici @grille_eval_ias.
 
+== Interprétation et Limites : Distinguer Souveraineté et Performance
+
+Il est fondamental de dissocier la note IAS de la qualité intrinsèque d'une solution. L'Indice d'Autonomie Stratégique mesure la résilience et l'indépendance, et non la performance fonctionnelle ou l'expérience utilisateur.
+
+Une note faible ne signifie pas que le produit est "mauvais" ou inefficace. Elle signale une dette de souveraineté.
+
+Cette distinction est cruciale pour la lecture des résultats :
+
+- *Le cas du "Standard du marché"* : Une solution propriétaire leader (type Microsoft 365 ou CrowdStrike) peut offrir des fonctionnalités de pointe et une ergonomie excellente, tout en obtenant un score IAS critique (proche de 0/100). Cela indique que l'usage de cet outil, bien que confortable, place l'organisation dans une situation de dépendance forte et subie.
+
+- *Le choix éclairé* : L'objectif de l'IAS n'est pas d'interdire dogmatiquement les solutions ayant un score faible, mais de transformer une dépendance invisible en un risque géré. Si une solution à faible score est retenue pour des raisons opérationnelles impératives (absence d'alternative crédible), ce choix devient une "prise de risque acceptée" qui devra être documentée et potentiellement compensée par d'autres mesures de sécurité.
+
+Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politique et stratégique de son adoption pour un Opérateur d'Importance Vitale.
+
 #pagebreak(weak: true)
 
 #pillar_box(

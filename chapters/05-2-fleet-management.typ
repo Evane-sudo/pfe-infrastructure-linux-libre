@@ -113,13 +113,16 @@ Foreman est une plateforme de provisioning et de gestion de cycle de vie (dashbo
     table.hline(stroke: 0.5pt + black),
     [*Score IASSN*], score-badge(4.7), score-badge(4.0), score-badge(3.9),
     [*Licence*], [Libre], [GPLv2], [GPLv3],
-    [*Orientation*], [Léger & souverain], [Debian expert], [Plateforme complète],
+    [*Orientation*],
+    [Léger & souverain],
+    [Debian expert],
+    [Plateforme complète],
   ),
   caption: [Comparatif synthétique des solutions de provisioning],
 )
 
-*Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note 28/30).  
-Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et limite la complexité opérationnelle.  
+*Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note 28/30).
+Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et limite la complexité opérationnelle.
 *FAI* est une alternative crédible pour des scénarios avancés. *Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API) devient prioritaire.
 
 #radar_solutions(

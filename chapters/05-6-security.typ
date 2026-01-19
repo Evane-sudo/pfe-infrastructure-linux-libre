@@ -15,7 +15,7 @@ Wazuh est une plateforme de sécurité unifiée (XDR/SIEM) née d'un fork d'OSSE
   "International / USA (Siège) 🇺🇸",
   "GPLv2 (100% Libre)",
   "Communautaire. Support pro disponible.",
-  81,
+  80,
   [
     - *Données (3,33/5)* : Architecture On-Premise totale. L'organisation possède toute la chaîne, de l'agent au stockage. Aucune télémétrie sortante.
     - *Gouvernance (1,66/5)* : Piloté par Wazuh Inc (USA). Bien que le code soit ouvert, la gouvernance reste privée.
@@ -36,7 +36,7 @@ HarfangLab est un EDR français certifié par l'ANSSI, conçu pour l'excellence 
   "France 🇫🇷",
   "Propriétaire",
   "Commercial (Abonnement)",
-  58,
+  57.5,
   [
     - *Données (5/5)* : Société de droit français. Hébergement On-Premise ou Cloud SecNumCloud. Immunité au Cloud Act.
     - *Gouvernance (3/5)* : PME européenne indépendante. Roadmap claire mais gouvernance privée.
@@ -57,7 +57,7 @@ Elastic Security est le module de sécurité de la suite Elastic (ELK), passant 
   "États-Unis 🇺🇸",
   "Source Available (SSPL / ELv2)",
   "Freemium / Licence Enterprise",
-  68,
+  65,
   [
     - *Données (3,33/5)* : Hébergement On-Premise possible. Contrôle total des index.
     - *Gouvernance (1,33/5)* : Société cotée (NYSE). Pressions financières dictant la roadmap.

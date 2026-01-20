@@ -1,4 +1,163 @@
+// ltex: language=fr
 #import "../conf.typ": *
+
+== Systèmes d'exploitation pour les postes utilisateurs
+
+Le système d'exploitation est le socle de la pile logicielle d'un poste utilisateur. C'est le
+composant dont le choix mérite le plus de considération, car la migration de tout un parc
+informatique est une opération souvent trop coûteuse pour être effectuée plus d'une fois.
+
+L'élément principal de tout OS est son noyau. Dans l'écosystème des OS libres, il existe trois
+principales familles de noyaux monolithiques : Linux, BSD, et Solaris. Il existe également des
+noyaux avec une architecture micro-kernel, tel que GNU Hurd. Dans cette section, nous considérons
+uniquement des OS basés sur le noyau Linux, car il dispose de l'écosystème le plus riche et mature,
+avec la plus large compatibilité matérielle.
+
+Chaque distribution Linux se distingue par la vision et les choix de ses mainteneurs :
+- la façon dont sont articulés l'ensemble des paquets logiciels peut différer ;
+- certains paquets logiciels peuvent être nativement installés, parfois avec des customisations
+  importantes ;
+- les configurations par défaut sont souvent très différentes ;
+- les garanties données en termes de stabilité des mises à jour et d'interopérabilité des paquets
+  sont variables.
+
+Concernant ce dernier point, nous avons choisi d'écarter les distributions suivant un modèle de mise
+à jour continue par rolling release, notamment toutes celles basées sur Archlinux. Le risque
+d'instabilité non maîtrisé de cette approche nous semble être trop coûteux opérationnellement pour
+envisager des déploiements à grande échelle. Inversement, les distributions suivant un modèle de
+mises à jour ponctuelles par releases versionnées paraissent appropriées. Ce fonctionnement permet
+de concentrer temporellement les risques et efforts liés aux montées de versions, et de bénéficier
+de stabilité le reste du temps. Ce modèle n'empêche pas de continuer à recevoir les correctifs de
+sécurité des différents paquets logiciels, car ceux-ci sont typiquement rétroportés par les
+mainteneurs des distributions Linux. Dans ce cas de figure, un facteur de décision important est la
+durée pendant laquelle chaque version de l'OS est maintenue et continue de recevoir des correctifs.
+Selon les éditeurs et les versions, cette durée peut s'étendre de plusieurs mois à plusieurs années.
+Plus elle est longue, plus la stabilité du parc informatique et la marge de manœuvre pour les
+montées de version sont grandes.
+
+Pour des raisons de souveraineté, nous avons aussi choisi de ne pas évaluer les distributions basées
+sur Fedora. En effet, bien que le Projet Fedora soit communautaire, sa direction technique est
+susceptible de servir les intérêts de la distribution RHEL, commercialisée par l'entreprise
+américaine Red Hat, elle-même détenue par IBM. Et surtout, toute l'infrastructure qui soutient la
+chaîne d'approvisionnement des paquets logiciels de Fedora est dépendante de Red Hat, ce qui a un
+coût non négligeable en termes de souveraineté.
+
+=== Debian
+
+Debian est une distribution Linux créée en 1993, réputée pour sa stabilité et son adhésion stricte
+aux principes du logiciel libre. Elle est développée par le projet Debian, une communauté
+internationale financée par des dons et constituée intégralement de bénévoles.
+
+#fact-sheet(
+  "Debian",
+  "Internationale 🌍",
+  "Multiples, suivant toutes les DFSG (Debian Free Software Guidelines)",
+  "Dons, mécénat, bénévolat",
+  93.3,
+  [
+    - *Maîtrise des données & Juridiction (3/5) :* Le projet Debian n'est pas soumis à une
+      juridiction précise : il s'agit d'une communauté distribuée internationalement. Ses seules
+      racines juridiques sont celles des organisations à but non lucratif à travers lesquelles les
+      dons sont perçus (par exemple Debian France ou Software in the Public Interest, Inc). Ces
+      organisations n'ont pas d'influence sur la gouvernance @debian_constitution. Les
+      infrastructures de construction et de distribution des paquets logiciels sont également
+      répartis internationalement, avec une bonne partie localisée aux États-Unis, mais aussi en
+      Europe, et plusieurs miroirs existent en France @debian_mirrors. La nature internationale du
+      projet Debian lui donne les moyens de se prémunir contre les pressions légales d'un état
+      spécifique. Debian n'envoie pas de télémétrie, il n'y a pas de traitement de quelconques
+      données utilisateur.
+    - *Gouvernance (5/5) :* Le projet Debian est une communauté sans motivation financière gérée par
+      des bénévoles. Le projet suit un modèle démocratique dans lequel les décisions sont prises
+      collectivement par ses membres, et documentées publiquement @debian_constitution. N'importe
+      qui peut devenir contributeur @debian_diversity. Le projet ne sert les intérêts d'aucune
+      entreprise.
+    - *Licence (5/5) :* Les composants de Debian sont tous placés sous des licences libres suivants
+      les Debian Free Software Guidelines (DFSG) @debian_social_contract. Les sources sont
+      auditables, modifiables, et redistribuables, sans restrictions. Les processus sont également
+      transparents : les développements et les suivis des vulnérabilités sont publiquement
+      accessibles.
+    - *Interopérabilité (5/5) :* Le format deb utilisé pour la gestion des paquets logiciels est le
+      format le plus vaste de l'écosystème Linux. Il est souvent supporté nativement par les
+      éditeurs tiers qui fournissent des logiciels compatibles avec Linux. Les miroirs Debian qui
+      servent des paquets sont accessibles gratuitement.
+    - *Coût (5/5) :* Debian a toujours été gratuit et a pour objectif de le demeurer
+      @debian_social_contract. La documentation officielle est riche @debian_documentation, et se
+      présente sous différentes formes : manuels, wiki, forum. C'est une distribution Linux mature
+      et répandue, rendant sa maintenance très accessible via du personnel interne, ou avec du
+      support tiers chez toute ESN compétente.
+    - *Pérennité (5/5) :* Le projet Debian est très dynamique et possède plus de mille contributeurs
+      actifs @debian_contributors. Le projet est soutenu financièrement et matériellement
+      @debian_partners par de nombreuses entreprises et individus. Les paquets logiciels sont
+      maintenus à jour. Les versions majeurs de l'OS sont maintenues pendant trois ans, avec deux
+      ans supplémentaires en LTS. Debian a une très large compatibilité matérielle, permettant
+      l'exploitation d'ordinateurs âgés, notamment via la prise en charge des architectures CPU 32
+      bits @debian_ports. Une installation avec environnement de bureau nécessite 2 Go de mémoire
+      (2x moins que Windows 11), et 10 Go de stockage (6x moins que Windows 11)
+      @debian_installation_guide.
+  ],
+  "Debian est le choix de la stabilité et du logiciel libre. C'est l'un des OS les plus indépendants politiquement et commercialement. Les infrastructures actuelles de construction des paquets logiciels sont partiellement localisées dans des pays hors de l'Union Européenne, mais n'en sont pas dépendantes pour autant. Debian a une très vaste compatibilité matérielle, lui permettant d'étendre la durée de vie des machines. C'est un système très généraliste, qui demande donc un effort initial de configuration pour lisser l'expérience utilisateur. C'est l'OS idéal pour un parc géré par une équipe technique compétente.",
+)
+
+=== openSUSE
+
+openSUSE est une distribution Linux communautaire parrainée par l'entreprise allemande SUSE Software
+Solutions Germany GmbH. Elle possède plusieurs déclinaisons : stable, rolling release, avec ou sans
+immutabilité. L'entreprise propose sa propre alternative non communautaire payante, appelée SUSE
+Linux Enterprise, donnant accès à des services et support professionnels.
+
+#fact-sheet(
+  "openSUSE",
+  "Allemagne 🇩🇪 / Suède 🇸🇪",
+  "GPLv2",
+  "Dons et parrainage",
+  85,
+  [
+    - *Maîtrise des données & Juridiction (3/5) :* La politique du projet openSUSE impose que son
+      président soit un employé de l'entreprise SUSE @opensuse_guiding_principles. Les
+      infrastructures de construction et de distribution des paquets logiciels appartiennent à SUSE
+      et sont principalement localisées en Allemagne, avec des miroirs à l'international, dont en
+      France @opensuse_mirrors. L'OS n'envoie pas de télémétrie, il n'y a pas de traitement de
+      quelconques données utilisateur.
+    - *Gouvernance (3/5) :* Bien que le projet openSUSE soit communautaire et sans but lucratif, il
+      est très dépendant de SUSE, qui est une entreprise privée. Cette dépendance est présente aussi
+      bien au niveau des infrastructures qu'au niveau du conseil d'administration du projet,
+      partiellement constitué de membres de SUSE @opensuse_guiding_principles. L'entreprise est
+      détenue par EQT AB @suse_private_equity, un fonds d'investissement suédois. Malgré ces liens,
+      les décisions guidant la direction du projet sont prises de façon communautaire et
+      démocratique @opensuse_members, et sont publiquement documentées. N'importe qui peut devenir
+      nouveau contributeur.
+    - *Licence (5/5) :* openSUSE est sous licence GPLv2 @opensuse_license, garantissant que ses
+      sources sont auditables, modifiables, et redistribuables, sans restrictions.
+    - *Interopérabilité (5/5) :* Le format RPM utilisé pour la gestion des paquets logiciels est un
+      format très répandu dans l'écosystème Linux, développé par Red Hat. Les miroirs openSUSE qui
+      servent ces paquets sont accessibles gratuitement.
+    - *Coût (5/5) :* openSUSE a toujours été gratuit et a pour objectif de le demeurer
+      @opensuse_guiding_principles. Plusieurs sources de documentation sont disponibles sous
+      différentes formes : wiki, manuels, forum. L'accessibilité de ces ressources permet à
+      n'importe quel technicien ou ESN d'acquérir les compétences nécessaires au maintien de cet OS.
+      De plus, l'entreprise SUSE propose sa propre alternative payante avec support professionnel,
+      appelée SUSE Linux Enterprise.
+    - *Pérennité (4.5/5) :* Le projet openSUSE possède une grande base communautaire contribuant à
+      son développement, ainsi qu'une participation continue de l'enterprise SUSE. Le projet est
+      parrainé matériellement et financièrement par neuf entreprises dont SUSE @opensuse_sponsors.
+      Les individus peuvent aussi faire des dons matériels. Les paquets logiciels sont maintenus à
+      jour. De nouvelles versions de l'OS sortent tous les ans, et sont toutes maintenues pendant 2
+      ans. Les ressources recommandées officiellement pour une installation openSUSE avec
+      environnement de bureau sont 2 Go de mémoire (2x moins que Windows 11) et 8 Go de stockage (8x
+      moins que windows 11) @opensuse_hw_reqs.
+  ],
+  "openSUSE est un choix qui va dans le sens du logiciel libre et européen, accompagné d'une ouverture sur une alternative payante avec support professionnel. L'OS se distingue aussi par la présence native d'outils d'administration uniques au projet : YaST, qui offre une interface d'administration graphique, et Snapper, qui facilite la prise et restauration de snapshots.",
+)
+
+=== Synthèse et Recommandation
+
+#radar_solutions(
+  titre: "Comparatif des systèmes d'exploitation pour les postes utilisateurs",
+  produits: (
+    (name: "Debian", value: (3, 5, 5, 5, 5, 5), color: "#2ecc71"),
+    (name: "OpenSUSE", value: (3, 3, 5, 5, 5, 4.5), color: "#ff0000"),
+  ),
+)
 
 == Brique fonctionnelle : Gestion des politiques et configurations du parc
 

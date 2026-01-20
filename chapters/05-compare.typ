@@ -9,4 +9,3 @@
 #include "05-5-applications.typ"
 #include "05-6-security.typ"
 #include "05-7-collaboration.typ"
-

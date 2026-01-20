@@ -16,7 +16,7 @@ De plus, ce modèle entraîne des coûts récurrents élevés (licences, abonnem
 
 Si la question du logiciel libre n'est pas nouvelle, la convergence de plusieurs facteurs rend cette ambition de souveraineté prioritaire et critique aujourd'hui.
 
-Tout d'abord, au niveau de la stratégie RSE et de l'urgence écologique. La prise de conscience environnementale est un moteur puissant. Maintenir un parc informatique durable et lutter contre l'obsolescence programmée générée par les éditeurs propriétaires (déchets électroniques massifs liés à la fin de support de Windows 10) devient un impératif de Responsabilité Sociétale des Entreprises (RSE).
+Tout d'abord, au niveau de la stratégie de Responsabilité Sociétale des Entreprises (RSE) et de l'urgence écologique. La prise de conscience environnementale est un moteur puissant. Maintenir un parc informatique durable et lutter contre l'obsolescence programmée générée par les éditeurs propriétaires (déchets électroniques massifs liés à la fin de support de Windows 10) devient un impératif de RSE.
 
 La souveraineté numérique est devenue une préoccupation partagée par les citoyens et les professionnels. Pour EDF, s'aligner sur des valeurs de transparence, de collaboration et d'indépendance (propres au logiciel libre) est une question de cohérence avec la mission de service public.
 

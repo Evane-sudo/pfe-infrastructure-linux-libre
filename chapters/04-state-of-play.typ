@@ -27,6 +27,7 @@ Elle constitue le centre névralgique de la gestion du cycle de vie :
 - *Identité et authentification* : Socle hybride reposant sur l'Active Directory (ADDS) enrichi par Entra ID pour la gestion moderne (SSO, MFA, synchronisation).
 - *Gestion de parc (UEM)* : Duo SCCM/MECM pour le déploiement lourd et Intune pour la conformité, accompagné de Windows Update for Business (WUfB).
 - *Services d'infrastructure* : Services réseaux essentiels (DNS/DHCP, NTP) et infrastructure à clé publique (PKI/NDES) pour l'émission des certificats machines et utilisateurs.
+- *Pilotage de la Sécurité* : Consoles de gestion des menaces (XDR/SIEM) pilotant les politiques de défense (Defender for Endpoint) et la remontée d'alertes.
 
 === Zone Poste de Travail
 Le terminal, standardisé sous *Windows 11*, agrège les politiques de sécurité et de configuration :
@@ -45,6 +46,7 @@ Afin de garantir la faisabilité et la pertinence de la recherche d'alternatives
 
 L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur ou nécessaires à la maintenance du terminal :
 - *Système d'exploitation (OS)* : L'environnement d'exécution (remplacement de Windows).
+- *Sécurité du Poste* : Protection résidente (EDR) et mécanismes de durcissement.
 - *Suite Bureautique* : Traitement de texte, tableur et présentation.
 - *Collaboration & Communication* : Messagerie (Mail/Agenda) et outils de travail collaboratif (Chat/Visio).
 - *Gestion de parc* : Outils de déploiement, de configuration et de maintien en condition opérationnelle.
@@ -55,13 +57,13 @@ Les couches d'infrastructure basse et de gestion des identités ne font pas part
 
 == Évaluation et Conclusion
 
-L’application de notre grille d'évaluation, ainsi que l'application de l’Indice d’Autonomie Stratégique (IAS) aux briques déployées révèle un score de souveraineté globalement *critique*.
+L’application de notre grille d'évaluation, ainsi que l'application de l’IAS aux briques déployées révèle un score de souveraineté globalement *critique*.
 
 Malgré la persistance de briques locales (ADDS, SCCM), la bascule vers le *Cloud First* opère un transfert de maîtrise significatif vers l'éditeur américain Microsoft, concernant à la fois les identités, les données et les clés de chiffrement.
 
 La dépendance identifiée est double :
 
-1. *Dépendance Technologique* : Une adhérence structurelle rendant complexe la reconstruction de l'infrastructure sans briques Microsoft.
+1. *Dépendance Technologique* : Une adhérence structurelle rendant complexe la reconstruction de l'infrastructure sans briques Microsoft. L'intégration native de "Microsoft Defender" dans l'OS crée un verrouillage fort, rendant difficile l'adoption d'une sécurité tierce sans perte fonctionnelle.
 2. *Dépendance Opérationnelle* : La nécessité quasi-obligatoire d'un accès aux services cloud pour administrer le poste au quotidien.
 
 L’autonomie stratégique du poste de travail actuel est, par conséquent, fortement compromise.

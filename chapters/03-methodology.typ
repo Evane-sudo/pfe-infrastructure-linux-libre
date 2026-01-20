@@ -12,7 +12,7 @@ La précision terminologique est critique dans un contexte où le terme "souvera
 
 === Logiciel Libre, Open Source et Propriétaire
 
-Chaque logiciel est publié accompagné d'une licence, la nature de la licence détermine le niveau de contrôle réel sur l'outil (les "4 libertés"). L'accès au code est une condition _sine qua non_ de l'auditabilité.
+Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisateur. Si l'accès au code source est une condition _sine qua non_ de l'auditabilité, c'est bien la nature juridique de la licence qui accorde (ou non) les "4 libertés" fondamentales.
 
 #figure(
   table(
@@ -54,9 +54,9 @@ Cet indicateur permet d'objectiver le choix des briques logicielles selon six pi
 
 Nous avons fait le choix méthodologique d'une échelle discrète, interdisant les notes intermédiaires (comme 2 ou 4) lors de l'évaluation unitaire des critères. Ce parti pris répond à trois objectifs stratégiques :
 
-- Forcer la décision : Cette contrainte oblige l'auditeur à arbitrer.
-- Valoriser les sauts qualitatifs : L'échelle 0-1-3-5 permet de pondérer plus lourdement les progrès qu'une échelle linéaire classique. Le passage du statut "Risque Élévé" (1) au statut "Risque Mitigé" (3) représente un saut de maturité majeur qui mérite d'être mathématiquement valorisé.
-- Garantir la nuance finale : Si l'évaluation de chaque pilier est stricte ("en escalier"), la note globale de la solution (le total des 6 piliers) offre, elle, une finesse de lecture sur 100.
+- *Forcer la décision* : Cette contrainte oblige l'auditeur à arbitrer.
+- *Valoriser les sauts qualitatifs* : L'échelle 0-1-3-5 permet de pondérer plus lourdement les progrès qu'une échelle linéaire classique. Le passage du statut "Risque Élévé" (1) au statut "Risque Mitigé" (3) représente un saut de maturité majeur qui mérite d'être mathématiquement valorisé.
+- *Garantir la nuance finale* : Si l'évaluation de chaque pilier est stricte ("en escalier"), la note globale de la solution (le total des 6 piliers) offre, elle, une finesse de lecture sur 100.
 
 L’indice final est ramené sur une base 100 afin de permettre une comparaison homogène entre différentes catégories de produits.
 
@@ -81,22 +81,6 @@ L'évaluation des solutions repose sur une décomposition multidimensionnelle de
 
 L'évaluation des solutions du marché pour chaque brique logicielle repose sur l'analyse croisée de six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargeable ici @grille_eval_ias.
 
-== Interprétation et Limites : Distinguer Souveraineté et Performance
-
-Il est fondamental de dissocier la note IAS de la qualité intrinsèque d'une solution. L'Indice d'Autonomie Stratégique mesure la résilience et l'indépendance, et non la performance fonctionnelle ou l'expérience utilisateur.
-
-Une note faible ne signifie pas que le produit est "mauvais" ou inefficace. Elle signale une dette de souveraineté.
-
-Cette distinction est cruciale pour la lecture des résultats :
-
-- *Le cas du "Standard du marché"* : Une solution propriétaire leader (type Microsoft 365 ou CrowdStrike) peut offrir des fonctionnalités de pointe et une ergonomie excellente, tout en obtenant un score IAS critique (proche de 0/100). Cela indique que l'usage de cet outil, bien que confortable, place l'organisation dans une situation de dépendance forte et subie.
-
-- *Le choix éclairé* : L'objectif de l'IAS n'est pas d'interdire dogmatiquement les solutions ayant un score faible, mais de transformer une dépendance invisible en un risque géré. Si une solution à faible score est retenue pour des raisons opérationnelles impératives (absence d'alternative crédible), ce choix devient une "prise de risque acceptée" qui devra être documentée et potentiellement compensée par d'autres mesures de sécurité.
-
-Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politique et stratégique de son adoption pour un Opérateur d'Importance Vitale.
-
-#pagebreak(weak: true)
-
 #pillar_box(
   "AS1 : Maîtrise des données et juridiction",
   "Objectif : Évaluer l'exposition aux lois extra-européennes et le contrôle technique sur les données.",
@@ -105,7 +89,7 @@ Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politiq
       "AS1-1",
       "Nationalité de l'éditeur",
       "Analyse de l'influence de juridictions tierces (ex: Cloud Act, FISA).",
-      "Soumis FISA / Cloud Act. Siège hors UE.",
+      "Soumis au FISA / Cloud Act. Siège hors UE.",
       "Siège hors UE.",
       "Siège en UE.",
       "Siège en France.",
@@ -322,3 +306,19 @@ Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politiq
     )
   },
 )
+
+== Interprétation et Limites : Distinguer Souveraineté et Performance
+
+Il est fondamental de dissocier la note IAS de la qualité intrinsèque d'une solution. L'IAS mesure la résilience et l'indépendance, et non la performance fonctionnelle ou l'expérience utilisateur.
+
+Une note faible ne signifie pas que le produit est "mauvais" ou inefficace. Elle signale une dette de souveraineté.
+
+Cette distinction est cruciale pour la lecture des résultats :
+
+- *Le cas du "Standard du marché"* : Une solution propriétaire leader (type Microsoft 365 ou CrowdStrike) peut offrir des fonctionnalités de pointe et une ergonomie excellente, tout en obtenant un score IAS critique (proche de 0/100). Cela indique que l'usage de cet outil, bien que confortable, place l'organisation dans une situation de dépendance forte et subie.
+
+- *Le choix éclairé* : L'objectif de l'IAS n'est pas d'interdire dogmatiquement les solutions ayant un score faible, mais de transformer une dépendance invisible en un risque géré. Si une solution à faible score est retenue pour des raisons opérationnelles impératives (absence d'alternative crédible), ce choix devient une "prise de risque acceptée" qui devra être documentée et potentiellement compensée par d'autres mesures de sécurité.
+
+Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politique et stratégique de son adoption pour un Opérateur d'Importance Vitale.
+
+#pagebreak(weak: true)

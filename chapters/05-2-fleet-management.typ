@@ -88,12 +88,14 @@ internationale financée par des dons et constituée intégralement de bénévol
     - *Pérennité (5/5) :* Le projet Debian est très dynamique et possède plus de mille contributeurs
       actifs @debian_contributors. Le projet est soutenu financièrement et matériellement
       @debian_partners par de nombreuses entreprises et individus. Les paquets logiciels sont
-      maintenus à jour. Les versions majeurs de l'OS sont maintenues pendant trois ans, avec deux
-      ans supplémentaires en LTS. Debian a une très large compatibilité matérielle, permettant
-      l'exploitation d'ordinateurs âgés, notamment via la prise en charge des architectures CPU 32
-      bits @debian_ports. Une installation avec environnement de bureau nécessite 2 Go de mémoire
-      (2x moins que Windows 11), et 10 Go de stockage (6x moins que Windows 11)
-      @debian_installation_guide.
+      maintenus à jour. Les versions majeures de l'OS sont maintenues pendant trois ans, avec deux
+      ans supplémentaires en LTS. Il est également possible de payer les prestations d'une
+      entreprise tierce française, Freexian, qui propose une offre appelée Extended LTS allongeant
+      la durée de vie des versions majeures de cinq ans supplémentaires @debian_elts. Debian a une
+      très large compatibilité matérielle, permettant l'exploitation d'ordinateurs âgés, notamment
+      via la prise en charge des architectures CPU 32 bits @debian_ports. Une installation avec
+      environnement de bureau nécessite 2 Go de mémoire (2x moins que Windows 11), et 10 Go de
+      stockage (6x moins que Windows 11) @debian_installation_guide.
   ],
   "Debian est le choix de la stabilité et du logiciel libre. C'est l'un des OS les plus indépendants politiquement et commercialement. Les infrastructures actuelles de construction des paquets logiciels sont partiellement localisées dans des pays hors de l'Union Européenne, mais n'en sont pas dépendantes pour autant. Debian a une très vaste compatibilité matérielle, lui permettant d'étendre la durée de vie des machines. C'est un système très généraliste, qui demande donc un effort initial de configuration pour lisser l'expérience utilisateur. C'est l'OS idéal pour un parc géré par une équipe technique compétente.",
 )

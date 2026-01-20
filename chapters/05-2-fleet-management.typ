@@ -53,7 +53,7 @@ internationale financée par des dons et constituée intégralement de bénévol
   "Internationale 🌍",
   "Multiples, suivant toutes les DFSG (Debian Free Software Guidelines)",
   "Dons, mécénat, bénévolat",
-  93.3,
+  93,
   [
     - *Maîtrise des données & Juridiction (3/5) :* Le projet Debian n'est pas soumis à une
       juridiction précise : il s'agit d'une communauté distribuée internationalement. Ses seules
@@ -112,7 +112,7 @@ Linux Enterprise, donnant accès à des services et support professionnels.
   "Allemagne 🇩🇪 / Suède 🇸🇪",
   "GPLv2",
   "Dons et parrainage",
-  85,
+  84,
   [
     - *Maîtrise des données & Juridiction (3/5) :* La politique du projet openSUSE impose que son
       président soit un employé de l'entreprise SUSE @opensuse_guiding_principles. Les
@@ -120,14 +120,15 @@ Linux Enterprise, donnant accès à des services et support professionnels.
       et sont principalement localisées en Allemagne, avec des miroirs à l'international, dont en
       France @opensuse_mirrors. L'OS n'envoie pas de télémétrie, il n'y a pas de traitement de
       quelconques données utilisateur.
-    - *Gouvernance (3/5) :* Bien que le projet openSUSE soit communautaire et sans but lucratif, il
-      est très dépendant de SUSE, qui est une entreprise privée. Cette dépendance est présente aussi
-      bien au niveau des infrastructures qu'au niveau du conseil d'administration du projet,
+    - *Gouvernance (2.7/5) :* Bien que le projet openSUSE soit communautaire et sans but lucratif,
+      il est très dépendant de SUSE, qui est une entreprise privée. Cette dépendance est présente
+      aussi bien au niveau des infrastructures qu'au niveau du conseil d'administration du projet,
       partiellement constitué de membres de SUSE @opensuse_guiding_principles. L'entreprise est
-      détenue par EQT AB @suse_private_equity, un fonds d'investissement suédois. Malgré ces liens,
-      les décisions guidant la direction du projet sont prises de façon communautaire et
-      démocratique @opensuse_members, et sont publiquement documentées. N'importe qui peut devenir
-      nouveau contributeur.
+      détenue par EQT AB @suse_private_equity, un fonds d'investissement suédois côté en bourse. Ces
+      liens ont un impact sur le soutien financier du projet, mais n'influencent pas les décisions
+      guidant la direction du projet, qui sont prises de façon communautaire et démocratique
+      @opensuse_members, et sont publiquement documentées. N'importe qui peut devenir nouveau
+      contributeur.
     - *Licence (5/5) :* openSUSE est sous licence GPLv2 @opensuse_license, garantissant que ses
       sources sont auditables, modifiables, et redistribuables, sans restrictions.
     - *Interopérabilité (5/5) :* Le format RPM utilisé pour la gestion des paquets logiciels est un

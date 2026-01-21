@@ -73,13 +73,13 @@ Ce financement de l'écosystème peut prendre plusieurs formes, qui doivent êtr
 de la DSI :
 
 1. La contribution : Détacher du temps de travail des développeur⸱euse⸱s et administrateur⸱ice⸱s
-  internes pour contribuer au code source, à la documentation ou au rapport de bugs des projets amonts
-  utilisés au sein du SI.
+  internes pour contribuer au code source, à la documentation ou au rapport de bugs des projets
+  amonts utilisés au sein du SI.
 
 2. Le financement : Souscrire à des contrats de support auprès de sociétés de services spécialisées
   ou à des éditeurs de logiciels libres. Même si le support n'est pas systématiquement sollicité, ce
-  financement agit comme une assurance et permet à ces entreprises de rémunérer les développeur⸱euse⸱s
-  qui maintiennent le code.
+  financement agit comme une assurance et permet à ces entreprises de rémunérer les
+  développeur⸱euse⸱s qui maintiennent le code.
 
 3. Le mécénat et les dons : Soutenir financièrement les fondations ou les associations qui portent
   les projets critiques de l'infrastructure.
@@ -243,10 +243,10 @@ résiduelle.
 === Inversion de la norme et gestion des exceptions
 
 La dernière phase intervient lorsque la masse critique d'utilisateur⸱ice⸱s est atteinte et que la
-maturité de la solution est avérée. La logique de mise à disposition du poste s'inverse alors
-pour instituer le poste de travail GNU/Linux comme le standard par défaut de l'organisation. Dès
-lors, l'attribution d'un poste Windows ne relève plus d'un choix mais devient une exception qui doit
-être formellement justifiée par des impératifs métiers bloquants ou des incompatibilités logicielles
+maturité de la solution est avérée. La logique de mise à disposition du poste s'inverse alors pour
+instituer le poste de travail GNU/Linux comme le standard par défaut de l'organisation. Dès lors,
+l'attribution d'un poste Windows ne relève plus d'un choix mais devient une exception qui doit être
+formellement justifiée par des impératifs métiers bloquants ou des incompatibilités logicielles
 insolubles. Généralement les besoins métiers spécifiques nécessitent un maintien autour de 10 % à 15
 % des postes Windows pour des usages spécifiques.
 

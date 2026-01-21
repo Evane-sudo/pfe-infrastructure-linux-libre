@@ -2,13 +2,18 @@
 
 == Brique fonctionnelle : Sécurité des Endpoints (EDR/XDR)
 
-Cette section analyse les solutions de détection et de réponse aux incidents (EDR/XDR). L'objectif est de remplacer des solutions propriétaires comme Microsoft Defender ou CrowdStrike par une solution assurant une télémétrie transparente et une maîtrise totale des données.
+Cette section analyse les solutions de détection et de réponse aux incidents (EDR/XDR). L'objectif
+est de remplacer des solutions propriétaires comme Microsoft Defender ou CrowdStrike par une
+solution assurant une télémétrie transparente et une maîtrise totale des données.
 
-L'analyse se base sur la capacité des outils à répondre aux fonctions principales (FIM, détection comportementale, réponse active) tout en respectant les contraintes de ressources et de compatibilité Linux.
+L'analyse se base sur la capacité des outils à répondre aux fonctions principales (FIM, détection
+comportementale, réponse active) tout en respectant les contraintes de ressources et de
+compatibilité Linux.
 
 === Wazuh
 
-Wazuh est une plateforme de sécurité unifiée (XDR/SIEM) née d'un fork d'OSSEC. C'est le standard de facto de l'Open Source.
+Wazuh est une plateforme de sécurité unifiée (XDR/SIEM) née d'un fork d'OSSEC. C'est le standard de
+facto de l'Open Source.
 
 #fact-sheet(
   "Wazuh",
@@ -17,10 +22,14 @@ Wazuh est une plateforme de sécurité unifiée (XDR/SIEM) née d'un fork d'OSSE
   "Communautaire. Support pro disponible.",
   80,
   [
-    - *Données (3,33/5)* : Architecture On-Premise totale. L'organisation possède toute la chaîne, de l'agent au stockage. Aucune télémétrie sortante.
-    - *Gouvernance (1,66/5)* : Piloté par Wazuh Inc (USA). Bien que le code soit ouvert, la gouvernance reste privée.
-    - *Licence (5/5)* : GPLv2. Logiciel libre strict. Toutes les fonctionnalités (même Enterprise) sont incluses.
-    - *Interopérabilité (4,5/5)* : Utilise JSON et une API REST complète. Intégration aisée avec TheHive, Cortex, Grafana.
+    - *Données (3,33/5)* : Architecture On-Premise totale. L'organisation possède toute la chaîne,
+      de l'agent au stockage. Aucune télémétrie sortante.
+    - *Gouvernance (1,66/5)* : Piloté par Wazuh Inc (USA). Bien que le code soit ouvert, la
+      gouvernance reste privée.
+    - *Licence (5/5)* : GPLv2. Logiciel libre strict. Toutes les fonctionnalités (même Enterprise)
+      sont incluses.
+    - *Interopérabilité (4,5/5)* : Utilise JSON et une API REST complète. Intégration aisée avec
+      TheHive, Cortex, Grafana.
     - *Coût (5/5)* : Licence 0€. Modèle économique basé sur le service. TCO maîtrisé.
     - *Pérennité (4,5/5)* : Communauté massive, releases fréquentes. Risque technologique nul.
   ],
@@ -29,7 +38,8 @@ Wazuh est une plateforme de sécurité unifiée (XDR/SIEM) née d'un fork d'OSSE
 
 === HarfangLab
 
-HarfangLab est un EDR français certifié par l'ANSSI, conçu pour l'excellence technique et la faible empreinte ressource.
+HarfangLab est un EDR français certifié par l'ANSSI, conçu pour l'excellence technique et la faible
+empreinte ressource.
 
 #fact-sheet(
   "HarfangLab",
@@ -38,19 +48,24 @@ HarfangLab est un EDR français certifié par l'ANSSI, conçu pour l'excellence 
   "Commercial (Abonnement)",
   57.5,
   [
-    - *Données (5/5)* : Société de droit français. Hébergement On-Premise ou Cloud SecNumCloud. Immunité au Cloud Act.
+    - *Données (5/5)* : Société de droit français. Hébergement On-Premise ou Cloud SecNumCloud.
+      Immunité au Cloud Act.
     - *Gouvernance (3/5)* : PME européenne indépendante. Roadmap claire mais gouvernance privée.
-    - *Licence (0/5)* : Code fermé. L'audit complet est impossible sans accord spécifique. Pas de libertés logicielles.
-    - *Interopérabilité (2,75/5)* : API documentée et connecteurs, mais pas de standards ouverts intrinsèques.
+    - *Licence (0/5)* : Code fermé. L'audit complet est impossible sans accord spécifique. Pas de
+      libertés logicielles.
+    - *Interopérabilité (2,75/5)* : API documentée et connecteurs, mais pas de standards ouverts
+      intrinsèques.
     - *Coût (3/5)* : Licence commerciale récurrente (OPEX). Coût non négligeable comparé au libre.
-    - *Pérennité (3,5/5)* : Entreprise en croissance (Scale-up), mais ne dispose pas de la communauté massive d'un projet historique.
+    - *Pérennité (3,5/5)* : Entreprise en croissance (Scale-up), mais ne dispose pas de la
+      communauté massive d'un projet historique.
   ],
   "HarfangLab est le choix 'Performance & Souveraineté'. Techniquement très abouti (Agent Rust, inspection mémoire), il est idéal pour les OIV. Cependant, son caractère propriétaire et son coût le placent en second choix derrière Wazuh pour un projet priorisant le Logiciel Libre.",
 )
 
 === Elastic Security
 
-Elastic Security est le module de sécurité de la suite Elastic (ELK), passant de la gestion de logs au XDR.
+Elastic Security est le module de sécurité de la suite Elastic (ELK), passant de la gestion de logs
+au XDR.
 
 #fact-sheet(
   "Elastic Security",
@@ -61,7 +76,8 @@ Elastic Security est le module de sécurité de la suite Elastic (ELK), passant 
   [
     - *Données (3,33/5)* : Hébergement On-Premise possible. Contrôle total des index.
     - *Gouvernance (1,33/5)* : Société cotée (NYSE). Pressions financières dictant la roadmap.
-    - *Licence (2,33/5)* : N'est plus Open Source (OSI). Licence 'Source Available' restrictive sur l'usage commercial.
+    - *Licence (2,33/5)* : N'est plus Open Source (OSI). Licence 'Source Available' restrictive sur
+      l'usage commercial.
     - *Interopérabilité (5/5)* : Standard de marché (ECS). Écosystème de connecteurs immense.
     - *Coût (3/5)* : Modèle complexe. Fonctions avancées (ML) souvent payantes.
     - *Pérennité (4,5/5)* : Référence mondiale incontournable de la Data.
@@ -71,7 +87,8 @@ Elastic Security est le module de sécurité de la suite Elastic (ELK), passant 
 
 === Synthèse et Recommandation EDR
 
-L'analyse comparative inclut également les leaders du marché (Microsoft Defender, CrowdStrike) pour illustrer l'écart en matière de souveraineté.
+L'analyse comparative inclut également les leaders du marché (Microsoft Defender, CrowdStrike) pour
+illustrer l'écart en matière de souveraineté.
 
 #figure(
   table(
@@ -87,7 +104,10 @@ L'analyse comparative inclut également les leaders du marché (Microsoft Defend
   caption: [Comparatif synthétique des scores EDR],
 )
 
-*Recommandation :* *Wazuh* est retenu comme la solution cible (Note 81/100). Il offre le meilleur compromis entre couverture fonctionnelle (FIM, Réponse active), maîtrise des coûts et indépendance technologique. *HarfangLab* (58/100) reste une alternative crédible si des besoins de performance extrêmes ou une certification ANSSI deviennent bloquants.
+*Recommandation :* *Wazuh* est retenu comme la solution cible (Note 81/100). Il offre le meilleur
+compromis entre couverture fonctionnelle (FIM, Réponse active), maîtrise des coûts et indépendance
+technologique. *HarfangLab* (58/100) reste une alternative crédible si des besoins de performance
+extrêmes ou une certification ANSSI deviennent bloquants.
 
 #radar_solutions(
   titre: "Comparatif des solutions EDR",

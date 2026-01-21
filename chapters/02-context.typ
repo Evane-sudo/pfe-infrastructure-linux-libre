@@ -59,7 +59,7 @@ témoignent des déploiements d'envergure réussis en France.
   vie des logiciels et une indépendance vis-à-vis des éditeurs.
 
 - *Les Villes de Fontaine et d'Échirolles :* Ces collectivités ont mené une migration basée sur une
-  volonté politique forte d'autonomie stratégique et de service public. Le retour d'expérience montre
-  une très forte satisfaction des utilisateurs (notée 4,5/5) et une simplification de l'administration
-  technique du parc (mises à jour facilitées, meilleure sécurité). La stratégie de changement
-  progressif et non forcé a été un facteur clé de leur succès.
+  volonté politique forte d'autonomie stratégique et de service public. Le retour d'expérience
+  montre une très forte satisfaction des utilisateurs (notée 4,5/5) et une simplification de
+  l'administration technique du parc (mises à jour facilitées, meilleure sécurité). La stratégie de
+  changement progressif et non forcé a été un facteur clé de leur succès.

@@ -1,14 +1,19 @@
-flake-check:
+formatting:
   image: nixos/nix
   script:
     - nix --extra-experimental-features 'nix-command flakes' flake check
 
-compilation:
+build:
+  variables:
+    OUTPUT: audit de souveraineté.pdf
   image: nixos/nix
   script:
     - nix --extra-experimental-features 'nix-command flakes' build
     # copy the symlinked PDF to the current directory
-    - cp result result.pdf
+    - cp result "$OUTPUT"
   artifacts:
     paths:
-      - result.pdf
+      - $OUTPUT
+  environment:
+    name: ${CI_COMMIT_REF_SLUG}/PDF
+    url: https://gitlab.com/pfe25-t-507/rapport/-/jobs/${CI_JOB_ID}/artifacts/file/${OUTPUT}

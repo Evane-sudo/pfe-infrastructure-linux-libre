@@ -32,7 +32,9 @@ préconisé par l'éditeur. Le schéma ci-dessous illustre les interactions flux
 L’analyse détaillée met en évidence une centralité forte de l’écosystème Microsoft, qui agit comme
 la colonne vertébrale de l'architecture autour de trois axes majeurs :
 
-=== Zone Administration Elle constitue le centre névralgique de la gestion du cycle de vie :
+=== Zone Administration
+
+Elle constitue le centre névralgique de la gestion du cycle de vie :
 - *Identité et authentification* : Socle hybride reposant sur l'Active Directory (ADDS) enrichi par
   Entra ID pour la gestion moderne (SSO, MFA, synchronisation).
 - *Gestion de parc (UEM)* : Duo SCCM/MECM pour le déploiement lourd et Intune pour la conformité,
@@ -42,14 +44,16 @@ la colonne vertébrale de l'architecture autour de trois axes majeurs :
 - *Pilotage de la Sécurité* : Consoles de gestion des menaces (XDR/SIEM) pilotant les politiques de
   défense (Defender for Endpoint) et la remontée d'alertes.
 
-=== Zone Poste de Travail Le terminal, standardisé sous *Windows 11*, agrège les politiques de
-sécurité et de configuration :
+=== Zone Poste de Travail
+
+Le terminal, standardisé sous *Windows 11*, agrège les politiques de sécurité et de configuration :
 - Application des GPO et chiffrement BitLocker.
 - Exécution des agents de sécurité (Microsoft Defender, EDR/Antivirus tiers).
 - Réception des configurations centralisées et des mises à jour.
 
-=== Zone Services (Cloud & Applications) L'environnement de travail de l'utilisateur repose
-désormais majoritairement sur du SaaS :
+=== Zone Services (Cloud & Applications)
+
+L'environnement de travail de l'utilisateur repose désormais majoritairement sur du SaaS :
 - *Productivité & Fichiers* : Suite Office 365, OneDrive et DFS pour le stockage.
 - *Collaboration* : Teams et Exchange Online pour la communication unifiée.
 

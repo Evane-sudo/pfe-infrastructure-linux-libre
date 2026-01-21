@@ -250,7 +250,7 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
     - *Gouvernance (4/5)* : Projets structurés, roadmaps actives.
     - *Licence (5/5)* : GPLv3, audit complet.
     - *Interopérabilité (4/5)* : Puissant via API, mais orientation forte “fleet/infra” et intégration Debian à cadrer.
-    - *Coût (3/5)* : Licence 0€ mais OPEX plus élevé (stack lourde).
+    - *Coût (3/5)* : Licence 0€ mais coûts d'exploitation plus élevés (stack lourde).
     - *Pérennité (4/5)* : Projets pérennes, mais complexité et dépendances plus importantes.
   ],
   "Foreman est très pertinent pour des besoins d’orchestration et de gestion de parc à grande échelle, mais il peut être surdimensionné pour un provisioning Debian/Scibian orienté sobriété et maîtrise opérationnelle.",
@@ -442,7 +442,7 @@ service…), en ajoutant les paramètres, Rudder s’occupe du reste.
   "Rudder (Normation)",
   "France / Union Européenne 🇫🇷 🇪🇺",
   "Apache 2.0 / Propriétaire (plugins)",
-  "Souscription par noeud avec support & plugins supplémentaires.",
+  "Souscription par nœud avec support & plugins supplémentaires.",
   68,
   [
     - *Maîtrise des données & Juridiction (4.34/5)* : Rudder est une solution éditée par une PME

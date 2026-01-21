@@ -90,7 +90,7 @@ stratégiques :
 
 - *Forcer la décision* : Cette contrainte oblige l'auditeur à arbitrer.
 - *Valoriser les sauts qualitatifs* : L'échelle 0-1-3-5 permet de pondérer plus lourdement les
-  progrès qu'une échelle linéaire classique. Le passage du statut "Risque Élévé" (1) au statut "Risque
+  progrès qu'une échelle linéaire classique. Le passage du statut "Risque Élevé" (1) au statut "Risque
   Mitigé" (3) représente un saut de maturité majeur qui mérite d'être mathématiquement valorisé.
 - *Garantir la nuance finale* : Si l'évaluation de chaque pilier est stricte ("en escalier"), la
   note globale de la solution (le total des 6 piliers) offre, elle, une finesse de lecture sur 100.
@@ -217,7 +217,7 @@ six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargea
     criteria_table(
       "AS3-2",
       "Accessibilité du code source",
-      "Disponibilité du source code pour audit de sécurité ou correction de bugs.",
+      "Disponibilité du code source pour audit de sécurité ou correction de bugs.",
       "Code secret. Audit impossible par des tiers.",
       "Code accessible uniquement sous accord de confidentialité (NDA).",
       "Code consultable après autorisation.",

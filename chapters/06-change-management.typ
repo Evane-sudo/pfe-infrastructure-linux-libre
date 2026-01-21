@@ -149,7 +149,7 @@ standard s'impose de lui-même par sa pertinence opérationnelle et non par la c
 
 == Gestion du capital humain et traitement des résistances
 
-L’analyse des différents retour révèle que la résistance au changement la plus critique ne provient
+L’analyse des différents retours révèle que la résistance au changement la plus critique ne provient
 pas nécessairement des utilisateur⸱ice⸱s finaux, mais paradoxalement des équipes techniques. Le
 passage à un environnement à base de logiciels libres peut être perçu par les administrateur⸱ice⸱s
 système comme une obsolescence de leurs compétences acquises sur les écosystèmes propriétaires,
@@ -243,15 +243,15 @@ résiduelle.
 === Inversion de la norme et gestion des exceptions
 
 La dernière phase intervient lorsque la masse critique d'utilisateur⸱ice⸱s est atteinte et que la
-maturité de la solution est avérée. La logique de de mise à disposition du poste s'inverse alors
+maturité de la solution est avérée. La logique de mise à disposition du poste s'inverse alors
 pour instituer le poste de travail GNU/Linux comme le standard par défaut de l'organisation. Dès
 lors, l'attribution d'un poste Windows ne relève plus d'un choix mais devient une exception qui doit
 être formellement justifiée par des impératifs métiers bloquants ou des incompatibilités logicielles
 insolubles. Généralement les besoins métiers spécifiques nécessitent un maintien autour de 10 % à 15
 % des postes Windows pour des usages spécifiques.
 
-Cette méthode de déploiment progressive permet de migrer la majorité de l'organisation vers un
-environnement GNU/Linux tout en assurant la continuité opérationelle sans contraindre ni brusquer
+Cette méthode de déploiement progressive permet de migrer la majorité de l'organisation vers un
+environnement GNU/Linux tout en assurant la continuité opérationnelle sans contraindre ni brusquer
 les utilisateur⸱ice⸱s.
 
 == Continuité de service et blocages techniques résiduels

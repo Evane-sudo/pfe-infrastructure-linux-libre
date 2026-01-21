@@ -4,15 +4,23 @@
 
 = Méthodologie d'évaluation et de notation
 
-Cette section détaille le cadre théorique et les métriques utilisées pour évaluer l'autonomie stratégique numérique des solutions auditées.
+Cette section détaille le cadre théorique et les métriques utilisées pour évaluer l'autonomie
+stratégique numérique des solutions auditées.
+// TODO: Reprendre l'introduction du chapitre pour mieux décrire ce qui est en jeu ici dire que on a
+// va présenter le cadre théorique de l'étude (le vocabulaire, les termes etc.), et le cadre
+// analytique (création de l'ias)
 
 == Définition des notions clés
 
-La précision terminologique est critique dans un contexte où le terme "souveraineté" est de plus en plus souvent utilisé comme un argument marketing, du "sovereign washing" @tuta.
+La précision terminologique est critique dans un contexte où le terme "souveraineté" est de plus en
+plus souvent utilisé comme un argument marketing, du "sovereign washing" @tuta.
 
 === Logiciel Libre, Open Source et Propriétaire
 
-Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisateur. Si l'accès au code source est une condition _sine qua non_ de l'auditabilité, c'est bien la nature juridique de la licence qui accorde (ou non) les "4 libertés" fondamentales.
+Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisateur⸱ice. Si l'accès au
+code source est une condition _sine qua non_ de l'auditabilité, c'est bien la nature juridique de la
+licence qui accorde (ou non) les "4 libertés" fondamentales.
+// TODO: Reformuler ça c'est pas très clair à la relecture
 
 #figure(
   table(
@@ -24,45 +32,76 @@ Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisate
     table.header([*Type*], [*Caractéristiques*], [*Impact*]),
     [*Propriétaire*],
     [Code fermé ("Boîte noire"), interdiction de modification, droit d'usage révocable.],
-    [#text(fill: red)[*Dépendance totale*]. \ Audit de sécurité impossible par un tiers de confiance.],
+    [#text(fill: red)[*Dépendance totale*]. \ Audit de sécurité impossible par un tiers de
+      confiance.],
 
     [*Open Source*],
     [Modèle de développement. Code visible, souvent pragmatique, mais parfois restrictif (Open Core).],
-    [#text(fill: orange)[*Transparence partielle*]. \ Des briques propriétaires peuvent être cachées. Ce mode ne permet pas de garantir la pérennité d'accès et d'utilisation du logiciel.],
+    [#text(fill: orange)[*Transparence partielle*]. \ Des briques propriétaires peuvent être
+      cachées. Ce mode ne permet pas de garantir la pérennité d'accès et d'utilisation du logiciel.],
 
     [*Logiciel Libre*],
     [Approche philosophique Liberté d'utiliser, étudier, modifier et redistribuer.],
-    [#text(fill: green)[*Maîtrise totale*]. \ Garantie de pérennité (fork possible) et d'indépendance.],
+    [#text(fill: green)[*Maîtrise totale*]. \ Garantie de pérennité (fork possible) et
+      d'indépendance.],
   ),
   caption: [Comparaison des modèles de distribution logicielle],
 )
 
 === Souveraineté Numérique et Autonomie Stratégique
 
-Il est impératif de distinguer la posture politique de la capacité opérationnelle, distinction soulignée par les travaux récents sur la géopolitique du numérique @coelho_livre.
+Il est impératif de distinguer la posture politique de la capacité opérationnelle, distinction
+soulignée par les travaux récents sur la géopolitique du numérique @coelho_livre.
 
-- *Souveraineté Numérique :* Capacité de l'État ou de l'organisation à faire respecter ses droits et sa législation dans le cyberespace. Elle s'oppose à l'extra-territorialité du droit (ex: Cloud Act @cloud_act). C'est une notion juridique.
-- *Autonomie Stratégique :* Capacité à agir librement, à choisir ses dépendances et à ne pas être soumis à la coercition d'un tiers (fournisseur ou état étranger). L'objectif n'est pas l'autarcie, mais la maîtrise des dépendances critiques. C'est une notion opérationnelle.
+- *Souveraineté Numérique :* Capacité de l'État ou de l'organisation à faire respecter ses droits et
+  sa législation dans le cyberespace. Elle s'oppose à l'extra-territorialité du droit (ex: Cloud Act
+  @cloud_act). C'est une notion juridique.
+- *Autonomie Stratégique :* Capacité à agir librement, à choisir ses dépendances et à ne pas être
+  soumis à la coercition d'un tiers (fournisseur ou état étranger). L'objectif n'est pas l'autarcie,
+  mais la maîtrise des dépendances critiques. C'est une notion opérationnelle.
 
-Dans cette perspective, le logiciel libre s'impose comme le seul levier technologique capable de concrétiser l'autonomie stratégique d'une organisation. Contrairement au modèle propriétaire, qui maintient l'utilisateur dans une dépendance contractuelle et technique vis-à-vis de l'éditeur, ou à certaines formes d'Open Source conservant des verrous commerciaux, le logiciel libre transfère la maîtrise intégrale de l'outil à l'organisation. En garantissant juridiquement les libertés d'étude, de modification et de redistribution, il offre une assurance contre l'obsolescence programmée ou l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (fork). Cette capacité à auditer le code et à en maintenir l'évolution en interne ou via un tiers constitue la condition sine qua non pour s'affranchir de toute coercition extérieure et choisir ses dépendances sans les subir.
+Dans cette perspective, le logiciel libre s'impose comme le seul levier technologique capable de
+concrétiser l'autonomie stratégique d'une organisation. Contrairement au modèle propriétaire, qui
+maintient l'organisation dans une dépendance contractuelle et technique vis-à-vis de l'éditeur, ou à
+certaines formes d'Open Source conservant des verrous commerciaux, le logiciel libre transfère la
+maîtrise intégrale de l'outil à l'organisation. En garantissant juridiquement les libertés d'étude,
+de modification et de redistribution, il offre une assurance contre l'obsolescence programmée ou
+l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (fork). Cette
+capacité à auditer le code et à en maintenir l'évolution en interne ou via un tiers constitue la
+condition sine qua non pour s'affranchir de toute coercition extérieure et choisir ses dépendances
+sans les subir.
 
-L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le choix de ses outils numériques afin d'assurer une maîtrise des dépendances critiques.
+L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le
+choix de ses outils numériques afin d'assurer une maîtrise des dépendances critiques.
 
 == Construction de l'Indice d'Autonomie Stratégique (IAS)
 
-Dans un contexte géopolitique instable, la dépendance technologique constitue un risque critique pour un Opérateur d'Importance Vitale (OIV). Inspiré par les travaux du Cigref @cigref2025, du "Cloud Sovereignty Framework" @eu_cloud_sov de l'UE et du référentiel SecNumCloud @anssi_secnumcloud de l'ANSSI, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
+Dans un contexte géopolitique instable, la dépendance technologique constitue un risque critique
+pour un Opérateur d'Importance Vitale (OIV). Inspiré par les travaux du Cigref @cigref2025, du
+"Cloud Sovereignty Framework" @eu_cloud_sov de l'UE et du référentiel SecNumCloud @anssi_secnumcloud
+de l'ANSSI, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
 
-Cet indicateur permet d'objectiver le choix des briques logicielles selon six piliers, dépassant la simple analyse fonctionnelle ou financière.
+Cet indicateur permet d'objectiver le choix des briques logicielles selon six piliers, dépassant la
+simple analyse fonctionnelle ou financière.
 
-Nous avons fait le choix méthodologique d'une échelle discrète, interdisant les notes intermédiaires (comme 2 ou 4) lors de l'évaluation unitaire des critères. Ce parti pris répond à trois objectifs stratégiques :
+Nous avons fait le choix méthodologique d'une échelle discrète, interdisant les notes intermédiaires
+(comme 2 ou 4) lors de l'évaluation unitaire des critères. Ce parti pris répond à trois objectifs
+stratégiques :
 
 - *Forcer la décision* : Cette contrainte oblige l'auditeur à arbitrer.
-- *Valoriser les sauts qualitatifs* : L'échelle 0-1-3-5 permet de pondérer plus lourdement les progrès qu'une échelle linéaire classique. Le passage du statut "Risque Élévé" (1) au statut "Risque Mitigé" (3) représente un saut de maturité majeur qui mérite d'être mathématiquement valorisé.
-- *Garantir la nuance finale* : Si l'évaluation de chaque pilier est stricte ("en escalier"), la note globale de la solution (le total des 6 piliers) offre, elle, une finesse de lecture sur 100.
+- *Valoriser les sauts qualitatifs* : L'échelle 0-1-3-5 permet de pondérer plus lourdement les
+  progrès qu'une échelle linéaire classique. Le passage du statut "Risque Élévé" (1) au statut "Risque
+  Mitigé" (3) représente un saut de maturité majeur qui mérite d'être mathématiquement valorisé.
+- *Garantir la nuance finale* : Si l'évaluation de chaque pilier est stricte ("en escalier"), la
+  note globale de la solution (le total des 6 piliers) offre, elle, une finesse de lecture sur 100.
 
-L’indice final est ramené sur une base 100 afin de permettre une comparaison homogène entre différentes catégories de produits.
+L’indice final est ramené sur une base 100 afin de permettre une comparaison homogène entre
+différentes catégories de produits.
 
-Contrairement à une approche par coefficients fixes, l’IAS utilise une pondération dynamique basée sur la pertinence : si un critère est jugé "Non Concerné" pour une brique logicielle donnée, il est exclu du calcul. Cette exclusion recalibre automatiquement le poids relatif des autres piliers, garantissant que la note finale ne reflète que les enjeux réels de la solution auditée.
+Contrairement à une approche par coefficients fixes, l’IAS utilise une pondération dynamique basée
+sur la pertinence : si un critère est jugé "Non Concerné" pour une brique logicielle donnée, il est
+exclu du calcul. Cette exclusion recalibre automatiquement le poids relatif des autres piliers,
+garantissant que la note finale ne reflète que les enjeux réels de la solution auditée.
 
 #set align(center)
 $
@@ -72,17 +111,27 @@ $
 
 == Les 6 Piliers de l'Indice d'Autonomie Stratégique
 
-L'évaluation des solutions repose sur une décomposition multidimensionnelle de la "Souveraineté". Chaque pilier répond à une question vitale pour l'organisation :
+L'évaluation des solutions repose sur une décomposition multidimensionnelle de la "Souveraineté".
+Chaque pilier répond à une question vitale pour l'organisation :
 
-1. *AS1 | Maîtrise des données et Juridiction* : Sommes-nous protégés contre l'ingérence d'États tiers ? (Analyse de la nationalité, de l'hébergement et du chiffrement).
-2. *AS2 | Gouvernance* : Qui décide du futur de nos outils ? (Structure de l'éditeur, transparence de la roadmap et contrôle de l'actionnariat).
-3. *AS3 | Licence & Ouverture* : Avons-nous le droit de voir, modifier et repartir avec le code ? (Nature de la licence et accessibilité réelle du code source).
-4. *AS4 | Interopérabilité & Réversibilité* : Pouvons-nous changer de solution sans douleur ? (Usage de standards ouverts, qualité des API et facilité d'export des données).
-5. *AS5 | Coût & Support* : Maîtrisons-nous la trajectoire financière ? (Modèle de facturation et existence d'un écosystème d'experts indépendant de l'éditeur).
-6. *AS6 | Pérennité & Sobriété* : La solution est-elle durable et responsable ? (Dynamisme de la communauté, diversité des financements et éco-conception).
+1. *AS1 | Maîtrise des données et Juridiction* : Sommes-nous protégés contre l'ingérence d'États
+  tiers ? (Analyse de la nationalité, de l'hébergement et du chiffrement).
+2. *AS2 | Gouvernance* : Qui décide du futur de nos outils ? (Structure de l'éditeur, transparence
+  de la roadmap et contrôle de l'actionnariat).
+3. *AS3 | Licence & Ouverture* : Avons-nous le droit de voir, modifier et repartir avec le code ?
+  (Nature de la licence et accessibilité réelle du code source).
+4. *AS4 | Interopérabilité & Réversibilité* : Pouvons-nous changer de solution sans douleur ? (Usage
+  de standards ouverts, qualité des API et facilité d'export des données).
+5. *AS5 | Coût & Support* : Maîtrisons-nous la trajectoire financière ? (Modèle de facturation et
+  existence d'un écosystème d'experts indépendant de l'éditeur).
+6. *AS6 | Pérennité & Sobriété* : La solution est-elle durable et responsable ? (Dynamisme de la
+  communauté, diversité des financements et éco-conception).
 
-L'évaluation des solutions du marché pour chaque brique logicielle repose sur l'analyse croisée de six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargeable ici @grille_eval_ias.
+L'évaluation des solutions du marché pour chaque brique logicielle repose sur l'analyse croisée de
+six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargeable ici
+@grille_eval_ias.
 
+// NOTE: C'est interminable de lire ça, est-ce qu'il faut pas le basculer en annexe ?
 #pillar_box(
   "AS1 : Maîtrise des données et juridiction",
   "Objectif : Évaluer l'exposition aux lois extra-européennes et le contrôle technique sur les données.",
@@ -311,16 +360,24 @@ L'évaluation des solutions du marché pour chaque brique logicielle repose sur 
 
 == Interprétation et Limites : Distinguer Souveraineté et Performance
 
-Il est fondamental de dissocier la note IAS de la qualité intrinsèque d'une solution. L'IAS mesure la résilience et l'indépendance, et non la performance fonctionnelle ou l'expérience utilisateur.
+Il est fondamental de dissocier la note IAS de la qualité intrinsèque d'une solution. L'IAS mesure
+la résilience et l'indépendance, et non la performance fonctionnelle ou l'expérience utilisateur⸱ice.
 
-Une note faible ne signifie pas que le produit est "mauvais" ou inefficace. Elle signale une dette de souveraineté.
+Une note faible ne signifie pas que le produit est "mauvais" ou inefficace. Elle signale une dette
+de souveraineté.
 
 Cette distinction est cruciale pour la lecture des résultats :
 
-- *Le cas du "Standard du marché"* : Une solution propriétaire leader (type Microsoft 365 ou CrowdStrike) peut offrir des fonctionnalités de pointe et une ergonomie excellente, tout en obtenant un score IAS critique (proche de 0/100). Cela indique que l'usage de cet outil, bien que confortable, place l'organisation dans une situation de dépendance forte et subie.
+- *Le cas du "Standard du marché"* : Une solution propriétaire leader (type Microsoft 365 ou
+  CrowdStrike) peut offrir des fonctionnalités de pointe et une ergonomie excellente, tout en obtenant
+  un score IAS critique (proche de 0/100). Cela indique que l'usage de cet outil, bien que
+  confortable, place l'organisation dans une situation de dépendance forte et subie.
 
-- *Le choix éclairé* : L'objectif de l'IAS n'est pas d'interdire dogmatiquement les solutions ayant un score faible, mais de transformer une dépendance invisible en un risque géré. Si une solution à faible score est retenue pour des raisons opérationnelles impératives (absence d'alternative crédible), ce choix devient une "prise de risque acceptée" qui devra être documentée et potentiellement compensée par d'autres mesures de sécurité.
+- *Le choix éclairé* : L'objectif de l'IAS n'est pas d'interdire dogmatiquement les solutions ayant
+  un score faible, mais de transformer une dépendance invisible en un risque géré. Si une solution à
+  faible score est retenue pour des raisons opérationnelles impératives (absence d'alternative
+  crédible), ce choix devient une "prise de risque acceptée" qui devra être documentée et
+  potentiellement compensée par d'autres mesures de sécurité.
 
-Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politique et stratégique de son adoption pour un Opérateur d'Importance Vitale.
-
-#pagebreak(weak: true)
+Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politique et stratégique de
+son adoption pour un Opérateur d'Importance Vitale.

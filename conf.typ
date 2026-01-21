@@ -43,13 +43,10 @@
     set text(fill: primary-color, weight: "bold")
     if it.level == 1 {
       pagebreak(weak: true)
-      v(1em)
       text(size: 18pt)[#it]
-      v(0.5em)
       line(length: 100%, stroke: 1pt + primary-color)
       v(1em)
     } else {
-      v(0.5em)
       text(size: 14pt)[#it]
       v(0.5em)
     }
@@ -93,11 +90,6 @@
         "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
       )[*Licence Creative Commons Attribution - Partage dans les Mêmes Conditions*]
     ]
-    #v(0.5em)
-    // Insertion de l'image (ajustez la largeur si nécessaire)
-
-    // Espace pour un logo éventuel
-    // #image("assets/logo.png", width: 40%)
 
     #v(2fr)
 

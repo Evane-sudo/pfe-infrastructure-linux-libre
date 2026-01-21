@@ -381,7 +381,7 @@ Puppet est une solution basée sur des agents installés sur les machines.
       sur Ruby. Bien que puissant pour la gestion d'état, ce langage crée une barrière à l'entrée et
       une dette technique (compétences rares). L'intégration nécessite souvent des modules
       spécifiques ou des développements en Ruby.
-    - *Coût (3/5) :* 
+    - *Coût (3/5) :*
       - *Enterprise :* Coûteux, tarification par nœud.
       - *Open Source :* Gratuit en licence, mais TCO (Total Cost of Ownership) élevé. La maintenance
         de la stack technique (Java/Jetty, PuppetDB, PostgreSQL) et l'écriture du code Puppet demandent
@@ -443,12 +443,12 @@ service…), en ajoutant les paramètres, Rudder s’occupe du reste.
   "France / Union Européenne 🇫🇷 🇪🇺",
   "Apache 2.0 / Propriétaire (plugins)",
   "Souscription par noeud avec support & plugins supplémentaires.",
-  66,
+  68,
   [
     - *Maîtrise des données & Juridiction (4.34/5)* : Rudder est une solution éditée par une PME
       française. Le déploiement est réalisé On-Premise. Rudder n'envoie pas de télémétrie, il n'y a pas
       de traitement de quelconques données utilisateur.
-    - *Gouvernance (3.67/5)* : Bien que le projet soit sous licence libre, il est très dépendant de
+    - *Gouvernance (4.34/5)* : Bien que le projet soit sous licence libre, il est très dépendant de
       l'entreprise éditrice Normation. Toutefois, la prise de décision est tournée vers la
       communauté. La roadmap est publique et il existe de nombreux échanges actifs entre l'éditeur
       et la communauté.
@@ -479,9 +479,17 @@ solutions correspondant à des besoins différents.
     stroke: none,
     table.header([], [*Ansible*], [*Puppet*], [*OpenVox*], [*Rudder*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score global*], score-badge(71), score-badge(47), score-badge(77.2), score-badge(66),
-    [*Juridiction*], [🇺🇸 US], [🇺🇸 US], [International 🌐],[🇪🇺 EU],
-    [*Approche*], [Push & Pull (SSH)], [Pull (Agent)], [Pull (Agent)], [Pull (Agent)],
+    [*Score global*],
+    score-badge(71),
+    score-badge(47),
+    score-badge(77.2),
+    score-badge(68),
+    [*Juridiction*], [🇺🇸 US], [🇺🇸 US], [International 🌐], [🇪🇺 EU],
+    [*Approche*],
+    [Push & Pull (SSH)],
+    [Pull (Agent)],
+    [Pull (Agent)],
+    [Pull (Agent)],
   ),
   caption: [Comparatif synthétique des scores IASSN],
 )
@@ -508,7 +516,7 @@ fermeture de l'écosystème.
   produits: (
     (name: "Ansible", value: (2.67, 1, 5, 4.5, 4.3, 3.5), color: "#2ecc71"),
     (name: "Puppet", value: (2.67, 0.33, 2.33, 3, 3, 2.5), color: "#ff0000"),
-    (name: "Rudder", value: (4.33, 3.67, 2.33, 3, 3.5, 3), color: "#3498db"),
+    (name: "Rudder", value: (4.33, 4.33, 2.33, 3, 3.5, 3), color: "#3498db"),
     (name: "OpenVox", value: (4, 5, 5, 3, 3.67, 2.5), color: "#d946ef"),
   ),
 )

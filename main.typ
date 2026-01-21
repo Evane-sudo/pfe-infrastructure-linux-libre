@@ -2,7 +2,7 @@
 
 #show: project.with(
   title: "Audit de souveraineté : Poste de Travail",
-  subtitle: "Analyse de dépendance et scénarios de migration autour du poste bureautique Linux",
+  subtitle: "Analyse de dépendance et scénarios de migration autour du poste de travail",
   authors: (
     "Luca Soler",
     "Antoine Grenouillet",
@@ -12,12 +12,14 @@
     "Evane Lipou",
   ),
   version: "1.0",
-  date: "24 Novembre 2025",
+  date: "06 Février 2025",
 )
 
+#include "chapters/01-executive-summary.typ"
 #include "chapters/02-context.typ"
 #include "chapters/03-methodology.typ"
 #include "chapters/04-state-of-play.typ"
 #include "chapters/05-compare.typ"
+#include "chapters/06-change-management.typ"
 
 #bibliography("data/references.bib", title: "Bibliographie", style: "ieee")

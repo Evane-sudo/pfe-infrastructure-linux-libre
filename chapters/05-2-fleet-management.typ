@@ -161,29 +161,23 @@ Linux Enterprise, donnant accès à des services et support professionnels.
 
 == Brique fonctionnelle : Gestion des politiques et configurations du parc
 
-Dans le cadre de la transition des postes de travail vers un écosystème GNU/Linux, l’abandon des outils Microsoft
-(MECM/SCCM, Intune) nécessite une refonte complète des mécanismes de gestion du parc.
+Dans le cadre de la transition des postes de travail vers un écosystème GNU/Linux, l’abandon des
+outils Microsoft (MECM/SCCM, Intune) nécessite une refonte des mécanismes de gestion du parc.
 
-Cette brique couvre l’ensemble des mécanismes permettant d’industrialiser le cycle de vie des postes de travail :
-déploiement initial (provisioning), configuration continue, maintien en condition opérationnelle et conformité.
-
-Dans ce contexte, l’adoption d’approches de type *Infrastructure as Code* (IaC) permet de garantir la
-reproductibilité, la traçabilité et la cohérence des configurations à grande échelle.
-
-Cette section évalue les solutions majeures du marché pour la configuration et l’orchestration du parc
-(*Ansible*, *Puppet* et *Rudder*), à l’aune de l’Indice d’Autonomie Stratégique.
+Cette brique couvre l’ensemble des mécanismes permettant d’industrialiser le cycle de vie des postes
+de travail. À savoir, le déploiement initial (provisioning), la configuration continue, ainsi que le
+maintien en condition opérationnelle et conformité.
 
 La grille d’évaluation IAS détaillée est accessible ici : @grille_eval_ias_outil_conf_poste
 
 === Provisioning des postes (déploiement initial)
-#v(0.6em)
 
 Le provisioning correspond à la phase initiale du cycle de vie du poste de travail.
-Il regroupe l’ensemble des mécanismes permettant de déployer automatiquement un poste GNU/Linux
+Il regroupe l’ensemble des mécanismes permettant de déployer automatiquement un poste GNU/Linux,
 depuis un état vierge, sans intervention manuelle.
 
-Cette étape couvre le démarrage réseau (PXE / iPXE), l’installation automatisée du système
-(Debian / Scibian), l’application des premières configurations et l’intégration du poste
+Cette étape couvre le démarrage via le réseau (PXE / iPXE @pxe), l’installation automatisée du
+système (Debian / Scibian), l’application des premières configurations et l’intégration du poste
 dans les briques centrales du système d’information (IAM, inventaire, configuration).
 
 Contrairement à la configuration continue, le provisioning est une opération ponctuelle
@@ -195,9 +189,10 @@ s’appuie exclusivement sur des outils libres, standards et auto-hébergés.
 
 
 === iPXE + Preseed + scripts
-#v(0.6em)
 
-Une chaîne iPXE + Preseed + scripts de post-installation permet d’automatiser intégralement l’installation Debian/Scibian : boot réseau, installation non interactive, configuration initiale, puis intégration aux briques centrales (IAM, inventaire, durcissement).
+Une chaîne iPXE + Preseed + scripts de post-installation permet d’automatiser intégralement
+l’installation Debian/Scibian : boot réseau, installation non interactive, configuration initiale,
+puis intégration aux briques centrales (IAM, inventaire, durcissement).
 
 #fact-sheet(
   "iPXE + Preseed + scripts",
@@ -219,7 +214,8 @@ Une chaîne iPXE + Preseed + scripts de post-installation permet d’automatiser
 === FAI (Fully Automated Install)
 #v(0.6em)
 
-FAI est un outil historique Debian permettant des installations totalement automatisées via des classes de configuration. Très flexible, il demande en contrepartie une expertise plus élevée.
+FAI est un outil historique Debian permettant des installations totalement automatisées via des
+classes de configuration. Très flexible, il demande en contrepartie une expertise plus élevée.
 
 #fact-sheet(
   "FAI (Fully Automated Install)",
@@ -239,9 +235,9 @@ FAI est un outil historique Debian permettant des installations totalement autom
 )
 
 === Foreman + Katello
-#v(0.6em)
 
-Foreman est une plateforme de provisioning et de gestion de cycle de vie (dashboard, API, orchestration). Très complète, mais plus lourde à opérer dans un contexte de poste Debian-like.
+Foreman est une plateforme de provisioning et de gestion de cycle de vie (dashboard, API,
+orchestration). Très complète, mais plus lourde à opérer dans un contexte de poste Debian-like.
 
 #fact-sheet(
   "Foreman + Katello",
@@ -261,7 +257,6 @@ Foreman est une plateforme de provisioning et de gestion de cycle de vie (dashbo
 )
 
 === Synthèse et Recommandation Provisioning
-#v(0.6em)
 
 #figure(
   table(
@@ -280,9 +275,12 @@ Foreman est une plateforme de provisioning et de gestion de cycle de vie (dashbo
   caption: [Comparatif synthétique des solutions de provisioning],
 )
 
-*Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note 28/30).
-Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et limite la complexité opérationnelle.
-*FAI* est une alternative crédible pour des scénarios avancés. *Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API) devient prioritaire.
+*Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note
+28/30).
+Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et limite la
+complexité opérationnelle.
+*FAI* est une alternative crédible pour des scénarios avancés. *Foreman* est à considérer uniquement
+si un besoin fort de plateforme centralisée (dashboard/API) devient prioritaire.
 
 #radar_solutions(
   titre: "Comparatif des solutions de provisioning",
@@ -305,7 +303,17 @@ Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian
   ),
 )
 
-#v(0.6em)
+== Configuration
+
+Tout au long du cycle de vie du poste de travail, la configuration continue, ainsi que le maintien
+en condition opérationnelle sont des besoins essentiels pour assurer la sécurité et la conformité du
+poste de travail.
+
+Dans ce contexte, l’adoption d’approches de type *Infrastructure as Code* (IaC) permet de garantir
+la reproductibilité, la traçabilité et la cohérence des configurations à grande échelle.
+
+Cette section évalue les solutions majeures du marché pour la configuration et l’orchestration du
+parc (*Ansible*, *Puppet*, *OpenVox*, et *Rudder*), à l’aune de l’Indice d’Autonomie Stratégique.
 
 === Ansible
 
@@ -354,28 +362,45 @@ Puppet est une solution basée sur des agents installés sur les machines.
 
 === Rudder
 
-Rudder est une solution française de "Continuous Configuration", conçue spécifiquement pour l'audit et la conformité. Contrairement à Puppet et Ansible, Rudder adopte une approche différente. Plutôt que d’apprendre un langage, il propose une interface web graphique où les serveurs peuvent être configurés à la souris. En sélectionnant le résultat attendu (installer un package, configurer un service…), en ajoutant les paramètres, Rudder s’occupe du reste.
+Rudder est une solution française de "Continuous Configuration", conçue spécifiquement pour l'audit
+et la conformité. Contrairement à Puppet et Ansible, Rudder adopte une approche différente. Plutôt
+que d’apprendre un langage, il propose une interface web graphique où les serveurs peuvent être
+configurés à la souris. En sélectionnant le résultat attendu (installer un package, configurer un
+service…), en ajoutant les paramètres, Rudder s’occupe du reste.
 
 #fact-sheet(
   "Rudder (Normation)",
   "France / Union Européenne 🇫🇷 🇪🇺",
   "Apache 2.0 / Propriétaire (plugins)",
   "Souscription par noeud avec support & plugins supplémentaires.",
-  64,
+  66,
   [
-    - *Données (4.34/5)* : Éditeur français, déploiement On-Premise. Données sous juridiction française/UE. Aucun hébergement ni télémétrie imposée. Conformité RGPD et non-soumission au Cloud Act.
-    - *Gouvernance (3.67/5)* : PME française indépendante. Gouvernance orientée communauté. Roadmap et échanges actifs. Reste toutefois moins structurée qu’un consortium/fondation.
-    - *Licence (2.34/5)* : Solution coeur libre avec des plugins propriétaires. Le modèle économique repose sur le support, l’expertise et les services.
-    - *Interopérabilité (3/5)* : API REST complète. Agents multiplateformes (Linux/Unix/Windows). Format déclaratif ouvert (YAML).
-    - *Coût (3/5)* : Coût par noeud à l'année avec accès à un support dédié.
-    - *Pérennité (3/5)* : Projet actif depuis plus de 10 ans, maintenu de façon continue par l'entreprise Normation. Communauté plus restreinte qu’Ansible et Puppet.
+    - *Maîtrise des données & Juridiction (4.34/5)* : Rudder est une solution éditée par une PME
+      française. Le déploiement est réalisé On-Premise. Rudder n'envoie pas de télémétrie, il n'y a pas
+      de traitement de quelconques données utilisateur.
+    - *Gouvernance (3.67/5)* : Bien que le projet soit sous licence libre, il est très dépendant de
+      l'entreprise éditrice Normation. Toutefois, la prise de décision est tournée vers la
+      communauté. La roadmap est publique et il existe de nombreux échanges actifs entre l'éditeur
+      et la communauté.
+    - *Licence (2.34/5)* : Solution Open-Core avec des plugins commerciaux sous licence
+      propriétaire. Le modèle économique repose sur le support, l’expertise et les services.
+    - *Interopérabilité (3.5/5)* : Rudder possède une API REST complète et documentée permettant de
+      d'automatiser de nombreuses actions actionables habituellement via l'interface graphique de
+      l'outil. L'agent Rudder est multiplateformes (compatible GNU/Linux et Windows).
+    - *Coût (3/5)* : L'entreprise propose plusieurs versions selon les besoins de l'organisation
+      (orientation sécurité, conformité réglementaire, ...), la tarification se calcule par noeud à
+      l'année et donne accès à un support dédié.
+    - *Pérennité (3/5)* : Le projet est développé depuis plus de 10 ans. Il est maintenu de façon
+      continue par l'entreprise Normation. Cependant, la taille de la communauté est bien plus
+      restreinte qu’Ansible ou Puppet.
   ],
   "Rudder est un candidat intéressant, notamment pour des équipes ops traditionnelles qui préfèrent une interface graphique au code. Pour une organisation qui doit qui prouver sa conformité lors d’audits (ISO 27001, PCI-DSS…).",
 )
 
 === Synthèse et Recommandation
 
-L'analyse des différentes solutions de configuration du poste de travail met en évidence des solutions correspondant à des besoins différents.
+L'analyse des différentes solutions de configuration du poste de travail met en évidence des
+solutions correspondant à des besoins différents.
 
 #figure(
   table(
@@ -384,7 +409,7 @@ L'analyse des différentes solutions de configuration du poste de travail met en
     stroke: none,
     table.header([], [*Ansible*], [*Puppet*], [*Rudder*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score global*], score-badge(71), score-badge(47), score-badge(64),
+    [*Score global*], score-badge(71), score-badge(47), score-badge(66),
     [*Juridiction*], [🇺🇸 US], [🇺🇸 US], [🇪🇺 EU],
     [*Approche*], [Push & Pull (SSH)], [Pull (Agent)], [Pull (Agent)],
   ),
@@ -392,17 +417,28 @@ L'analyse des différentes solutions de configuration du poste de travail met en
 )
 
 *Recommandation :*
-L'analyse croisée des solutions d’orchestration révèle l’absence de leader hégémonique sur l'ensemble des piliers de l'Indice d’Autonomie Stratégique. Le choix final de la brique dépendra donc d’un arbitrage entre maturité technologique et impératifs de souveraineté.
-Ansible s’impose comme le choix de la standardisation opérationnelle. Son architecture sans agent et l'omniprésence de ses compétences sur le marché facilitent une intégration rapide et garantissent une excellente interopérabilité. Toutefois, sa gouvernance centralisée aux États-Unis impose une acceptation du risque lié aux législations extraterritoriales.
-À l’inverse, Rudder se distingue par son adéquation aux enjeux de Maintien en Condition de Sécurité (MCS). En tant que solution française, elle offre les meilleures garanties en matière de souveraineté juridique. Son interface graphique constitue un levier d'adoption pertinent pour les équipes moins familières avec l'approche "Infrastructure as Code", bien que son modèle de tarification par nœud doive être mis en perspective avec les volumes du parc à gérer.
-Enfin, pour les infrastructures privilégiant une autonomie totale vis-à-vis des éditeurs commerciaux, OpenVox représente une alternative résiliente. En tant que fork libre, il permet de pérenniser les environnements basés sur Puppet tout en s'affranchissant des risques de fermeture de l'écosystème.
+L'analyse croisée des solutions d’orchestration révèle l’absence de leader hégémonique sur
+l'ensemble des piliers de l'Indice d’Autonomie Stratégique. Le choix final de la brique dépendra
+donc d’un arbitrage entre maturité technologique et impératifs de souveraineté. Ansible s’impose
+comme le choix de la standardisation opérationnelle. Son architecture sans agent et l'omniprésence
+de ses compétences sur le marché facilitent une intégration rapide et garantissent une excellente
+interopérabilité. Toutefois, sa gouvernance centralisée aux États-Unis impose une acceptation du
+risque lié aux législations extraterritoriales. À l’inverse, Rudder se distingue par son adéquation
+aux enjeux de Maintien en Condition de Sécurité (MCS). En tant que solution française, elle offre
+les meilleures garanties en matière de souveraineté juridique. Son interface graphique constitue un
+levier d'adoption pertinent pour les équipes moins familières avec l'approche "Infrastructure as
+Code", bien que son modèle de tarification par nœud doive être mis en perspective avec les volumes
+du parc à gérer. Enfin, pour les infrastructures privilégiant une autonomie totale vis-à-vis des
+éditeurs commerciaux, OpenVox représente une alternative résiliente. En tant que fork libre, il
+permet de pérenniser les environnements basés sur Puppet tout en s'affranchissant des risques de
+fermeture de l'écosystème.
 
 #radar_solutions(
   titre: "Comparatif des solutions de configuration des postes",
   produits: (
     (name: "Ansible", value: (2.67, 1, 5, 4.5, 4.3, 3.5), color: "#2ecc71"),
     (name: "Puppet", value: (2.67, 0.33, 2.33, 3, 3, 2.5), color: "#ff0000"),
-    (name: "Rudder", value: (4.33, 3.67, 2.33, 3, 3, 3), color: "#3498db"),
+    (name: "Rudder", value: (4.33, 3.67, 2.33, 3, 3.5, 3), color: "#3498db"),
     (name: "OpenVox", value: (3.67, 4.33, 5, 3, 3.67, 2.5), color: "#d946ef"),
   ),
 )

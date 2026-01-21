@@ -27,7 +27,15 @@
           system: function nixpkgs.legacyPackages.${system}
         );
 
-      typstWatch = forAllSystems (pkgs: typix.lib.${pkgs.system}.watchTypstProject { });
+      # font directory for the project
+      commonFontPaths = [ ./assets/fonts ];
+
+      typstWatch = forAllSystems (
+        pkgs:
+        typix.lib.${pkgs.system}.watchTypstProject {
+          fontPaths = commonFontPaths;
+        }
+      );
 
       treefmtEval = forAllSystems (
         pkgs:
@@ -56,6 +64,7 @@
         {
           default = typixLib.buildTypstProject {
             src = typixLib.cleanTypstSource ./.;
+            fontPaths = commonFontPaths;
             nativeBuildInputs = [
               (pkgs.typst.withPackages (typstPkgs: [
                 typstPkgs.echarm

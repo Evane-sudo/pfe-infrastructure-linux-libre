@@ -1,6 +1,6 @@
 // Définition des variables globales (Couleurs, etc.)
-#let primary-color = rgb("#0055AA") // Bleu institutionnel/Souverain
-#let secondary-color = rgb("#444444")
+#let primary-color = rgb("#1057C8") // Bleu institutionnel/Souverain
+#let secondary-color = rgb("#333333")
 #let accent-color = rgb("#E63946")
 
 // Fonction principale pour initialiser le document
@@ -33,7 +33,8 @@
   )
 
   // 3. Configuration du texte
-  set text(font: "libertinus serif", lang: "fr", size: 11pt)
+  set text(font: "EDF 2020", fill: secondary-color, lang: "fr", size: 11pt)
+  set par(justify: true)
   show math.equation: set text(weight: 400)
 
   // 4. Configuration des titres
@@ -64,9 +65,14 @@
       inset: 2em,
       radius: 5pt,
     )[
-      #text(size: 24pt, weight: "bold", fill: primary-color)[#title]
+      #text(
+        font: "EDF 2020 Soft",
+        size: 24pt,
+        weight: "bold",
+        fill: primary-color,
+      )[#title]
       #v(1em)
-      #text(size: 16pt, style: "italic", fill: secondary-color)[#subtitle]
+      #text(font: "EDF 2020 Soft", size: 16pt, fill: secondary-color)[#subtitle]
     ]
 
     #v(4em)
@@ -135,7 +141,7 @@
     radius: 4pt,
     baseline: 20%,
   )[
-    #text(fill: color, weight: "bold")[IASSN : #val / 100]
+    #text(fill: color, weight: "bold")[IAS : #val / 100]
   ]
 }
 
@@ -161,7 +167,7 @@
 
       #line(length: 100%, stroke: 0.5pt + luma(200))
 
-      *Analyse IASSN :*
+      *Analyse IAS :*
       #details
 
       #v(0.5em)

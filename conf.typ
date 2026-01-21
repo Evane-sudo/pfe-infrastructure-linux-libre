@@ -75,7 +75,26 @@
       #text(font: "EDF 2020 Soft", size: 16pt, fill: secondary-color)[#subtitle]
     ]
 
-    #v(4em)
+    #v(2em)
+
+    #line(length: 50%, stroke: 0.5pt + gray)
+    #text(
+      size: 12pt,
+    )[Cette étude est un livrable du projet de fin d'études de six étudiants de
+      l'#link("https://ece.fr")[ECE], sous le pilotage d'#link("https://edf.fr")[EDF], au bénéfice de
+      d'EDF ; sa publication se fait dans le cadre de ce partenariat.]
+
+    #line(length: 50%, stroke: 0.5pt + gray)
+    #image("assets/cc-by-sa.svg", width: 5cm)
+    #v(1em)
+    #text()[
+      Mise à disposition selon les termes de la \
+      #link(
+        "https://creativecommons.org/licenses/by-sa/4.0/deed.fr",
+      )[*Licence Creative Commons Attribution - Partage dans les Mêmes Conditions*]
+    ]
+    #v(0.5em)
+    // Insertion de l'image (ajustez la largeur si nécessaire)
 
     // Espace pour un logo éventuel
     // #image("assets/logo.png", width: 40%)

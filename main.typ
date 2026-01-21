@@ -12,7 +12,7 @@
     "Evane Lipou",
   ),
   version: "1.0",
-  date: "06 Février 2025",
+  date: datetime.today().display("[day] [month repr:long] [year]"),
 )
 
 #include "chapters/01-executive-summary.typ"

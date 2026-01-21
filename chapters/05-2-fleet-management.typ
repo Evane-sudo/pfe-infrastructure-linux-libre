@@ -326,14 +326,29 @@ Ansible est une solution libre sans-agent pour l'automatisation de la configurat
   "Support Enterprise disponible",
   71,
   [
-    - *Données (2.67/5)* : Auto-hébergeable. La sécurisation des données dépend de l'implémentation et des politiques de l'entreprise.
-    - *Gouvernance (1/5)* : Projet piloté par Red Hat (IBM). Décisions stratégiques centralisées. Risque lié à un éditeur américain coté en bourse.
-    - *Licence (5/5)* : ansible-core est entièrement libre (GPLv3).
-    - *Interopérabilité (4.5/5)* : Basé sur YAML et Python. Standard ouvert, formats stables, absence de verrouillage technique.
-    - *Coût (4.33/5)* : ansible-core + AWX gratuits. Le support Red Hat pour AAP est onéreux (subscription par nœud).
-    - *Pérennité & Sobriété (3.5/5)* : Immense communauté, quasi-standard du marché.
+    - *Maîtrise des données & Juridiction (2.67/5)* : Solution auto-hébergeable fonctionnant sans
+      agent (réduction de la surface d'attaque). La confidentialité des données dépend de
+      l'implémentation (ex: utilisation d'Ansible Vault pour les secrets) et de la sécurisation du nœud
+      de contrôle.
+    - *Gouvernance (1/5)* : Projet sponsorisé par Red Hat (IBM), qui détient la marque et salarie la
+      majorité de la "Core Team". Bien que les décisions techniques soient ouvertes et supervisées par
+      un Steering Committee élu, l'influence de l'éditeur reste prépondérante sur la roadmap
+      stratégique. Risque de souveraineté lié à un éditeur américain, bien que le code soit
+      ouvert.
+    - *Licence (5/5)* : Le moteur ansible-core est entièrement libre (GPLv3). Les "Collections"
+      (modules) peuvent avoir leurs propres licences (généralement permissives type BSD/Apache),
+      favorisant la réutilisation.
+    - *Interopérabilité (4.5/5)* : S'appuie sur des standards ouverts (YAML pour les playbooks, JSON
+      pour les retours modules) et des protocoles standards (SSH, WinRM). Aucune installation spécifique
+      requise sur les cibles ("Agentless"), garantissant une absence de verrouillage technique.
+    - *Coût (4.33/5)* : Version communautaire (ansible-core + interface web AWX) gratuite. La
+      version entreprise (AAP) avec support Red Hat est onéreuse (modèle de souscription par nœud géré).
+    - *Pérennité & Sobriété (3.5/5)* : Standard du marché avec une immense communauté active. Côté
+      sobriété : l'exécution en Python et le mode de connexion SSH (ouvertures de sessions multiples)
+      peuvent être plus consommateurs en ressources CPU/Réseau que des agents compilés (type Go/Rust),
+      mais cela évite la maintenance d'agents permanents.
   ],
-  "Ansible est technologiquement robuste, largement adopté et entièrement libre dans son cœur (ansible-core). Toutefois, la dépendance à un éditeur américain (IBM) et l’existence d’une offre Enterprise propriétaire (Automation Platform) introduisent un risque stratégique ou juridique. L’usage de la version communautaire supprime le risque économique mais réduit le niveau de support contractuel.",
+  "Ansible s'impose comme le standard de facto de l'automatisation, alliant une architecture robuste sans agent (agentless) à un moteur entièrement libre (ansible-core sous GPLv3). Cependant, la prépondérance de Red Hat (IBM) dans sa gouvernance expose l'organisation à un risque de souveraineté (juridiction américaine) et à une stratégie produit à deux vitesses. L'usage de la version communautaire constitue un excellent levier d'indépendance technologique et économique, à condition d'internaliser la compétence technique pour pallier l'absence de support contractuel et assurer la maintenance de l'outillage périphérique (AWX).",
 )
 
 === Puppet Enterprise
@@ -347,18 +362,73 @@ Puppet est une solution basée sur des agents installés sur les machines.
   "Support Entreprise. Modèle souscription par nœud (PE).",
   47,
   [
-    - *Maîtrise des données & Juridiction (2.67/5) :* Entièrement auto-hébergeable.
-    - *Gouvernance (0.34/5) :* Perforce (fonds privé US). Roadmap peu transparente depuis le rachat. Orientation produit dictée par le private equity.
-    - *Licence (2.33/5) :* Open Core :
-      - *Puppet Open Source* = Apache 2.0, totalement libre.
-      - *Puppet Enterprise* = fonctionnalités propriétaires (RBAC avancé, orchestrations, console graphique, Compliance, Node Graph, API étendues).
-    - *Interopérabilité (3/5) :* Langage spécifique (Puppet Language). Standard ouvert, mais compétences rares et migrations complexes (lock-in de compétence).
-    - *Coût (3/5) :* Offre Enterprise coûteuse, modèle par nœud parfois difficile à anticiper. Version open source gratuite mais sans support officiel.
-    - *Pérennité (2.5/5) :* Base installée large, projet mature. Cependant ralentissement de l’innovation et perte de parts de marché face à Ansible.
+    - *Maîtrise des données & Juridiction (2.67/5) :* Solution hébergeable On-Premise fonctionnant
+      sur une architecture Client-Serveur (Agents). Bien que les données (catalogues, facts) restent en
+      local, la sécurité dépend de la gestion de la PKI (certificats SSL) et du durcissement du Puppet
+      Master.
+    - *Gouvernance (0.34/5) :* Détenu par Perforce Software (fonds de Private Equity américains
+      Clearlake et Francisco Partners). Depuis le rachat en 2022, la roadmap est devenue opaque et
+      fortement orientée vers la rentabilité de l'offre commerciale, au détriment de l'animation
+      communautaire. Risque élevé d'enfermement propriétaire.
+    - *Licence (2.33/5) :*
+      Modèle Open Core :
+      - *Puppet Open Source :* Licence Apache 2.0. Moteur robuste mais livré "nu" (ligne de commande).
+      - *Puppet Enterprise :* Licence propriétaire. Verrouille les fonctionnalités essentielles à
+        l'exploitation à l'échelle (Console Web unifiée, RBAC, Orchestrator, Reporting de conformité).
+        Contrairement à Ansible, il n'y a pas d'équivalent officiel "upstream" complet pour l'interface
+        graphique (nécessite l'intégration complexe d'outils tiers).
+    - *Interopérabilité (3/5) :* Repose sur un DSL (Domain Specific Language) propriétaire basé
+      sur Ruby. Bien que puissant pour la gestion d'état, ce langage crée une barrière à l'entrée et
+      une dette technique (compétences rares). L'intégration nécessite souvent des modules
+      spécifiques ou des développements en Ruby.
+    - *Coût (3/5) :* 
+      - *Enterprise :* Coûteux, tarification par nœud.
+      - *Open Source :* Gratuit en licence, mais TCO (Total Cost of Ownership) élevé. La maintenance
+        de la stack technique (Java/Jetty, PuppetDB, PostgreSQL) et l'écriture du code Puppet demandent
+        une expertise rare sur le marché du travail et donc coûteuse.
+    - *Pérennité (2.5/5) :* Base installée dans de nombreuses grandes organisations. Cependant, la
+      dynamique d'innovation est en net recul face à l'essor de l'IaC immuable (Terraform) et de
+      l'approche *agentless* (Ansible). Le projet est mature mais perçu comme étant en phase de
+      maintenance plutôt qu'en expansion.
   ],
-  "Puppet reste une solution de configuration déclarative très robuste, adaptée aux environnements critiques. Cependant, le score de l'indice est affaibli par une gouvernance private equity opaque, une dépendance technologique forte à son langage de programmation, et un modèle Open Core qui limite certaines fonctionnalités aux offres propriétaires.",
+  "Puppet reste une référence pour le maintien de conformité en continu (State Enforcement) sur des parcs massifs, là où son architecture basée sur des agents excelle. Toutefois, son modèle Open Core restrictif et son rachat par un fonds d'investissement (Perforce) signalent une stratégie de rente plutôt que d'innovation ouverte. L'usage de la version Open Source est viable mais complexe : elle impose une courbe d'apprentissage raide (langage DSL) et l'intégration d'outils tiers pour obtenir une visibilité graphique, rendant le ticket d'entrée technique beaucoup plus élevé que ses concurrents modernes.",
 )
 
+=== OpenVox (Vox Pupuli)
+
+OpenVox est un fork communautaire de Puppet, lancé officiellement fin 2024 / début 2025 par l'organisation Vox Pupuli. Il a été créé pour assurer la survie d'une version totalement libre du moteur de gestion de configuration, suite à l'arrêt du développement public et à la fermeture progressive du code par l'éditeur propriétaire Perforce. Il vise une compatibilité avec l'écosystème Puppet existant.
+
+#fact-sheet(
+  "OpenVox (Vox Pupuli)",
+  "Mondial / Communautaire 🌐",
+  "Apache 2.0",
+  "Gratuit. Support via partenaires communautaires.",
+  77.2,
+  [
+    - *Maîtrise des données & Juridiction (4/5)* : Solution strictement identique à Puppet sur le
+      plan technique (Architecture Agent/Serveur). Auto-hébergeable sans aucune dépendance à un service
+      Cloud ou SaaS. Aucune télémétrie commerciale forcée.
+    - *Gouvernance (5/5)* : Piloté par Vox Pupuli, un collectif d'experts et de mainteneurs
+      reconnus, fonctionnant sur un modèle communautaire. Contrairement au projet original
+      désormais piloté par les intérêts financiers d'un fonds (Perforce), OpenVox garantit que la
+      roadmap sert les intérêts des opérateurs techniques et non des actionnaires.
+    - *Licence (5/5)* : Apache 2.0. Le code est libre, sans clause "Open Core" restrictive.
+      L'objectif est de maintenir tout l'outillage nécessaire (y compris les paquets serveurs et agents)
+      sous licence permissive, là où l'éditeur historique tend à ne plus distribuer la version libre
+      de binaires prêts à l'emploi.
+    - *Interopérabilité (3/5)* : Repose sur un DSL (Domain Specific Language) propriétaire basé sur Ruby.
+      Bien que puissant pour la gestion d’état, ce langage crée une barrière à l’entrée et une dette
+      technique (compétences rares). L’intégration nécessite souvent des modules spécifiques ou des
+      développements en Ruby.
+    - *Coût (3.67/5)* : Totalement gratuit. Le coût se reporte sur l'expertise humaine (comme pour
+      toute solution libre).
+    - *Pérennité (2.5/5)* : Projet jeune (créé en réaction à l'abandon de facto de la version libre
+      par l'éditeur). Bien que porté par des experts historiques (les "anciens" de la communauté
+      Puppet), il doit encore faire ses preuves sur la durée pour garantir le maintien des paquets de
+      sécurité sur le long terme sans le financement d'une entreprise marraine majeure.
+  ],
+  "OpenVox incarne la résilience de la communauté DevOps face à la stratégie de la terre brûlée de Perforce. En forkat le moteur Puppet pour le placer sous la gouvernance neutre de Vox Pupuli, le projet offre une porte de sortie vitale aux organisations massivement investies dans le langage Puppet mais refusant le verrouillage commercial. C'est la solution de continuité par excellence pour pérenniser un parc Legacy sans subir de chantage à la licence.",
+)
 
 === Rudder
 
@@ -394,7 +464,7 @@ service…), en ajoutant les paramètres, Rudder s’occupe du reste.
       continue par l'entreprise Normation. Cependant, la taille de la communauté est bien plus
       restreinte qu’Ansible ou Puppet.
   ],
-  "Rudder est un candidat intéressant, notamment pour des équipes ops traditionnelles qui préfèrent une interface graphique au code. Pour une organisation qui doit qui prouver sa conformité lors d’audits (ISO 27001, PCI-DSS…).",
+  "Rudder se distingue comme une alternative française de référence pour la gestion de configuration et l'audit en continu (Continuous Compliance). Contrairement à ses concurrents qui séparent souvent moteur et interface, Rudder offre nativement une console Web complète dans sa version libre. Son développement piloté par l'éditeur français Normation garantit une immunité juridique face aux réglementations extraterritoriales. Si sa communauté est plus restreinte que celle d'Ansible, Rudder compense par une spécialisation forte sur la conformité et une architecture technique légère (l'agent est écrit en C), en faisant un choix stratégique pour les Secteurs Régulés comme les Opérateurs d'Importance Vitale (OIV).",
 )
 
 === Synthèse et Recommandation
@@ -404,14 +474,14 @@ solutions correspondant à des besoins différents.
 
 #figure(
   table(
-    columns: (auto, 1fr, 1fr, 1fr),
+    columns: (auto, 1fr, 1fr, 1fr, 1fr),
     inset: 10pt,
     stroke: none,
-    table.header([], [*Ansible*], [*Puppet*], [*Rudder*]),
+    table.header([], [*Ansible*], [*Puppet*], [*OpenVox*], [*Rudder*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score global*], score-badge(71), score-badge(47), score-badge(66),
-    [*Juridiction*], [🇺🇸 US], [🇺🇸 US], [🇪🇺 EU],
-    [*Approche*], [Push & Pull (SSH)], [Pull (Agent)], [Pull (Agent)],
+    [*Score global*], score-badge(71), score-badge(47), score-badge(77.2), score-badge(66),
+    [*Juridiction*], [🇺🇸 US], [🇺🇸 US], [International 🌐],[🇪🇺 EU],
+    [*Approche*], [Push & Pull (SSH)], [Pull (Agent)], [Pull (Agent)], [Pull (Agent)],
   ),
   caption: [Comparatif synthétique des scores IASSN],
 )
@@ -439,6 +509,6 @@ fermeture de l'écosystème.
     (name: "Ansible", value: (2.67, 1, 5, 4.5, 4.3, 3.5), color: "#2ecc71"),
     (name: "Puppet", value: (2.67, 0.33, 2.33, 3, 3, 2.5), color: "#ff0000"),
     (name: "Rudder", value: (4.33, 3.67, 2.33, 3, 3.5, 3), color: "#3498db"),
-    (name: "OpenVox", value: (3.67, 4.33, 5, 3, 3.67, 2.5), color: "#d946ef"),
+    (name: "OpenVox", value: (4, 5, 5, 3, 3.67, 2.5), color: "#d946ef"),
   ),
 )

@@ -21,8 +21,11 @@ préconisé par l'éditeur. Le schéma ci-dessous illustre les interactions flux
 - La *Zone Utilisateur* : le terminal (Windows 11) comme point d'exécution.
 - La *Zone Services* : applications SaaS et services tiers.
 
-#figure( image("../assets/schema-gestion-parc-windows.png", width: auto), caption: [Schéma
-  d’architecture global du poste de travail Windows],) <schema_gestion_parc_windows>
+#figure(
+  image("../assets/schema-gestion-parc-windows.png", width: auto),
+  caption: [Schéma
+    d’architecture global du poste de travail Windows],
+) <schema_gestion_parc_windows>
 
 == Description des blocs fonctionnels
 

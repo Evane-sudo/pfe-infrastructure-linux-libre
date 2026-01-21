@@ -44,6 +44,8 @@ Il est impératif de distinguer la posture politique de la capacité opérationn
 - *Souveraineté Numérique :* Capacité de l'État ou de l'organisation à faire respecter ses droits et sa législation dans le cyberespace. Elle s'oppose à l'extra-territorialité du droit (ex: Cloud Act @cloud_act). C'est une notion juridique.
 - *Autonomie Stratégique :* Capacité à agir librement, à choisir ses dépendances et à ne pas être soumis à la coercition d'un tiers (fournisseur ou état étranger). L'objectif n'est pas l'autarcie, mais la maîtrise des dépendances critiques. C'est une notion opérationnelle.
 
+Dans cette perspective, le logiciel libre s'impose comme le seul levier technologique capable de concrétiser l'autonomie stratégique d'une organisation. Contrairement au modèle propriétaire, qui maintient l'utilisateur dans une dépendance contractuelle et technique vis-à-vis de l'éditeur, ou à certaines formes d'Open Source conservant des verrous commerciaux, le logiciel libre transfère la maîtrise intégrale de l'outil à l'organisation. En garantissant juridiquement les libertés d'étude, de modification et de redistribution, il offre une assurance contre l'obsolescence programmée ou l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (fork). Cette capacité à auditer le code et à en maintenir l'évolution en interne ou via un tiers constitue la condition sine qua non pour s'affranchir de toute coercition extérieure et choisir ses dépendances sans les subir.
+
 L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le choix de ses outils numériques afin d'assurer une maîtrise des dépendances critiques.
 
 == Construction de l'Indice d'Autonomie Stratégique (IAS)

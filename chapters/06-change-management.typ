@@ -271,3 +271,8 @@ logiciel libre ou le recours au support d'éditeurs spécialisés. Cette gestion
 que la souveraineté technologique ne se construit pas au détriment de la qualité de service
 informatique.
 
+#figure(
+  image("../assets/Roadmap.png", width: auto),
+  caption: [Roadmap conduite du changement],
+) <schema_roadmap>
+

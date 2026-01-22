@@ -152,6 +152,55 @@ Linux Enterprise, donnant accès à des services et support professionnels.
   "openSUSE est un choix qui va dans le sens du logiciel libre et européen, accompagné d'une ouverture sur une alternative payante avec support professionnel. L'OS se distingue aussi par la présence native d'outils d'administration uniques au projet : YaST, qui offre une interface d'administration graphique, et Snapper, qui facilite la prise et restauration de snapshots.",
 )
 
+=== Fedora
+
+Fedora est une distribution Linux communautaire parrainée par l'entreprise américaine Red Hat. Elle
+possède plusieurs déclinaisons, dont certaines immutables (les éditions Atomic Desktop). Red Hat
+propose sa propre alternative commerciale basée sur Fedora, appelée Red Hat Linux Enterprise (RHEL),
+donnant accès à du support professionnel étendu.
+
+#fact-sheet(
+  "Fedora",
+  "États-Unis 🇺🇸",
+  "MIT",
+  "Parrainage",
+  69,
+  [
+    - *Maîtrise des données & Juridiction (0/5) :* Le projet Fedora est parrainé par l'entreprise
+      Red Hat, elle-même détenue par IBM. Les infrastructures de construction des paquets logiciels
+      sont celles de Red Hat, et sont donc principalement localisées aux États-Unis. Des miroirs
+      existent dans le monde et notamment en France, mais cela ne change pas l'origine des paquets.
+      Le système n'envoie aucune télémétrie par défaut.
+    - *Gouvernance (1.7/5) :* Le projet Fedora est communautaire, mais il est très dépendant de Red
+      Hat, une entreprise privée détenue par IBM, qui est côté en bourse. Cette dépendance est très
+      forte au niveau des finances et des infrastructures, et elle est partielle au niveau de la
+      gouvernance. Le charte du Conseil de Fedora impose que la position de chef et quelques autres
+      positions du conseil soient occupées par des employés de Red Hat @fedora_council. Néanmoins,
+      D'autres positions du conseil sont tenues par des membres de la communauté, et les décisions
+      guidant le projet sont prises de façon collective et transparente. Les nouveaux contributeurs
+      sont les bienvenus @fedora_get_involved.
+    - *Licence (5/5) :* Fedora est sous licence MIT @fedora_license, garantissant que ses sources
+      soient auditables, modifiables, et redistribuables, sans restrictions.
+    - *Interopérabilité (5/5) :* Fedora utilise le format RPM pour ses paquets logiciels. Ce format
+      a été créé par Red Hat, et a une grande couverture dans l'écosystème Linux. Les miroirs
+      distribuant ces paquets logiciels sont accessibles gratuitement.
+    - *Coût (5/5) :* Fedora est gratuit, et a pour objectif de le rester @fedora_mission. Des
+      ressources et documentations en tout genre sont disponibles : wiki, manuels, forum. De plus,
+      il s'agit d'une distribution dont l'utilisation est répandue. Ces éléments en font une
+      distribution pour laquelle il n'est pas difficile de trouver du personnel ou des ESN
+      qualifiées pour la maintenir. En outre, l'entreprise Red Hat propose sa propre alternative
+      payante avec support professionnel, appelée Red Hat Enterprise Linux (RHEL).
+    - *Pérennité (4/5) :* Le projet Fedora a une communauté large et active de contributeurs,
+      soutenue par la participation continue de l'entreprise Red Hat. Le projet est parrainé par une
+      dizaine d'entreprises, dont la plus impliquée est naturellement Red Hat @fedora_sponsors. Les
+      paquets logiciels sont maintenus à jour. Une nouvelle version majeure de Fedora sort tous les
+      6 mois, et chacune d'entre elles est maintenue pendant 13 mois @fedora_release_cycle. Les
+      ressources matérielles minimum recommandées pour une installation Fedora sont 2 Go de mémoire
+      (2x moins que Windows 11) et 15 Go de stockage (4x moins que Windows 11) @fedora_hw_overview.
+  ],
+  "Fedora, et son alternative payante RHEL, sont des distributions réputées de qualité pour les entreprises. Fedora possède certains avantages intéressants par rapport à d'autres distributions, notamment sa prise en charge native des politiques de sécurité SELinux. Ses cycles de release relativement courts donnent l'avantage des logiciels plus récents, mais au coût d'une certaine stabilité. De façon générale, les points forts de cet OS sont à pondérer avec les coûts non négligeables en matière de souveraineté causés par ses racines juridiques américaines.",
+)
+
 === Synthèse et Recommandation
 
 #radar_solutions(
@@ -159,6 +208,7 @@ Linux Enterprise, donnant accès à des services et support professionnels.
   produits: (
     (name: "Debian", value: (3, 5, 5, 5, 5, 5), color: "#2ecc71"),
     (name: "OpenSUSE", value: (3, 3, 5, 5, 5, 4.5), color: "#ff0000"),
+    (name: "Fedora", value: (0, 1.7, 5, 5, 5, 4), color: "#3498db"),
   ),
 )
 

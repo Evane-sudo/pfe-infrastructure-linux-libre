@@ -15,5 +15,5 @@ build:
     paths:
       - $OUTPUT
   environment:
-    name: ${CI_COMMIT_REF_SLUG}/PDF
-    url: https://gitlab.com/pfe25-t-507/rapport/-/jobs/${CI_JOB_ID}/artifacts/file/${OUTPUT}
+    name: ${CI_COMMIT_REF_SLUG} / PDF result
+    url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${OUTPUT}

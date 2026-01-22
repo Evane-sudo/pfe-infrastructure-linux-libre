@@ -10,4 +10,3 @@
 #include "05-6-security.typ"
 #include "05-7-collaboration.typ"
 #include "05-8-suite-bureautique.typ"
-

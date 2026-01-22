@@ -20,26 +20,19 @@
       typix,
       treefmt,
     }:
-    let
-      forAllSystems =
-        function:
-        nixpkgs.lib.genAttrs (flake-utils.lib.defaultSystems) (
-          system: function nixpkgs.legacyPackages.${system}
-        );
+    flake-utils.lib.eachDefaultSystem (
+      system:
+      let
+        pkgs = nixpkgs.legacyPackages.${system};
 
-      # font directory for the project
-      commonFontPaths = [ ./assets/fonts ];
+        commonFontPaths = [ ./assets/fonts ];
 
-      typstWatch = forAllSystems (
-        pkgs:
-        typix.lib.${pkgs.system}.watchTypstProject {
+        typixLib = typix.lib.${system};
+        typstWatch = typixLib.watchTypstProject {
           fontPaths = commonFontPaths;
-        }
-      );
+        };
 
-      treefmtEval = forAllSystems (
-        pkgs:
-        treefmt.lib.evalModule pkgs {
+        treefmtEval = treefmt.lib.evalModule pkgs {
           # treefmt configuration
           programs = {
             nixfmt.enable = true;
@@ -56,16 +49,10 @@
           # disable long line wrapping in texfmt to avoid awkward formatting of long URLs
           # (https://github.com/WGUNDERWOOD/tex-fmt#:~:text=%2D%2Dnowrap)
           settings.formatter.texfmt.options = [ "--nowrap" ];
-        }
-      );
-    in
-    {
-      packages = forAllSystems (
-        pkgs:
-        let
-          typixLib = typix.lib.${pkgs.system};
-        in
-        {
+        };
+      in
+      {
+        packages = {
           default = typixLib.buildTypstProject {
             src = typixLib.cleanTypstSource ./.;
             fontPaths = commonFontPaths;
@@ -82,33 +69,36 @@
               }
             ];
           };
-        }
-      );
-
-      # `nix run` executes `typst watch`
-      apps = forAllSystems (pkgs: {
-        default = flake-utils.lib.mkApp {
-          drv = typstWatch.${pkgs.system};
         };
-      });
 
-      formatter = forAllSystems (pkgs: treefmtEval.${pkgs.system}.config.build.wrapper);
-
-      checks = forAllSystems (pkgs: {
-        formatting = treefmtEval.${pkgs.system}.config.build.check self;
-      });
-
-      devShells = forAllSystems (pkgs: {
-        default = typix.lib.${pkgs.system}.devShell {
-          packages = [
-            # a script named `typst-watch` that wraps the typst binary with the appropriate options
-            typstWatch.${pkgs.system}
-            # a script named `treefmt` that wraps the treefmt binary with the appropriate options
-            treefmtEval.${pkgs.system}.config.build.wrapper
-          ]
-          # the packages for the different formatters invoked by the `treefmt` wrapper
-          ++ (builtins.attrValues treefmtEval.${pkgs.system}.config.build.programs);
+        apps = {
+          # `nix run` runs `typst watch`
+          default = flake-utils.lib.mkApp {
+            drv = typstWatch;
+          };
         };
-      });
-    };
+
+        # `nix fmt` runs treefmt-nix
+        formatter = treefmtEval.config.build.wrapper;
+
+        checks = {
+          # `nix flake check` verifies formatting
+          formatting = treefmtEval.config.build.check self;
+        };
+
+        devShells = {
+          # `nix develop` brings into scope convenience scripts for development
+          default = typixLib.devShell {
+            packages = [
+              # a script named `typst-watch` that wraps the typst binary with the appropriate options
+              typstWatch
+              # a script named `treefmt` that wraps the treefmt binary with the appropriate options
+              treefmtEval.config.build.wrapper
+            ]
+            # the packages for the different formatters invoked by the `treefmt` wrapper
+            ++ (builtins.attrValues treefmtEval.config.build.programs);
+          };
+        };
+      }
+    );
 }

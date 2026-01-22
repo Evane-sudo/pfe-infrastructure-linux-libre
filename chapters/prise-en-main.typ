@@ -153,7 +153,7 @@
 
 = Introduction & Contexte
 
-*En deux mots :* L'IAS est un "Yuka de la souveraineté numérique". Il permet de noter de 0 à 100 le niveau d'indépendance d'un logiciel.
+*En deux mots :* L'Indicateur d'autonomie stratégique (IAS) est un "Yuka de la souveraineté numérique". Il permet de noter de 0 à 100 le niveau d'indépendance d'un logiciel.
 
 *Pourquoi ce projet ?*
 Dans un contexte géopolitique tendu, utiliser un logiciel n'est pas neutre. Les entreprises risquent l'espionnage (Cloud Act) ou la perte de contrôle de leurs données. Le problème actuel est le "Sovereign Washing" : le marketing brouille les pistes.

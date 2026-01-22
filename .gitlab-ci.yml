@@ -1,19 +1,29 @@
 formatting:
   image: nixos/nix
   script:
-    - nix --extra-experimental-features 'nix-command flakes' flake check
+    - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
+    - nix flake check
 
 build:
-  variables:
-    OUTPUT: audit de souveraineté.pdf
+  parallel:
+    matrix:
+      - TITLE: audit de souverainete
+      - TITLE: prise en main
   image: nixos/nix
   script:
-    - nix --extra-experimental-features 'nix-command flakes' build
-    # copy the symlinked PDF to the current directory
-    - cp result "$OUTPUT"
+    - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
+
+    # Derive the flake package name from the title by converting it to camel case with `sed`.
+    # Example: `hello world` become `helloWorld`.
+    - nix profile add nixpkgs#gnused
+    - flake_pkg_name=$(echo "$TITLE" | sed --regexp-extended 's/ ([a-z])/\U\1/g')
+
+    - nix  build ".#${flake_pkg_name}"
+    # copy the symlinked `result` PDF to the current directory
+    - cp result "${TITLE}.pdf"
   artifacts:
     paths:
-      - $OUTPUT
+      - ${TITLE}.pdf
   environment:
-    name: ${CI_COMMIT_REF_SLUG} / PDF result
-    url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${OUTPUT}
+    name: ${CI_COMMIT_REF_SLUG} / ${TITLE}
+    url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${TITLE}.pdf

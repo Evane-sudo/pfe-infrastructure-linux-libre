@@ -28,8 +28,38 @@
         commonFontPaths = [ ./assets/fonts ];
 
         typixLib = typix.lib.${system};
-        typstWatch = typixLib.watchTypstProject {
-          fontPaths = commonFontPaths;
+        typstBuild =
+          additionalArgs:
+          typixLib.buildTypstProject (
+            {
+              src = typixLib.cleanTypstSource ./.;
+              fontPaths = commonFontPaths;
+              virtualPaths = [
+                {
+                  # the `assets/` directory contains the images to include in the document
+                  src = ./assets;
+                  dest = "assets";
+                }
+              ];
+            }
+            // additionalArgs
+          );
+        typstWatch =
+          additionalArgs:
+          typixLib.watchTypstProject (
+            {
+              fontPaths = commonFontPaths;
+            }
+            // additionalArgs
+          );
+        # the following two packages are defined here because they are needed in both self.apps and
+        # self.devShells
+        typstWatchAuditDeSouverainete = typstWatch {
+          scriptName = "typst-watch-audit-de-souverainete";
+        };
+        typstWatchPriseEnMain = typstWatch {
+          scriptName = "typst-watch-prise-en-main";
+          typstSource = "prise-en-main.typ";
         };
 
         treefmtEval = treefmt.lib.evalModule pkgs {
@@ -52,29 +82,31 @@
         };
       in
       {
-        packages = {
-          default = typixLib.buildTypstProject {
-            src = typixLib.cleanTypstSource ./.;
-            fontPaths = commonFontPaths;
+        packages = rec {
+          default = auditDeSouverainete;
+
+          auditDeSouverainete = typstBuild {
             nativeBuildInputs = [
               (pkgs.typst.withPackages (typstPkgs: [
                 typstPkgs.echarm
               ]))
             ];
-            virtualPaths = [
-              {
-                # the `assets/` directory contains the images to include in the document
-                src = ./assets;
-                dest = "assets";
-              }
-            ];
+          };
+
+          priseEnMain = typstBuild {
+            typstSource = "prise-en-main.typ";
           };
         };
 
-        apps = {
-          # `nix run` runs `typst watch`
-          default = flake-utils.lib.mkApp {
-            drv = typstWatch;
+        apps = rec {
+          default = auditDeSouverainete;
+
+          auditDeSouverainete = flake-utils.lib.mkApp {
+            drv = typstWatchAuditDeSouverainete;
+          };
+
+          priseEnMain = flake-utils.lib.mkApp {
+            drv = typstWatchPriseEnMain;
           };
         };
 
@@ -90,12 +122,14 @@
           # `nix develop` brings into scope convenience scripts for development
           default = typixLib.devShell {
             packages = [
-              # a script named `typst-watch` that wraps the typst binary with the appropriate options
-              typstWatch
-              # a script named `treefmt` that wraps the treefmt binary with the appropriate options
+              # script `typst-watch-audit-de-souverainete` that runs `typst watch` on main.typ
+              typstWatchAuditDeSouverainete
+              # script `typst-watch-prise-en-main` that runs `typst watch` on prise-en-main.typ
+              typstWatchPriseEnMain
+              # script `treefmt` that runs `treefmt` with the approriate options
               treefmtEval.config.build.wrapper
             ]
-            # the packages for the different formatters invoked by the `treefmt` wrapper
+            # packages for the programs invoked by the script `treefmt`
             ++ (builtins.attrValues treefmtEval.config.build.programs);
           };
         };

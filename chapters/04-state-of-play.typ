@@ -23,8 +23,7 @@ préconisé par l'éditeur. Le schéma ci-dessous illustre les interactions flux
 
 #figure(
   image("../assets/schema-gestion-parc-windows.png", width: auto),
-  caption: [Schéma
-    d’architecture global du poste de travail Windows],
+  caption: [Schéma d’architecture global du poste de travail Windows],
 ) <schema_gestion_parc_windows>
 
 == Description des blocs fonctionnels
@@ -91,8 +90,9 @@ identités, les données et les clés de chiffrement.
 La dépendance identifiée est double :
 
 1. *Dépendance Technologique* : Une adhérence structurelle rendant complexe la reconstruction de
-  l'infrastructure sans briques Microsoft. L'intégration native de "Microsoft Defender" dans l'OS crée
-  un verrouillage fort, rendant difficile l'adoption d'une sécurité tierce sans perte fonctionnelle.
+  l'infrastructure sans briques Microsoft. L'intégration native de "Microsoft Defender" dans l'OS
+  crée un verrouillage fort, rendant difficile l'adoption d'une sécurité tierce sans perte
+  fonctionnelle.
 2. *Dépendance Opérationnelle* : La nécessité quasi-obligatoire d'un accès aux services cloud pour
   administrer le poste au quotidien.
 

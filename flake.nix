@@ -47,7 +47,11 @@
             prettier.enable = true;
             # in our case, texfmt is only used to format bibliography files
             texfmt.enable = true;
-            typstyle.enable = true;
+            typstyle = {
+              enable = true;
+              lineWidth = 100;
+              wrapText = true;
+            };
           };
           # disable long line wrapping in texfmt to avoid awkward formatting of long URLs
           # (https://github.com/WGUNDERWOOD/tex-fmt#:~:text=%2D%2Dnowrap)

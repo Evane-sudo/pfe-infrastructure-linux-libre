@@ -172,20 +172,20 @@ La grille d’évaluation IAS détaillée est accessible ici : @grille_eval_ias_
 
 === Provisioning des postes (déploiement initial)
 
-Le provisioning correspond à la phase initiale du cycle de vie du poste de travail.
-Il regroupe l’ensemble des mécanismes permettant de déployer automatiquement un poste GNU/Linux,
-depuis un état vierge, sans intervention manuelle.
+Le provisioning correspond à la phase initiale du cycle de vie du poste de travail. Il regroupe
+l’ensemble des mécanismes permettant de déployer automatiquement un poste GNU/Linux, depuis un état
+vierge, sans intervention manuelle.
 
 Cette étape couvre le démarrage via le réseau (PXE / iPXE @pxe), l’installation automatisée du
 système (Debian / Scibian), l’application des premières configurations et l’intégration du poste
 dans les briques centrales du système d’information (IAM, inventaire, configuration).
 
-Contrairement à la configuration continue, le provisioning est une opération ponctuelle
-qui vise à produire un poste conforme, reproductible et prêt à être pris en charge
-par les outils de gestion du parc.
+Contrairement à la configuration continue, le provisioning est une opération ponctuelle qui vise à
+produire un poste conforme, reproductible et prêt à être pris en charge par les outils de gestion du
+parc.
 
-Dans une logique de souveraineté et de maîtrise de la chaîne technique, cette sous-brique
-s’appuie exclusivement sur des outils libres, standards et auto-hébergés.
+Dans une logique de souveraineté et de maîtrise de la chaîne technique, cette sous-brique s’appuie
+exclusivement sur des outils libres, standards et auto-hébergés.
 
 
 === iPXE + Preseed + scripts
@@ -201,12 +201,16 @@ puis intégration aux briques centrales (IAM, inventaire, durcissement).
   "Communautaire",
   4.7,
   [
-    - *Données (5/5)* : Déploiement entièrement On-Premise. Aucun flux vers un cloud tiers. Contrôle total des images, scripts et artefacts.
+    - *Données (5/5)* : Déploiement entièrement On-Premise. Aucun flux vers un cloud tiers. Contrôle
+      total des images, scripts et artefacts.
     - *Gouvernance (5/5)* : Outils standards et communautaires, gouvernance ouverte et transparente.
-    - *Licence (5/5)* : Chaîne basée sur des composants libres et auditable. Aucune dépendance à un outil propriétaire.
-    - *Interopérabilité (4/5)* : Excellente compatibilité Debian-like. Intégration facilitée avec IAM et inventaire via scripts/CLI/API.
+    - *Licence (5/5)* : Chaîne basée sur des composants libres et auditable. Aucune dépendance à un
+      outil propriétaire.
+    - *Interopérabilité (4/5)* : Excellente compatibilité Debian-like. Intégration facilitée avec
+      IAM et inventaire via scripts/CLI/API.
     - *Coût (5/5)* : Licence 0€. Coût limité à l’infrastructure (PXE/HTTP) et à l’exploitation.
-    - *Pérennité (4/5)* : Socle simple, durable et sobre. Risque limité, mais dépendance à l’ingénierie interne pour maintenir les templates.
+    - *Pérennité (4/5)* : Socle simple, durable et sobre. Risque limité, mais dépendance à
+      l’ingénierie interne pour maintenir les templates.
   ],
   "Cette chaîne constitue le socle le plus cohérent pour un provisioning souverain Debian/Scibian : légère, maîtrisable et reproductible. Elle permet d’industrialiser rapidement le déploiement tout en gardant une maîtrise totale de la chaîne technique.",
 )
@@ -227,7 +231,8 @@ classes de configuration. Très flexible, il demande en contrepartie une experti
     - *Données (5/5)* : Déploiement On-Premise, contrôle total.
     - *Gouvernance (4/5)* : Projet stable, mais moins “mainstream” que d’autres outils.
     - *Licence (5/5)* : GPLv2, audit complet.
-    - *Interopérabilité (4/5)* : Très adapté Debian. Intégration possible avec IAM/inventaire via scripts.
+    - *Interopérabilité (4/5)* : Très adapté Debian. Intégration possible avec IAM/inventaire via
+      scripts.
     - *Coût (5/5)* : Licence 0€, coût d’exploitation lié à la complexité.
     - *Pérennité (4/5)* : Durable, mais dépend fortement de la compétence interne.
   ],
@@ -249,7 +254,8 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
     - *Données (5/5)* : Déploiement On-Premise possible.
     - *Gouvernance (4/5)* : Projets structurés, roadmaps actives.
     - *Licence (5/5)* : GPLv3, audit complet.
-    - *Interopérabilité (4/5)* : Puissant via API, mais orientation forte “fleet/infra” et intégration Debian à cadrer.
+    - *Interopérabilité (4/5)* : Puissant via API, mais orientation forte “fleet/infra” et
+      intégration Debian à cadrer.
     - *Coût (3/5)* : Licence 0€ mais coûts d'exploitation plus élevés (stack lourde).
     - *Pérennité (4/5)* : Projets pérennes, mais complexité et dépendances plus importantes.
   ],
@@ -276,11 +282,10 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
 )
 
 *Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note
-28/30).
-Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et limite la
-complexité opérationnelle.
-*FAI* est une alternative crédible pour des scénarios avancés. *Foreman* est à considérer uniquement
-si un besoin fort de plateforme centralisée (dashboard/API) devient prioritaire.
+28/30). Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et
+limite la complexité opérationnelle. *FAI* est une alternative crédible pour des scénarios avancés.
+*Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API)
+devient prioritaire.
 
 #radar_solutions(
   titre: "Comparatif des solutions de provisioning",
@@ -328,25 +333,26 @@ Ansible est une solution libre sans-agent pour l'automatisation de la configurat
   [
     - *Maîtrise des données & Juridiction (2.67/5)* : Solution auto-hébergeable fonctionnant sans
       agent (réduction de la surface d'attaque). La confidentialité des données dépend de
-      l'implémentation (ex: utilisation d'Ansible Vault pour les secrets) et de la sécurisation du nœud
-      de contrôle.
+      l'implémentation (ex: utilisation d'Ansible Vault pour les secrets) et de la sécurisation du
+      nœud de contrôle.
     - *Gouvernance (1/5)* : Projet sponsorisé par Red Hat (IBM), qui détient la marque et salarie la
-      majorité de la "Core Team". Bien que les décisions techniques soient ouvertes et supervisées par
-      un Steering Committee élu, l'influence de l'éditeur reste prépondérante sur la roadmap
-      stratégique. Risque de souveraineté lié à un éditeur américain, bien que le code soit
-      ouvert.
+      majorité de la "Core Team". Bien que les décisions techniques soient ouvertes et supervisées
+      par un Steering Committee élu, l'influence de l'éditeur reste prépondérante sur la roadmap
+      stratégique. Risque de souveraineté lié à un éditeur américain, bien que le code soit ouvert.
     - *Licence (5/5)* : Le moteur ansible-core est entièrement libre (GPLv3). Les "Collections"
       (modules) peuvent avoir leurs propres licences (généralement permissives type BSD/Apache),
       favorisant la réutilisation.
     - *Interopérabilité (4.5/5)* : S'appuie sur des standards ouverts (YAML pour les playbooks, JSON
-      pour les retours modules) et des protocoles standards (SSH, WinRM). Aucune installation spécifique
-      requise sur les cibles ("Agentless"), garantissant une absence de verrouillage technique.
+      pour les retours modules) et des protocoles standards (SSH, WinRM). Aucune installation
+      spécifique requise sur les cibles ("Agentless"), garantissant une absence de verrouillage
+      technique.
     - *Coût (4.33/5)* : Version communautaire (ansible-core + interface web AWX) gratuite. La
-      version entreprise (AAP) avec support Red Hat est onéreuse (modèle de souscription par nœud géré).
+      version entreprise (AAP) avec support Red Hat est onéreuse (modèle de souscription par nœud
+      géré).
     - *Pérennité & Sobriété (3.5/5)* : Standard du marché avec une immense communauté active. Côté
-      sobriété : l'exécution en Python et le mode de connexion SSH (ouvertures de sessions multiples)
-      peuvent être plus consommateurs en ressources CPU/Réseau que des agents compilés (type Go/Rust),
-      mais cela évite la maintenance d'agents permanents.
+      sobriété : l'exécution en Python et le mode de connexion SSH (ouvertures de sessions
+      multiples) peuvent être plus consommateurs en ressources CPU/Réseau que des agents compilés
+      (type Go/Rust), mais cela évite la maintenance d'agents permanents.
   ],
   "Ansible s'impose comme le standard de facto de l'automatisation, alliant une architecture robuste sans agent (agentless) à un moteur entièrement libre (ansible-core sous GPLv3). Cependant, la prépondérance de Red Hat (IBM) dans sa gouvernance expose l'organisation à un risque de souveraineté (juridiction américaine) et à une stratégie produit à deux vitesses. L'usage de la version communautaire constitue un excellent levier d'indépendance technologique et économique, à condition d'internaliser la compétence technique pour pallier l'absence de support contractuel et assurer la maintenance de l'outillage périphérique (AWX).",
 )
@@ -363,29 +369,30 @@ Puppet est une solution basée sur des agents installés sur les machines.
   47,
   [
     - *Maîtrise des données & Juridiction (2.67/5) :* Solution hébergeable On-Premise fonctionnant
-      sur une architecture Client-Serveur (Agents). Bien que les données (catalogues, facts) restent en
-      local, la sécurité dépend de la gestion de la PKI (certificats SSL) et du durcissement du Puppet
-      Master.
+      sur une architecture Client-Serveur (Agents). Bien que les données (catalogues, facts) restent
+      en local, la sécurité dépend de la gestion de la PKI (certificats SSL) et du durcissement du
+      Puppet Master.
     - *Gouvernance (0.34/5) :* Détenu par Perforce Software (fonds de Private Equity américains
       Clearlake et Francisco Partners). Depuis le rachat en 2022, la roadmap est devenue opaque et
       fortement orientée vers la rentabilité de l'offre commerciale, au détriment de l'animation
       communautaire. Risque élevé d'enfermement propriétaire.
     - *Licence (2.33/5) :*
       Modèle Open Core :
-      - *Puppet Open Source :* Licence Apache 2.0. Moteur robuste mais livré "nu" (ligne de commande).
+      - *Puppet Open Source :* Licence Apache 2.0. Moteur robuste mais livré "nu" (ligne de
+        commande).
       - *Puppet Enterprise :* Licence propriétaire. Verrouille les fonctionnalités essentielles à
-        l'exploitation à l'échelle (Console Web unifiée, RBAC, Orchestrator, Reporting de conformité).
-        Contrairement à Ansible, il n'y a pas d'équivalent officiel "upstream" complet pour l'interface
-        graphique (nécessite l'intégration complexe d'outils tiers).
-    - *Interopérabilité (3/5) :* Repose sur un DSL (Domain Specific Language) propriétaire basé
-      sur Ruby. Bien que puissant pour la gestion d'état, ce langage crée une barrière à l'entrée et
-      une dette technique (compétences rares). L'intégration nécessite souvent des modules
-      spécifiques ou des développements en Ruby.
+        l'exploitation à l'échelle (Console Web unifiée, RBAC, Orchestrator, Reporting de
+        conformité). Contrairement à Ansible, il n'y a pas d'équivalent officiel "upstream" complet
+        pour l'interface graphique (nécessite l'intégration complexe d'outils tiers).
+    - *Interopérabilité (3/5) :* Repose sur un DSL (Domain Specific Language) propriétaire basé sur
+      Ruby. Bien que puissant pour la gestion d'état, ce langage crée une barrière à l'entrée et une
+      dette technique (compétences rares). L'intégration nécessite souvent des modules spécifiques
+      ou des développements en Ruby.
     - *Coût (3/5) :*
       - *Enterprise :* Coûteux, tarification par nœud.
       - *Open Source :* Gratuit en licence, mais TCO (Total Cost of Ownership) élevé. La maintenance
-        de la stack technique (Java/Jetty, PuppetDB, PostgreSQL) et l'écriture du code Puppet demandent
-        une expertise rare sur le marché du travail et donc coûteuse.
+        de la stack technique (Java/Jetty, PuppetDB, PostgreSQL) et l'écriture du code Puppet
+        demandent une expertise rare sur le marché du travail et donc coûteuse.
     - *Pérennité (2.5/5) :* Base installée dans de nombreuses grandes organisations. Cependant, la
       dynamique d'innovation est en net recul face à l'essor de l'IaC immuable (Terraform) et de
       l'approche *agentless* (Ansible). Le projet est mature mais perçu comme étant en phase de
@@ -396,7 +403,11 @@ Puppet est une solution basée sur des agents installés sur les machines.
 
 === OpenVox (Vox Pupuli)
 
-OpenVox est un fork communautaire de Puppet, lancé officiellement fin 2024 / début 2025 par l'organisation Vox Pupuli. Il a été créé pour assurer la survie d'une version totalement libre du moteur de gestion de configuration, suite à l'arrêt du développement public et à la fermeture progressive du code par l'éditeur propriétaire Perforce. Il vise une compatibilité avec l'écosystème Puppet existant.
+OpenVox est un fork communautaire de Puppet, lancé officiellement fin 2024 / début 2025 par
+l'organisation Vox Pupuli. Il a été créé pour assurer la survie d'une version totalement libre du
+moteur de gestion de configuration, suite à l'arrêt du développement public et à la fermeture
+progressive du code par l'éditeur propriétaire Perforce. Il vise une compatibilité avec l'écosystème
+Puppet existant.
 
 #fact-sheet(
   "OpenVox (Vox Pupuli)",
@@ -406,26 +417,26 @@ OpenVox est un fork communautaire de Puppet, lancé officiellement fin 2024 / d�
   77.2,
   [
     - *Maîtrise des données & Juridiction (4/5)* : Solution strictement identique à Puppet sur le
-      plan technique (Architecture Agent/Serveur). Auto-hébergeable sans aucune dépendance à un service
-      Cloud ou SaaS. Aucune télémétrie commerciale forcée.
+      plan technique (Architecture Agent/Serveur). Auto-hébergeable sans aucune dépendance à un
+      service Cloud ou SaaS. Aucune télémétrie commerciale forcée.
     - *Gouvernance (5/5)* : Piloté par Vox Pupuli, un collectif d'experts et de mainteneurs
-      reconnus, fonctionnant sur un modèle communautaire. Contrairement au projet original
-      désormais piloté par les intérêts financiers d'un fonds (Perforce), OpenVox garantit que la
-      roadmap sert les intérêts des opérateurs techniques et non des actionnaires.
+      reconnus, fonctionnant sur un modèle communautaire. Contrairement au projet original désormais
+      piloté par les intérêts financiers d'un fonds (Perforce), OpenVox garantit que la roadmap sert
+      les intérêts des opérateurs techniques et non des actionnaires.
     - *Licence (5/5)* : Apache 2.0. Le code est libre, sans clause "Open Core" restrictive.
-      L'objectif est de maintenir tout l'outillage nécessaire (y compris les paquets serveurs et agents)
-      sous licence permissive, là où l'éditeur historique tend à ne plus distribuer la version libre
-      de binaires prêts à l'emploi.
-    - *Interopérabilité (3/5)* : Repose sur un DSL (Domain Specific Language) propriétaire basé sur Ruby.
-      Bien que puissant pour la gestion d’état, ce langage crée une barrière à l’entrée et une dette
-      technique (compétences rares). L’intégration nécessite souvent des modules spécifiques ou des
-      développements en Ruby.
+      L'objectif est de maintenir tout l'outillage nécessaire (y compris les paquets serveurs et
+      agents) sous licence permissive, là où l'éditeur historique tend à ne plus distribuer la
+      version libre de binaires prêts à l'emploi.
+    - *Interopérabilité (3/5)* : Repose sur un DSL (Domain Specific Language) propriétaire basé sur
+      Ruby. Bien que puissant pour la gestion d’état, ce langage crée une barrière à l’entrée et une
+      dette technique (compétences rares). L’intégration nécessite souvent des modules spécifiques
+      ou des développements en Ruby.
     - *Coût (3.67/5)* : Totalement gratuit. Le coût se reporte sur l'expertise humaine (comme pour
       toute solution libre).
     - *Pérennité (2.5/5)* : Projet jeune (créé en réaction à l'abandon de facto de la version libre
       par l'éditeur). Bien que porté par des experts historiques (les "anciens" de la communauté
-      Puppet), il doit encore faire ses preuves sur la durée pour garantir le maintien des paquets de
-      sécurité sur le long terme sans le financement d'une entreprise marraine majeure.
+      Puppet), il doit encore faire ses preuves sur la durée pour garantir le maintien des paquets
+      de sécurité sur le long terme sans le financement d'une entreprise marraine majeure.
   ],
   "OpenVox incarne la résilience de la communauté DevOps face à la stratégie de la terre brûlée de Perforce. En forkat le moteur Puppet pour le placer sous la gouvernance neutre de Vox Pupuli, le projet offre une porte de sortie vitale aux organisations massivement investies dans le langage Puppet mais refusant le verrouillage commercial. C'est la solution de continuité par excellence pour pérenniser un parc Legacy sans subir de chantage à la licence.",
 )
@@ -446,8 +457,8 @@ service…), en ajoutant les paramètres, Rudder s’occupe du reste.
   68,
   [
     - *Maîtrise des données & Juridiction (4.34/5)* : Rudder est une solution éditée par une PME
-      française. Le déploiement est réalisé On-Premise. Rudder n'envoie pas de télémétrie, il n'y a pas
-      de traitement de quelconques données utilisateur.
+      française. Le déploiement est réalisé On-Premise. Rudder n'envoie pas de télémétrie, il n'y a
+      pas de traitement de quelconques données utilisateur.
     - *Gouvernance (4.34/5)* : Bien que le projet soit sous licence libre, il est très dépendant de
       l'entreprise éditrice Normation. Toutefois, la prise de décision est tournée vers la
       communauté. La roadmap est publique et il existe de nombreux échanges actifs entre l'éditeur

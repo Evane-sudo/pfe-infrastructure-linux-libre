@@ -3,16 +3,21 @@
 == Brique fonctionnelle : IAM (Identity & Access Management)
 #v(0.6em)
 
-Cette section analyse les solutions de gestion des identités et des accès (IAM) destinées à un parc de postes GNU/Linux à grande échelle.
-L’objectif est de remplacer les infrastructures propriétaires de type *Active Directory* par une solution *libre, souveraine et interopérable*, garantissant un contrôle total des identités et des politiques d’accès.
+Cette section analyse les solutions de gestion des identités et des accès (IAM) destinées à un parc
+de postes GNU/Linux à grande échelle. L’objectif est de remplacer les infrastructures propriétaires
+de type *Active Directory* par une solution *libre, souveraine et interopérable*, garantissant un
+contrôle total des identités et des politiques d’accès.
 
-L’analyse se concentre sur la capacité des solutions à assurer l’authentification centralisée, la gestion des identités, l’intégration Linux native (LDAP / Kerberos / SSSD) et la soutenabilité dans un système d’information 100 % libre.
+L’analyse se concentre sur la capacité des solutions à assurer l’authentification centralisée, la
+gestion des identités, l’intégration Linux native (LDAP / Kerberos / SSSD) et la soutenabilité dans
+un système d’information 100 % libre.
 
 === FreeIPA
 #v(0.6em)
 
-FreeIPA est une solution IAM libre et intégrée combinant annuaire LDAP, authentification Kerberos, gestion des politiques d’accès et PKI interne.
-Elle est conçue nativement pour les environnements GNU/Linux.
+FreeIPA est une solution IAM libre et intégrée combinant annuaire LDAP, authentification Kerberos,
+gestion des politiques d’accès et PKI interne. Elle est conçue nativement pour les environnements
+GNU/Linux.
 
 #fact-sheet(
   "FreeIPA",
@@ -21,12 +26,16 @@ Elle est conçue nativement pour les environnements GNU/Linux.
   "Communautaire. Support professionnel disponible.",
   4.7,
   [
-    - *Données (5/5)* : Déploiement On-Premise. Les identités, secrets et journaux restent intégralement sous contrôle de l’organisation.
-    - *Gouvernance (5/5)* : Projet communautaire mature, soutenu par un acteur industriel sans verrou propriétaire.
+    - *Données (5/5)* : Déploiement On-Premise. Les identités, secrets et journaux restent
+      intégralement sous contrôle de l’organisation.
+    - *Gouvernance (5/5)* : Projet communautaire mature, soutenu par un acteur industriel sans
+      verrou propriétaire.
     - *Licence (5/5)* : GPLv3. Code auditable, modifiable et redistribuable sans restriction.
-    - *Interopérabilité (4/5)* : Intégration native avec PAM, SSSD, LDAP et Kerberos. Compatibilité AD partielle.
+    - *Interopérabilité (4/5)* : Intégration native avec PAM, SSSD, LDAP et Kerberos. Compatibilité
+      AD partielle.
     - *Coût (5/5)* : Licence gratuite. Coûts limités à l’exploitation et au support éventuel.
-    - *Pérennité (4/5)* : Solution éprouvée, largement déployée dans des environnements Linux critiques.
+    - *Pérennité (4/5)* : Solution éprouvée, largement déployée dans des environnements Linux
+      critiques.
   ],
   "FreeIPA constitue le socle IAM de référence pour un parc GNU/Linux souverain. Sa couverture fonctionnelle complète et son intégration native en font un choix rationnel et durable, ne concédant que peu de limites sur l’interopérabilité avancée avec les environnements Windows.",
 )
@@ -34,7 +43,8 @@ Elle est conçue nativement pour les environnements GNU/Linux.
 === Samba Active Directory
 #v(0.6em)
 
-Samba AD implémente un contrôleur de domaine compatible Active Directory, permettant une transition progressive depuis des environnements Windows existants.
+Samba AD implémente un contrôleur de domaine compatible Active Directory, permettant une transition
+progressive depuis des environnements Windows existants.
 
 #fact-sheet(
   "Samba Active Directory",
@@ -56,7 +66,8 @@ Samba AD implémente un contrôleur de domaine compatible Active Directory, perm
 === OpenLDAP + Kerberos
 #v(0.6em)
 
-L’association OpenLDAP et Kerberos constitue une approche modulaire offrant une grande flexibilité, au prix d’une forte complexité opérationnelle.
+L’association OpenLDAP et Kerberos constitue une approche modulaire offrant une grande flexibilité,
+au prix d’une forte complexité opérationnelle.
 
 #fact-sheet(
   "OpenLDAP + Kerberos",
@@ -92,9 +103,10 @@ L’association OpenLDAP et Kerberos constitue une approche modulaire offrant un
   caption: [Comparatif synthétique des solutions IAM],
 )
 
-*Recommandation :* *FreeIPA* est retenue comme solution IAM cible (Note 28/30).
-Elle offre le meilleur compromis entre sécurité, souveraineté, intégration Linux et simplicité opérationnelle.
-*Samba AD* reste envisageable dans un contexte de coexistence Active Directory, tandis que *OpenLDAP + Kerberos* est écarté en raison de sa complexité.
+*Recommandation :* *FreeIPA* est retenue comme solution IAM cible (Note 28/30). Elle offre le
+meilleur compromis entre sécurité, souveraineté, intégration Linux et simplicité opérationnelle.
+*Samba AD* reste envisageable dans un contexte de coexistence Active Directory, tandis que
+*OpenLDAP + Kerberos* est écarté en raison de sa complexité.
 
 #radar_solutions(
   titre: "Comparatif des solutions IAM",
@@ -118,5 +130,7 @@ Elle offre le meilleur compromis entre sécurité, souveraineté, intégration L
 )
 
 #v(0.6em)
-La brique IAM repose sur *FreeIPA*, solution libre et souveraine combinant gestion des identités, authentification Kerberos et PKI intégrée.
-Elle constitue le *socle technique structurant* du système d’information, conditionnant l’accès aux postes, aux services et aux applications, et garantissant la cohérence globale du parc GNU/Linux.
+La brique IAM repose sur *FreeIPA*, solution libre et souveraine combinant gestion des identités,
+authentification Kerberos et PKI intégrée. Elle constitue le *socle technique structurant* du
+système d’information, conditionnant l’accès aux postes, aux services et aux applications, et
+garantissant la cohérence globale du parc GNU/Linux.

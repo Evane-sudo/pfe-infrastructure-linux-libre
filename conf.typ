@@ -77,9 +77,10 @@
     #line(length: 50%, stroke: 0.5pt + gray)
     #text(
       size: 12pt,
-    )[Cette étude est un livrable du projet de fin d'études de six étudiants de
-      l'#link("https://ece.fr")[ECE], sous le pilotage d'#link("https://edf.fr")[EDF], au bénéfice de
-      d'EDF ; sa publication se fait dans le cadre de ce partenariat.]
+    )[Cette étude est un livrable du projet de fin d'études de six étudiants de l'#link(
+        "https://ece.fr",
+      )[ECE], sous le pilotage d'#link("https://edf.fr")[EDF], au bénéfice de d'EDF ; sa publication
+      se fait dans le cadre de ce partenariat.]
 
     #line(length: 50%, stroke: 0.5pt + gray)
     #image("assets/cc-by-sa.svg", width: 5cm)
@@ -137,7 +138,7 @@
 )
 
 #let critical = score-badge("1/5", rgb("#e74c3c")) // Rouge
-#let medium = score-badge("3/5", rgb("#f39c12"))   // Orange
+#let medium = score-badge("3/5", rgb("#f39c12")) // Orange
 #let sovereign = score-badge("5/5", rgb("#27ae60")) // Vert
 
 // Définition de fonctions helper pour le style et le calcul de score
@@ -167,8 +168,7 @@
       #grid(
         columns: (1fr, auto),
         align: (left, right),
-        [#text(fill: primary-color, weight: "bold", size: 12pt)[#name]],
-        score-badge(iassn-score),
+        [#text(fill: primary-color, weight: "bold", size: 12pt)[#name]], score-badge(iassn-score),
       )
 
       #v(0.5em)
@@ -232,10 +232,7 @@
       fill: (x, y) => if x == 0 { score_0.lighten(90%) } else if x == 1 {
         score_1.lighten(90%)
       } else if x == 2 { score_3.lighten(90%) } else { score_5.lighten(90%) },
-      [*0 - Non-Autonome*],
-      [*1 - Risque Élevé*],
-      [*3 - Risque Mitigé*],
-      [*5 - Contrôlé*],
+      [*0 - Non-Autonome*], [*1 - Risque Élevé*], [*3 - Risque Mitigé*], [*5 - Contrôlé*],
 
       [#text(size: 8.5pt)[#s0]],
       [#text(size: 8.5pt)[#s1]],

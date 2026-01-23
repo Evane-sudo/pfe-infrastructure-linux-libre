@@ -59,7 +59,7 @@ empreinte ressource.
     - *Pérennité (3,5/5)* : Entreprise en croissance (Scale-up), mais ne dispose pas de la
       communauté massive d'un projet historique.
   ],
-  "HarfangLab est le choix 'Performance & Souveraineté'. Techniquement très abouti (Agent Rust, inspection mémoire), il est idéal pour les OIV. Cependant, son caractère propriétaire et son coût le placent en second choix derrière Wazuh pour un projet priorisant le Logiciel Libre.",
+  "HarfangLab est le choix 'Performance & Souveraineté'. Techniquement très abouti (Agent Rust, inspection mémoire). Cependant, son caractère propriétaire et son coût le placent en second choix derrière Wazuh pour un projet priorisant le Logiciel Libre.",
 )
 
 === Elastic Security

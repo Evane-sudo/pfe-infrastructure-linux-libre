@@ -116,14 +116,16 @@ immédiat. Tandis que le stockage dans le cloud propriétaire (OneDrive, SharePo
 progressivement désactivé et remplacé par Nextcloud, hébergé sur les infrastructures propres de
 l'organisation (On-Premise).
 
-Cette intégration est rendue possible par des connecteurs tiers (tels que l'add-in *Sendent*
+Cette intégration est rendue possible, par des connecteurs tiers (tels que l'add-in *Sendent*
 @sendent utilisé par le ministère autrichien) qui s'interfacent directement dans les menus
 d'Outlook, de Teams et des applications Microsoft (Word, Powerpoint, ...). Concrètement, lorsqu'un⸱e
 utilisateur⸱ice envoie une pièce jointe volumineuse ou partage un fichier dans une conversation
 Teams, le fichier est transparentment stocké sur le serveur Nextcloud sécurisé de l'organisation, et
 non sur le cloud public américain.
 
-Cette approche permet d'établir une feuille de route de migration sur le temps long, où chaque phase
+Par ailleurs, leur retour d'expérience souligne que l'accompagnement direct par les équipes de
+Nextcloud et de Sendent a été déterminant pour résoudre les points de blocage techniques. Cette
+approche permet d'établir une feuille de route de migration sur le temps long, où chaque phase
 renforce l'autonomie de l'organisation sans bloquer la production.
 
 === Socle commun applicatif
@@ -217,7 +219,7 @@ Linux. Pour chaque blocage identifié, une solution technique est actée (virtua
 l'application Windows, accès via un bureau distant, ou recherche d'équivalent web) avant de passer à
 l'échelle supérieure.
 
-== Phase 3 : Industrialisation par opportunité de renouvellement
+==== Phase 3 : Industrialisation par opportunité de renouvellement
 
 C'est la phase critique de massification. Elle s'adosse au cycle naturel de renouvellement du
 matériel (20 à 25% du parc par an) pour éviter une campagne de migration massive et coûteuse.
@@ -230,7 +232,7 @@ Il faut prévoir un utilitaire permettant de migrer les données locales du post
 vers le poste de travail GNU/Linux. Pour ce qui est des logiciels du socle commun applicatif,
 l'utilisateur⸱ice retrouvera les mêmes outils que sur son poste Windows.
 
-== Phase 4 : Inversion de la norme
+==== Phase 4 : Inversion de la norme
 
 Une fois la masse critique atteinte (généralement après 2 ans), le poste GNU/Linux devient le
 standard unique. L'attribution d'un poste Windows devient une dérogation technique qui doit être

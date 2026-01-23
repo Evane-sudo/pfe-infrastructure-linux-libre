@@ -1,95 +1,86 @@
-= Executive Summary
+= Résumé exécutif
 
-== Contexte et Enjeux Stratégiques
+Cette étude chercher à dresser un état des lieux de la dépendance technologique liée au poste de
+travail Windows et propose une trajectoire de migration vers un environnement souverain, basée sur
+des alternatives éprouvées.
 
-L'audit dresse un constat critique de l'architecture actuelle du poste de travail, caractérisée par
-une hybridation forte (AD On-Premise / Services Cloud) et une dépendance systémique à l'écosystème
-Microsoft (Windows 11, Entra ID, Intune, O365). Cette hégémonie technologique expose l'organisation
-à trois risques majeurs :
+== Contexte
 
-- Risque de souveraineté et juridique : L'exposition au droit extraterritorial américain (Cloud Act,
-  FISA) menace la confidentialité des données et la continuité d'activité.
+L'hégémonie des géants du numérique, couplée à l'instabilité géopolitique actuelle, impose une
+réévaluation de la stratégie numérique des organisations. La dépendance aux technologies
+propriétaires américaines n'est plus un choix technique, mais un risque avéré pour les organisations
+européennes.
 
-- Obsolescence programmée : Les cycles de renouvellement matériel imposés par les éditeurs (ex:
-  incompatibilité Windows 10/11) contredisent les impératifs de RSE et de sobriété numérique.
+Tout d'abord, sur le plan juridique, l'extraterritorialité du droit américain, incarnée par le Cloud
+Act et les procédures FISA, institue un risque permanent de captation des données. Les autorités
+américaines disposent d'un levier légal pour accéder aux informations hébergées par leurs
+entreprises, rendant inopérante la seule garantie de la localisation physique des données sur le sol
+européen.
 
-- Dérive financière (TCO) : Le modèle de rente (abonnements, licences) limite les leviers de
-  négociation, là où le logiciel libre permet de transformer la dépense de licence (OpEx) en
-  investissement humain (CapEx).
+Cette insécurité s'accompagne d'une vulnérabilité géopolitique croissante, remettant en cause les
+stratégies "Cloud First" de la dernière décennie. Les infrastructures numériques étant désormais
+utilisées comme leviers de politique étrangère via des sanctions ou restrictions de services, la
+continuité d'activité de l'organisation ne saurait reposer sur des acteurs soumis à ces aléas
+diplomatiques.
 
-== Méthodologie : L'Indice d'Autonomie Stratégique (IAS)
+Enfin, cette trajectoire technologique contredit frontalement les engagements de Responsabilité
+Sociétale des Entreprises (RSE) face à l'urgence écologique. La transition forcée vers Windows 11
+illustre cette dérive en générant une obsolescence artificielle pour près de 400 millions de
+terminaux fonctionnels, imposant un renouvellement matériel massif incompatible avec les impératifs
+de sobriété numérique.
 
-Pour objectiver les arbitrages technologiques au-delà des critères fonctionnels, l'étude introduit
-l'Indice d'Autonomie Stratégique (IAS). Cet indicateur composite, noté sur 100, évalue les solutions
-selon six piliers : Maîtrise des données, Gouvernance, Licence & Ouverture, Interopérabilité, Coût &
-Support, et Sobriété & Pérennité. L'application de cet indice à l'existant révèle un score de
-souveraineté critique, justifiant la nécessité d'une rupture architecturale.
+== Diagnostic : Le Poste de Travail
 
-== Architecture Cible : Le socle GNU/Linux Souverain
+L'analyse de l'architecture actuelle du poste de travail Windows, révèle une stratégie d'hybridation
+imposée par l'éditeur Microsoft. Ce verrouillage opère un transfert de maîtrise significatif : les
+identités (Entra ID), les données et les clés de chiffrement échappent progressivement au contrôle
+de l'organisation. L'autonomie stratégique du poste de travail actuel est jugée "fortement
+compromise".
 
-L'analyse comparative des alternatives libres a permis de définir une architecture cible cohérente,
-maximisant l'IAS tout en garantissant l'opérabilité à l'échelle. Les recommandations techniques sont
-les suivantes :
+== Méthodologie d'Évaluation
 
-Système d'Exploitation : Debian GNU/Linux
+Pour fonder le choix d'alternatives sur des critères mesurables, une méthodologie rigoureuse a été
+construite, nommée *Indice d'Autonomie Stratégique (IAS)*. Cet indice permet d'évaluer chaque
+solution sur 100 points à travers six piliers :
 
-Score IAS : 93.3/100.
+1. *AS1 | Maîtrise des données et Juridiction* : Sommes-nous protégés contre l'ingérence d'États
+  tiers ? (Analyse de la nationalité, de l'hébergement et du chiffrement).
+2. *AS2 | Gouvernance* : Qui décide du futur de nos outils ? (Structure de l'éditeur, transparence
+  de la roadmap et contrôle de l'actionnariat).
+3. *AS3 | Licence & Ouverture* : Avons-nous le droit de voir, modifier et repartir avec le code ?
+  (Nature de la licence et accessibilité réelle du code source).
+4. *AS4 | Interopérabilité & Réversibilité* : Pouvons-nous changer de solution sans douleur ? (Usage
+  de standards ouverts, qualité des API et facilité d'export des données).
+5. *AS5 | Coût & Support* : Maîtrisons-nous la trajectoire financière ? (Modèle de facturation et
+  existence d'un écosystème d'experts indépendant de l'éditeur).
+6. *AS6 | Pérennité & Sobriété* : La solution est-elle durable et responsable ? (Dynamisme de la
+  communauté, diversité des financements et éco-conception).
 
-Justification : Choisi pour sa stabilité, son indépendance totale vis-à-vis d'acteurs commerciaux et
-sa large compatibilité matérielle, prolongeant la durée de vie du parc.
+== Stratégie de Déploiement : "L'Inversion de la Norme"
 
-Identité (IAM) : FreeIPA
+La trajectoire de migration étudiée s'appuie sur la sélection des solutions ayant obtenu les
+meilleurs scores d'Indice d'Autonomie Stratégique (IAS) et tire les enseignements des précédents
+historiques, qu'il s'agisse des succès (Gendarmerie Nationale) ou des échecs (Ville de Munich).
 
-Score IAS : 4.7/5 (Note normalisée).
+L'analyse de ces retours d'expérience met en lumière une condition _sine qua non_ de réussite : la
+nécessité d'un sponsor fort au niveau de la Direction Générale. La migration vers un environnement
+souverain est une transformation culturelle autant que technique ; elle exige un portage politique
+inébranlable pour légitimer la démarche et surmonter la résistance au changement.
 
-Justification : Solution native Linux intégrant LDAP, Kerberos et PKI, offrant une maîtrise totale
-des données d'identité On-Premise.
+Fort de ce soutien, le déploiement opérationnel d'un poste de travail souverain se doit d'écarter
+toute approche brutale au profit d'une stratégie progressive, structurée en quatre phases :
 
-Sécurité (EDR/XDR) : Wazuh
+1. Sanctuarisation du socle applicatif commun : Découplage des usages et du système d'exploitation
+  par le déploiement prioritaire des logiciels à haut score IAS (Firefox, Thunderbird,
+  LibreOffice/OnlyOffice) sur le parc Windows existant.
 
-Score IAS : 80/100.
+2. Validation par la preuve (POC) : Mise en œuvre sur un périmètre volontaire permettant de valider
+  l'intégration technique du poste souverain.
 
-Justification : Standard open-source assurant une télémétrie transparente et une détection
-comportementale sans coût de licence, préféré à HarfangLab (plus performant mais propriétaire) dans
-une optique de souveraineté stricte.
+3. Industrialisation par opportunité : Déploiement du système souverain avec le cycle naturel de
+  renouvellement du matériel, rendant la transition techniquement fluide et budgétairement neutre.
+  Il est toujours possible de demander à conserver un poste Windows
 
-Stockage & Collaboration : Nextcloud
-
-Score IAS : 4.5/5 (Note normalisée).
-
-Justification : Alternative souveraine à OneDrive/SharePoint, garantissant le stockage On-Premise et
-une intégration forte avec la bureautique.
-
-Gestion de Parc : Approche Hybride
-
-Provisioning : IPXE + Preseed pour une maîtrise totale de la chaîne d'installation.
-
-Configuration : Arbitrage nécessaire entre Ansible (Standardisation, IAS 71) et Rudder (Conformité
-continue/Souveraineté FR, IAS 68) selon la priorité donnée à l'agilité ou à la conformité
-réglementaire.
-
-== Trajectoire de Migration et Conduite du Changement
-
-La réussite de la transition repose sur une stratégie de découplage et de progressivité, rejetant
-l'approche "Big Bang".
-
-1. Sanctuarisation du socle applicatif (Pré-requis) : Déployer les outils libres (Firefox,
-  LibreOffice, Thunderbird) sur le parc Windows existant pour acculturer les utilisateurs et traiter
-  l'interopérabilité des formats en amont de la migration d'OS.
-
-2. Validation par la preuve : Déploiement initial sur un périmètre technique et décisionnel
-  restreint pour valider l'ergonomie et l'intégration.
-
-3. Industrialisation par opportunité : Synchronisation de la migration avec le renouvellement
-  physique du matériel ("Nouveau PC = Linux"), favorisant l'adoption par incitation plutôt que par
-  contrainte.
-
-4. Gestion des exceptions : Maintien résiduel de Windows (via VDI ou postes dédiés) pour les
-  applications métiers critiques non-migrables, estimé entre 10% et 15% du parc.
-
-== Conclusion
-
-La migration vers un poste de travail GNU/Linux basé sur Debian et FreeIPA est techniquement
-réaliste et stratégiquement vitale pour un Opérateur d'Importance Vitale. Elle permet de restaurer
-l'autonomie stratégique, de maîtriser le cycle de vie de la donnée et de basculer d'une logique de
-consommation logicielle subie à une logique de maîtrise technologique pérenne.
+4. Inversion de la norme : Le poste souverain devient le standard par défaut de l'organisation.
+  L'attribution d'un poste Windows devient une exception, qui doit être formellement justifiée par
+  des impératifs métiers bloquants.

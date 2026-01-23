@@ -36,6 +36,7 @@
   set text(font: "EDF 2020", fill: secondary-color, lang: "fr", size: 11pt)
   set par(justify: true)
   show math.equation: set text(weight: 400)
+  show link: underline
 
   // 4. Configuration des titres
   set heading(numbering: "1.1.")

@@ -34,13 +34,6 @@ Selon les éditeurs et les versions, cette durée peut s'étendre de plusieurs m
 Plus elle est longue, plus la stabilité du parc informatique et la marge de manœuvre pour les
 montées de version sont grandes.
 
-Pour des raisons de souveraineté, nous avons aussi choisi de ne pas évaluer les distributions basées
-sur Fedora. En effet, bien que le Projet Fedora soit communautaire, sa direction technique est
-susceptible de servir les intérêts de la distribution RHEL, commercialisée par l'entreprise
-américaine Red Hat, elle-même détenue par IBM. Et surtout, toute l'infrastructure qui soutient la
-chaîne d'approvisionnement des paquets logiciels de Fedora est dépendante de Red Hat, ce qui a un
-coût non négligeable en termes de souveraineté.
-
 === Debian
 
 Debian est une distribution Linux créée en 1993, réputée pour sa stabilité et son adhésion stricte

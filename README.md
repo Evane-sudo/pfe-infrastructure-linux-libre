@@ -1,91 +1,104 @@
-# Audit d'Architecture : Souveraineté du Poste de Travail
+# Audit d'Architecture : Souveraineté du Poste de Travail
 
-Ce dépôt contient le code source **Typst** du rapport d'audit évaluant la dépendance aux éditeurs propriétaires (notamment Microsoft) et analysant les alternatives souveraines pour le poste bureautique.
+Ce dépôt contient le code source **Typst** de plusieurs documents d'audit évaluant la dépendance aux
+éditeurs propriétaires (notamment Microsoft) et analysant les alternatives souveraines pour le poste
+bureautique.
 
-## Objectifs du rapport
+Les documents compris dans ce dépôt sont les suivants :
+
+- Document d'audit de souveraineté.
+- Guide de prise en main.
+
+## Document d'audit de souveraineté
+
+Objectifs du rapport :
 
 1. **Cartographier** la dépendance technologique actuelle dans la gestion d'un parc bureautique Windows.
-1. **Définir** un Indicateur de Résilience Numérique (IRN).
-1. **Comparer** les briques logicielles (OS, Office, Collab) selon l'IRN.
-1. **Proposer** des scénarios d'architecture alternatifs.
+2. **Définir** un Indicateur de Résilience Numérique (IRN).
+3. **Comparer** les briques logicielles (OS, Office, Collab) selon l'IRN.
+4. **Proposer** des scénarios d'architecture alternatifs.
 
-## Structure du projet
+## Guide de prise en main
 
-- `main.typ` : Point d'entrée du document (structure globale).
-- `conf.typ` : Configuration du template (styles, polices, macros).
-- `chapters/` : Contenu rédactionnel découpé par section.
-  - 00-cover-page.typ
-  - 01-contexte.typ
-  - 02-methodologie.typ
-  - 03-comparatifs.typ
-  - ...
-- `assets/` : Images, graphiques et schémas d'architecture.
-- `data/` : Données brutes pour les tableaux comparatifs (si externalisées en CSV/JSON).
+L'objectif de ce document est de guider le lecteur dans la mise en pratique de l'Indice d'Autonomie
+Stratégique, qui est la méthodologie d'évaluation présentée et définie dans le document d'audit de
+souveraineté.
 
-## Utilisation
+## Génération des documents
 
-### Prérequis techniques
+Les documents peuvent être générés de deux manières :
 
-Pour compiler ce rapport, vous devez avoir installé [Typst](https://github.com/typst/typst).
+- Soit directement avec le [compilateur Typst](https://typst.app/open-source/).
+- Soit avec [Nix](https://nixos.org/nix), qui rend la compilation reproductible dans n'importe quel
+  environnement.
 
-```bash
-# Installation (via Cargo)
-cargo install typst-cli
-```
+Pour l'installation de ces deux outils, se référer à leur documentation respective.
 
-### Générer le PDF
+### Avec `typst`
 
-Pour compiler le rapport en un fichier PDF unique :
+```sh
+# Compilation des documents, produisant respectivement les fichiers main.pdf et prise-en-main.pdf
+typst compile main.typ
+typst compile prise-en-main.typ
 
-```bash
-typst compile main.typ rapport_audit.pdf
-```
-
-### Mode "Watch" (Développement)
-
-Pour recompiler automatiquement à chaque modification de fichier :
-
-```bash
+# Recompilation automatique à chaque modification de fichier avec la fonctionnalité "watch" de Typst
 typst watch main.typ
+typst watch prise-en-main.typ
 ```
 
-### Avec Nix
-
-Ce dépôt est compatible avec [Nix](https://nixos.org/).
-
-Pour compiler le rapport (un lien symbolique `result` pointant vers le document produit est placé
-dans le dossier courant) :
+### Avec `nix`
 
 ```sh
+# Compilation des documents, produisant un lien symbolique `result` pointant vers le document généré
+nix build .#auditDeSouverainete
+nix build .#priseEnMain
+# Commande abrégée pour le document d'audit de souveraineté (car c'est le document principal)
 nix build
-```
 
-Pour lancer le mode watch de Typst :
-
-```sh
+# Recompilation automatique à chaque modification de fichier avec la fonctionnalité "watch" de Typst
+nix run .#auditDeSouverainete
+nix run .#priseEnMain
+# Commande abrégée pour le document d'audit de souveraineté (car c'est le document principal)
 nix run
 ```
 
-Pour formater le code source :
+## Développement
 
-```sh
-nix fmt
-```
+### Formatage du code
 
-Un environnement de développement est aussi mis à disposition. Il met dans le `PATH` le binaire
-`typst`, ainsi qu'un script de commodité `typst-watch`, équivalent à `nix run`, qui permet
-d'exécuter `typst watch` avec les bons paramètres (notamment les variables d'environnement vers les
-polices d'écritures). Un autre script de commodité `treefmt`, équivalent à `nix fmt`, est aussi
-présent pour formater le code (à utiliser à la racine du projet, sans arguments).
+Tous les fichiers du dépôt doivent systématiquement être formatés avec la commande `nix fmt`.
 
-Pour entrer dans l'environnement de développement :
+### Environnement de développement
 
-```sh
-nix develop
-```
+La configuration Nix du dépôt offre un environnement de développement accessible via la commande
+`nix develop`. Il s'agit d'un shell dans lequel trois scripts de commodité sont rendus disponibles :
+
+- `typst-watch-audit-de-souverainte` : équivalent à `nix run .#auditDeSouverainete`.
+- `typst-watch-prise-en-main` : équivalent à `nix run .#priseEnMain`.
+- `treefmt` : équivalent à `nix fmt`.
+
+Pour une description de ces commandes Nix, voir la section [Génération des documents avec
+Nix](#avec-nix).
+
+### Structure du dépôt
+
+Le dépôt a la structure suivante :
+
+- `main.typ` : Point d'entrée du document d'audit de souveraineté.
+- `prise-en-main.typ` : Point d'entrée du guide de prise en main.
+- `conf.typ` : Configuration du template (styles, polices, macros).
+- `chapters/` : Contenu rédactionnel du document d'audit de souveraineté, découpé par section.
+  - `00-cover-page.typ`
+  - `01-contexte.typ`
+  - `02-methodologie.typ`
+  - `03-comparatifs.typ`
+  - ...
+- `assets/` : Images, graphiques, schémas d'architecture, polices d'écriture.
+- `data/` : Données brutes pour les tableaux comparatifs (si externalisées en CSV/JSON).
 
 ## Licence
 
-Ce projet est mis à disposition selon les termes de la **Licence Creative Commons Attribution - Partage dans les Mêmes Conditions 4.0 International (CC BY-SA 4.0)**.
+Ce projet est mis à disposition selon les termes de la **Licence Creative Commons Attribution -
+Partage dans les Mêmes Conditions 4.0 International (CC BY-SA 4.0)**.
 
 [![Licence CC BY-SA 4.0](https://licensebuttons.net/l/by-sa/4.0/88x31.png)](http://creativecommons.org/licenses/by-sa/4.0/deed.fr)

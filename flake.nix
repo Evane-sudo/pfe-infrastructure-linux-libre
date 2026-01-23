@@ -20,26 +20,49 @@
       typix,
       treefmt,
     }:
-    let
-      forAllSystems =
-        function:
-        nixpkgs.lib.genAttrs (flake-utils.lib.defaultSystems) (
-          system: function nixpkgs.legacyPackages.${system}
-        );
+    flake-utils.lib.eachDefaultSystem (
+      system:
+      let
+        pkgs = nixpkgs.legacyPackages.${system};
 
-      # font directory for the project
-      commonFontPaths = [ ./assets/fonts ];
+        commonFontPaths = [ ./assets/fonts ];
 
-      typstWatch = forAllSystems (
-        pkgs:
-        typix.lib.${pkgs.system}.watchTypstProject {
-          fontPaths = commonFontPaths;
-        }
-      );
+        typixLib = typix.lib.${system};
+        typstBuild =
+          additionalArgs:
+          typixLib.buildTypstProject (
+            {
+              src = typixLib.cleanTypstSource ./.;
+              fontPaths = commonFontPaths;
+              virtualPaths = [
+                {
+                  # the `assets/` directory contains the images to include in the document
+                  src = ./assets;
+                  dest = "assets";
+                }
+              ];
+            }
+            // additionalArgs
+          );
+        typstWatch =
+          additionalArgs:
+          typixLib.watchTypstProject (
+            {
+              fontPaths = commonFontPaths;
+            }
+            // additionalArgs
+          );
+        # the following two packages are defined here because they are needed in both self.apps and
+        # self.devShells
+        typstWatchAuditDeSouverainete = typstWatch {
+          scriptName = "typst-watch-audit-de-souverainete";
+        };
+        typstWatchPriseEnMain = typstWatch {
+          scriptName = "typst-watch-prise-en-main";
+          typstSource = "prise-en-main.typ";
+        };
 
-      treefmtEval = forAllSystems (
-        pkgs:
-        treefmt.lib.evalModule pkgs {
+        treefmtEval = treefmt.lib.evalModule pkgs {
           # treefmt configuration
           programs = {
             nixfmt.enable = true;
@@ -56,59 +79,60 @@
           # disable long line wrapping in texfmt to avoid awkward formatting of long URLs
           # (https://github.com/WGUNDERWOOD/tex-fmt#:~:text=%2D%2Dnowrap)
           settings.formatter.texfmt.options = [ "--nowrap" ];
-        }
-      );
-    in
-    {
-      packages = forAllSystems (
-        pkgs:
-        let
-          typixLib = typix.lib.${pkgs.system};
-        in
-        {
-          default = typixLib.buildTypstProject {
-            src = typixLib.cleanTypstSource ./.;
-            fontPaths = commonFontPaths;
+        };
+      in
+      {
+        packages = rec {
+          default = auditDeSouverainete;
+
+          auditDeSouverainete = typstBuild {
             nativeBuildInputs = [
               (pkgs.typst.withPackages (typstPkgs: [
                 typstPkgs.echarm
               ]))
             ];
-            virtualPaths = [
-              {
-                # the `assets/` directory contains the images to include in the document
-                src = ./assets;
-                dest = "assets";
-              }
-            ];
           };
-        }
-      );
 
-      # `nix run` executes `typst watch`
-      apps = forAllSystems (pkgs: {
-        default = flake-utils.lib.mkApp {
-          drv = typstWatch.${pkgs.system};
+          priseEnMain = typstBuild {
+            typstSource = "prise-en-main.typ";
+          };
         };
-      });
 
-      formatter = forAllSystems (pkgs: treefmtEval.${pkgs.system}.config.build.wrapper);
+        apps = rec {
+          default = auditDeSouverainete;
 
-      checks = forAllSystems (pkgs: {
-        formatting = treefmtEval.${pkgs.system}.config.build.check self;
-      });
+          auditDeSouverainete = flake-utils.lib.mkApp {
+            drv = typstWatchAuditDeSouverainete;
+          };
 
-      devShells = forAllSystems (pkgs: {
-        default = typix.lib.${pkgs.system}.devShell {
-          packages = [
-            # a script named `typst-watch` that wraps the typst binary with the appropriate options
-            typstWatch.${pkgs.system}
-            # a script named `treefmt` that wraps the treefmt binary with the appropriate options
-            treefmtEval.${pkgs.system}.config.build.wrapper
-          ]
-          # the packages for the different formatters invoked by the `treefmt` wrapper
-          ++ (builtins.attrValues treefmtEval.${pkgs.system}.config.build.programs);
+          priseEnMain = flake-utils.lib.mkApp {
+            drv = typstWatchPriseEnMain;
+          };
         };
-      });
-    };
+
+        # `nix fmt` runs treefmt-nix
+        formatter = treefmtEval.config.build.wrapper;
+
+        checks = {
+          # `nix flake check` verifies formatting
+          formatting = treefmtEval.config.build.check self;
+        };
+
+        devShells = {
+          # `nix develop` brings into scope convenience scripts for development
+          default = typixLib.devShell {
+            packages = [
+              # script `typst-watch-audit-de-souverainete` that runs `typst watch` on main.typ
+              typstWatchAuditDeSouverainete
+              # script `typst-watch-prise-en-main` that runs `typst watch` on prise-en-main.typ
+              typstWatchPriseEnMain
+              # script `treefmt` that runs `treefmt` with the approriate options
+              treefmtEval.config.build.wrapper
+            ]
+            # packages for the programs invoked by the script `treefmt`
+            ++ (builtins.attrValues treefmtEval.config.build.programs);
+          };
+        };
+      }
+    );
 }

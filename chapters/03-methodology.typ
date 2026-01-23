@@ -79,9 +79,9 @@ choix de ses outils numériques afin d'assurer une maîtrise des dépendances cr
 == Construction de l'Indice d'Autonomie Stratégique (IAS)
 
 Dans un contexte géopolitique instable, la dépendance technologique constitue un risque critique
-pour un Opérateur d'Importance Vitale (OIV). Inspiré par les travaux du Cigref @cigref2025, du
-"Cloud Sovereignty Framework" @eu_cloud_sov de l'UE et du référentiel SecNumCloud @anssi_secnumcloud
-de l'ANSSI, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
+pour les organisations européennes. Inspiré par les travaux du Cigref @cigref2025, du "Cloud
+Sovereignty Framework" @eu_cloud_sov de l'UE et du référentiel SecNumCloud @anssi_secnumcloud de
+l'ANSSI, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
 
 Cet indicateur permet d'objectiver le choix des briques logicielles selon six piliers, dépassant la
 simple analyse fonctionnelle ou financière.
@@ -384,4 +384,4 @@ Cette distinction est cruciale pour la lecture des résultats :
   potentiellement compensée par d'autres mesures de sécurité.
 
 Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politique et stratégique de
-son adoption pour un Opérateur d'Importance Vitale.
+son adoption pour une organisation.

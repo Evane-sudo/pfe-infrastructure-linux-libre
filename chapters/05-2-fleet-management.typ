@@ -475,7 +475,7 @@ service…), en ajoutant les paramètres, Rudder s’occupe du reste.
       continue par l'entreprise Normation. Cependant, la taille de la communauté est bien plus
       restreinte qu’Ansible ou Puppet.
   ],
-  "Rudder se distingue comme une alternative française de référence pour la gestion de configuration et l'audit en continu (Continuous Compliance). Contrairement à ses concurrents qui séparent souvent moteur et interface, Rudder offre nativement une console Web complète dans sa version libre. Son développement piloté par l'éditeur français Normation garantit une immunité juridique face aux réglementations extraterritoriales. Si sa communauté est plus restreinte que celle d'Ansible, Rudder compense par une spécialisation forte sur la conformité et une architecture technique légère (l'agent est écrit en C), en faisant un choix stratégique pour les Secteurs Régulés comme les Opérateurs d'Importance Vitale (OIV).",
+  "Rudder se distingue comme une alternative française de référence pour la gestion de configuration et l'audit en continu (Continuous Compliance). Contrairement à ses concurrents qui séparent souvent moteur et interface, Rudder offre nativement une console Web complète dans sa version libre. Son développement piloté par l'éditeur français Normation garantit une immunité juridique face aux réglementations extraterritoriales. Si sa communauté est plus restreinte que celle d'Ansible, Rudder compense par une spécialisation forte sur la conformité et une architecture technique légère (l'agent est écrit en C), en faisant un choix stratégique pour les Secteurs Régulés.",
 )
 
 === Synthèse et Recommandation

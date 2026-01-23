@@ -201,6 +201,58 @@ donnant accès à du support professionnel étendu.
   "Fedora, et son alternative payante RHEL, sont des distributions réputées de qualité pour les entreprises. Fedora possède certains avantages intéressants par rapport à d'autres distributions, notamment sa prise en charge native des politiques de sécurité SELinux. Ses cycles de release relativement courts donnent l'avantage des logiciels plus récents, mais au coût d'une certaine stabilité. De façon générale, les points forts de cet OS sont à pondérer avec les coûts non négligeables en matière de souveraineté causés par ses racines juridiques américaines.",
 )
 
+=== Ubuntu
+
+Ubuntu est une distribution Linux basée sur Debian. Elle est développée par l'entreprise britannique
+Canonical Ltd, avec des contributions communautaires. Canonical propose des services payants donnant
+accès à du support étendu et à du conseil professionnel.
+
+#fact-sheet(
+  "Ubuntu",
+  "Royaume-Unis 🇬🇧",
+  "Multiples, libres et propriétaires",
+  "Dons et freemium",
+  52,
+  [
+    - *Maîtrise des données & Juridiction (0/5) :* Ubuntu est développé par l'entreprise britannique
+      Canonical Group Ltd. Le Royaume-Unis est concerné par le "US-UK Data Access Agreement", un
+      accord conclus en 2022 sous l'égide du CLOUD Act américain. L'entreprise possède une filiale
+      appelée "Canonical USA Inc." qui est basée aux États-Unis, ce qui renforce ses liens avec la
+      juridiction américaine. Les infrastructures de construction des paquets logiciel au format deb
+      sont celles de leur service appelé Launchpad, principalement localisé au Royaume-Unis. Les
+      infrastructures du Snap Store dépendent quant à elles lourdement de fournisseurs cloud publics
+      américains.
+    - *Gouvernance (1.3/5) :* Ubuntu est développé par Canonical, une entreprise privée qui
+      n'appartient à aucune organisation parente, et qui est donc en pleine possession de ses
+      finances et arbitrages. Les décisions faisant avancer Ubuntu sont prises collectivement au
+      seins de différents commités communautaires @ubuntu_governance, et leurs échanges sont
+      publiquement accessibles. Néanmoins, Canonical se réserve le droit d'arbitrage final, et a
+      déjà imposé des décisions unilatérales par le passé, comme l'intégration à Ubuntu du service
+      propriétaire Snap Store.
+    - *Licence (4.3/5) :* Ubuntu est une distribution sous licence globale libre : seuls les les
+      paquets logiciels assemblés par Ubuntu ont des licences devant être respectées
+      @ubuntu_licenses.
+    - *Interopérabilité (1/5) :* Ubuntu utilise deux formats de paquets logiciels : deb et snap. Le
+      format deb est le plus répandu dans l'écosystème Linux. Les serveurs distribuant ces paquets
+      sont accessibles librement en HTTP, et ont de nombreux miroirs. En revanche, le Snap Store est
+      un service propriétaire de Canonical : son implémentation et ses API ne sont pas documentées.
+    - *Coût (5/5) :* Ubuntu est une distribution open source, documentée, et dont l'utilisation est
+      répandue. Canonical propose aussi des services payant de support étendu et de conseil
+      professionnel. En outre, il est possible de trouver facilement du personnel ou des ESN
+      compétentes pour avoir du support tiers ou interne.
+    - *Pérennité (4/5) :* Canonical, qui possède plus de 1 200 employés, consacre une grande part de
+      ses efforts dans le développement d'Ubuntu @ubuntu_canonical. L'entreprise soutien son
+      développement matériellement et financièrement. Elle génère aussi des revenus avec des
+      services de conseil sur des sujets indépendants d'Ubuntu. Les individus peuvent aussi faire
+      des dons pour soutenir le développement de la distribution. Les versions LTS d'Ubuntu sortent
+      tous les 2 ans, et sont prises en charge pendant 5 ans. Le service payant Ubuntu Pro,
+      commercialisé par Canonical, permet d'ajouter 5 ans de prise en charge supplémentaire. Les
+      ressources minimum recommandées pour une installation sur une machine physique sont 4 Go de
+      mémoire (comme Windows 11) et 25 Go de stockage (2,5x moins que Windows 11) @ubuntu_sys_reqs.
+  ],
+  "Ubuntu constitue une alternative à Debian qui se veut plus axée sur des problématiques d'entreprise. Les configurations par défaut offrent une expérience moins généraliste mais plus lisse. Les offre payantes de Canonical donnent accès à du conseil et à du support de longue durée sans passer par des prestataires tiers. En contrepartie, le projet a des liens juridiques avec les États-Unis, sa gouvernance est moins communautaire, et l'intégration grandissante du Snap Store propriétaire pose des questions sur les directions futures.",
+)
+
 === Synthèse et Recommandation
 
 #radar_solutions(
@@ -209,6 +261,7 @@ donnant accès à du support professionnel étendu.
     (name: "Debian", value: (3, 5, 5, 5, 5, 5), color: "#2ecc71"),
     (name: "OpenSUSE", value: (3, 3, 5, 5, 5, 4.5), color: "#ff0000"),
     (name: "Fedora", value: (0, 1.7, 5, 5, 5, 4), color: "#3498db"),
+    (name: "Ubuntu", value: (0, 1.3, 4.3, 1, 5, 4), color: "#d946ef"),
   ),
 )
 

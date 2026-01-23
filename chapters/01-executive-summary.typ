@@ -1,6 +1,6 @@
 = Résumé exécutif
 
-Cette étude chercher à dresser un état des lieux de la dépendance technologique liée au poste de
+Cette étude cherche à dresser un état des lieux de la dépendance technologique liée au poste de
 travail Windows et propose une trajectoire de migration vers un environnement souverain, basée sur
 des alternatives éprouvées.
 

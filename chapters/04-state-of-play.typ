@@ -1,6 +1,6 @@
 #import "../conf.typ": *
 
-// TODO: Reprendre cette partie pour fait quelque chose de plus rédiger, appliquer l'IAS aux
+// TODO: Reprendre cette partie pour faire quelque chose de plus rédigé, appliquer l'IAS aux
 // différentes briques. Montrer que toutes les briques dépendent de M$ et que ça peut poser pb.
 
 = État des lieux de l'architecture Poste de Travail
@@ -14,8 +14,8 @@ alternatives souveraines.
 == Cartographie des briques actuelles
 
 L’infrastructure généralement mise en place s'inscrit de plus en plus dans une logique d'hybridation
-imposée par Microsoft. Entre les composants historique *On-Premise* (Active Directory, SCCM, DFS) et
-les services *Cloud* de l'écosystème (Entra ID, Intune, Microsoft 365).
+imposée par Microsoft. Entre les composants historiques *On-Premise* (Active Directory, SCCM, DFS)
+et les services *Cloud* de l'écosystème (Entra ID, Intune, Microsoft 365).
 
 Cette configuration matérialise la stratégie de transition vers le modèle *Cloud First* imposée par
 l'éditeur.

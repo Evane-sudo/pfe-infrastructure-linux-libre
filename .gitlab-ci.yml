@@ -18,7 +18,7 @@ build:
     - nix profile add nixpkgs#gnused
     - flake_pkg_name=$(echo "$TITLE" | sed --regexp-extended 's/ ([a-z])/\U\1/g')
 
-    - nix  build ".#${flake_pkg_name}"
+    - nix build ".#${flake_pkg_name}"
     # copy the symlinked `result` PDF to the current directory
     - cp result "${TITLE}.pdf"
   artifacts:

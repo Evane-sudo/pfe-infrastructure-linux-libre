@@ -1,4 +1,3 @@
-// ltex: language=fr
 #import "../conf.typ": *
 
 == Systèmes d'exploitation pour les postes utilisateurs
@@ -53,7 +52,7 @@ internationale financée par des dons et constituée intégralement de bénévol
   "Internationale 🌍",
   "Multiples, suivant toutes les DFSG (Debian Free Software Guidelines)",
   "Dons, mécénat, bénévolat",
-  93.3,
+  93,
   [
     - *Maîtrise des données & Juridiction (3/5) :* Le projet Debian n'est pas soumis à une
       juridiction précise : il s'agit d'une communauté distribuée internationalement. Ses seules
@@ -88,12 +87,14 @@ internationale financée par des dons et constituée intégralement de bénévol
     - *Pérennité (5/5) :* Le projet Debian est très dynamique et possède plus de mille contributeurs
       actifs @debian_contributors. Le projet est soutenu financièrement et matériellement
       @debian_partners par de nombreuses entreprises et individus. Les paquets logiciels sont
-      maintenus à jour. Les versions majeurs de l'OS sont maintenues pendant trois ans, avec deux
-      ans supplémentaires en LTS. Debian a une très large compatibilité matérielle, permettant
-      l'exploitation d'ordinateurs âgés, notamment via la prise en charge des architectures CPU 32
-      bits @debian_ports. Une installation avec environnement de bureau nécessite 2 Go de mémoire
-      (2x moins que Windows 11), et 10 Go de stockage (6x moins que Windows 11)
-      @debian_installation_guide.
+      maintenus à jour. Les versions majeures de l'OS sont maintenues pendant trois ans, avec deux
+      ans supplémentaires en LTS. Il est également possible de payer les prestations d'une
+      entreprise tierce française, Freexian, qui propose une offre appelée Extended LTS allongeant
+      la durée de vie des versions majeures de cinq ans supplémentaires @debian_elts. Debian a une
+      très large compatibilité matérielle, permettant l'exploitation d'ordinateurs âgés, notamment
+      via la prise en charge des architectures CPU 32 bits @debian_ports. Une installation avec
+      environnement de bureau nécessite 2 Go de mémoire (2x moins que Windows 11), et 10 Go de
+      stockage (6x moins que Windows 11) @debian_installation_guide.
   ],
   "Debian est le choix de la stabilité et du logiciel libre. C'est l'un des OS les plus indépendants politiquement et commercialement. Les infrastructures actuelles de construction des paquets logiciels sont partiellement localisées dans des pays hors de l'Union Européenne, mais n'en sont pas dépendantes pour autant. Debian a une très vaste compatibilité matérielle, lui permettant d'étendre la durée de vie des machines. C'est un système très généraliste, qui demande donc un effort initial de configuration pour lisser l'expérience utilisateur. C'est l'OS idéal pour un parc géré par une équipe technique compétente.",
 )
@@ -110,7 +111,7 @@ Linux Enterprise, donnant accès à des services et support professionnels.
   "Allemagne 🇩🇪 / Suède 🇸🇪",
   "GPLv2",
   "Dons et parrainage",
-  85,
+  84,
   [
     - *Maîtrise des données & Juridiction (3/5) :* La politique du projet openSUSE impose que son
       président soit un employé de l'entreprise SUSE @opensuse_guiding_principles. Les
@@ -118,14 +119,15 @@ Linux Enterprise, donnant accès à des services et support professionnels.
       et sont principalement localisées en Allemagne, avec des miroirs à l'international, dont en
       France @opensuse_mirrors. L'OS n'envoie pas de télémétrie, il n'y a pas de traitement de
       quelconques données utilisateur.
-    - *Gouvernance (3/5) :* Bien que le projet openSUSE soit communautaire et sans but lucratif, il
-      est très dépendant de SUSE, qui est une entreprise privée. Cette dépendance est présente aussi
-      bien au niveau des infrastructures qu'au niveau du conseil d'administration du projet,
+    - *Gouvernance (2.7/5) :* Bien que le projet openSUSE soit communautaire et sans but lucratif,
+      il est très dépendant de SUSE, qui est une entreprise privée. Cette dépendance est présente
+      aussi bien au niveau des infrastructures qu'au niveau du conseil d'administration du projet,
       partiellement constitué de membres de SUSE @opensuse_guiding_principles. L'entreprise est
-      détenue par EQT AB @suse_private_equity, un fonds d'investissement suédois. Malgré ces liens,
-      les décisions guidant la direction du projet sont prises de façon communautaire et
-      démocratique @opensuse_members, et sont publiquement documentées. N'importe qui peut devenir
-      nouveau contributeur.
+      détenue par EQT AB @suse_private_equity, un fonds d'investissement suédois côté en bourse. Ces
+      liens ont un impact sur le soutien financier du projet, mais n'influencent pas les décisions
+      guidant la direction du projet, qui sont prises de façon communautaire et démocratique
+      @opensuse_members, et sont publiquement documentées. N'importe qui peut devenir nouveau
+      contributeur.
     - *Licence (5/5) :* openSUSE est sous licence GPLv2 @opensuse_license, garantissant que ses
       sources sont auditables, modifiables, et redistribuables, sans restrictions.
     - *Interopérabilité (5/5) :* Le format RPM utilisé pour la gestion des paquets logiciels est un
@@ -149,13 +151,130 @@ Linux Enterprise, donnant accès à des services et support professionnels.
   "openSUSE est un choix qui va dans le sens du logiciel libre et européen, accompagné d'une ouverture sur une alternative payante avec support professionnel. L'OS se distingue aussi par la présence native d'outils d'administration uniques au projet : YaST, qui offre une interface d'administration graphique, et Snapper, qui facilite la prise et restauration de snapshots.",
 )
 
+=== Fedora
+
+Fedora est une distribution Linux communautaire parrainée par l'entreprise américaine Red Hat. Elle
+possède plusieurs déclinaisons, dont certaines immutables (les éditions Atomic Desktop). Red Hat
+propose sa propre alternative commerciale basée sur Fedora, appelée Red Hat Linux Enterprise (RHEL),
+donnant accès à du support professionnel étendu.
+
+#fact-sheet(
+  "Fedora",
+  "États-Unis 🇺🇸",
+  "MIT",
+  "Parrainage",
+  69,
+  [
+    - *Maîtrise des données & Juridiction (0/5) :* Le projet Fedora est parrainé par l'entreprise
+      Red Hat, elle-même détenue par IBM. Les infrastructures de construction des paquets logiciels
+      sont celles de Red Hat, et sont donc principalement localisées aux États-Unis. Des miroirs
+      existent dans le monde et notamment en France, mais cela ne change pas l'origine des paquets.
+      Le système n'envoie aucune télémétrie par défaut.
+    - *Gouvernance (1.7/5) :* Le projet Fedora est communautaire, mais il est très dépendant de Red
+      Hat, une entreprise privée détenue par IBM, qui est côté en bourse. Cette dépendance est très
+      forte au niveau des finances et des infrastructures, et elle est partielle au niveau de la
+      gouvernance. Le charte du Conseil de Fedora impose que la position de chef et quelques autres
+      positions du conseil soient occupées par des employés de Red Hat @fedora_council. Néanmoins,
+      D'autres positions du conseil sont tenues par des membres de la communauté, et les décisions
+      guidant le projet sont prises de façon collective et transparente. Les nouveaux contributeurs
+      sont les bienvenus @fedora_get_involved.
+    - *Licence (5/5) :* Fedora est sous licence MIT @fedora_license, garantissant que ses sources
+      soient auditables, modifiables, et redistribuables, sans restrictions.
+    - *Interopérabilité (5/5) :* Fedora utilise le format RPM pour ses paquets logiciels. Ce format
+      a été créé par Red Hat, et a une grande couverture dans l'écosystème Linux. Les miroirs
+      distribuant ces paquets logiciels sont accessibles gratuitement.
+    - *Coût (5/5) :* Fedora est gratuit, et a pour objectif de le rester @fedora_mission. Des
+      ressources et documentations en tout genre sont disponibles : wiki, manuels, forum. De plus,
+      il s'agit d'une distribution dont l'utilisation est répandue. Ces éléments en font une
+      distribution pour laquelle il n'est pas difficile de trouver du personnel ou des ESN
+      qualifiées pour la maintenir. En outre, l'entreprise Red Hat propose sa propre alternative
+      payante avec support professionnel, appelée Red Hat Enterprise Linux (RHEL).
+    - *Pérennité (4/5) :* Le projet Fedora a une communauté large et active de contributeurs,
+      soutenue par la participation continue de l'entreprise Red Hat. Le projet est parrainé par une
+      dizaine d'entreprises, dont la plus impliquée est naturellement Red Hat @fedora_sponsors. Les
+      paquets logiciels sont maintenus à jour. Une nouvelle version majeure de Fedora sort tous les
+      6 mois, et chacune d'entre elles est maintenue pendant 13 mois @fedora_release_cycle. Les
+      ressources matérielles minimum recommandées pour une installation Fedora sont 2 Go de mémoire
+      (2x moins que Windows 11) et 15 Go de stockage (4x moins que Windows 11) @fedora_hw_overview.
+  ],
+  "Fedora, et son alternative payante RHEL, sont des distributions réputées de qualité pour les entreprises. Fedora possède certains avantages intéressants par rapport à d'autres distributions, notamment sa prise en charge native des politiques de sécurité SELinux. Ses cycles de release relativement courts donnent l'avantage des logiciels plus récents, mais au coût d'une certaine stabilité. De façon générale, les points forts de cet OS sont à pondérer avec les coûts non négligeables en matière de souveraineté causés par ses racines juridiques américaines.",
+)
+
+=== Ubuntu
+
+Ubuntu est une distribution Linux basée sur Debian. Elle est développée par l'entreprise britannique
+Canonical Ltd, avec des contributions communautaires. Canonical propose des services payants donnant
+accès à du support étendu et à du conseil professionnel.
+
+#fact-sheet(
+  "Ubuntu",
+  "Royaume-Unis 🇬🇧",
+  "Multiples, libres et propriétaires",
+  "Dons et freemium",
+  52,
+  [
+    - *Maîtrise des données & Juridiction (0/5) :* Ubuntu est développé par l'entreprise britannique
+      Canonical Group Ltd. Le Royaume-Unis est concerné par le "US-UK Data Access Agreement", un
+      accord conclus en 2022 sous l'égide du CLOUD Act américain. L'entreprise possède une filiale
+      appelée "Canonical USA Inc." qui est basée aux États-Unis, ce qui renforce ses liens avec la
+      juridiction américaine. Les infrastructures de construction des paquets logiciel au format deb
+      sont celles de leur service appelé Launchpad, principalement localisé au Royaume-Unis. Les
+      infrastructures du Snap Store dépendent quant à elles lourdement de fournisseurs cloud publics
+      américains.
+    - *Gouvernance (1.3/5) :* Ubuntu est développé par Canonical, une entreprise privée qui
+      n'appartient à aucune organisation parente, et qui est donc en pleine possession de ses
+      finances et arbitrages. Les décisions faisant avancer Ubuntu sont prises collectivement au
+      seins de différents commités communautaires @ubuntu_governance, et leurs échanges sont
+      publiquement accessibles. Néanmoins, Canonical se réserve le droit d'arbitrage final, et a
+      déjà imposé des décisions unilatérales par le passé, comme l'intégration à Ubuntu du service
+      propriétaire Snap Store.
+    - *Licence (4.3/5) :* Ubuntu est une distribution sous licence globale libre : seuls les les
+      paquets logiciels assemblés par Ubuntu ont des licences devant être respectées
+      @ubuntu_licenses.
+    - *Interopérabilité (1/5) :* Ubuntu utilise deux formats de paquets logiciels : deb et snap. Le
+      format deb est le plus répandu dans l'écosystème Linux. Les serveurs distribuant ces paquets
+      sont accessibles librement en HTTP, et ont de nombreux miroirs. En revanche, le Snap Store est
+      un service propriétaire de Canonical : son implémentation et ses API ne sont pas documentées.
+    - *Coût (5/5) :* Ubuntu est une distribution open source, documentée, et dont l'utilisation est
+      répandue. Canonical propose aussi des services payant de support étendu et de conseil
+      professionnel. En outre, il est possible de trouver facilement du personnel ou des ESN
+      compétentes pour avoir du support tiers ou interne.
+    - *Pérennité (4/5) :* Canonical, qui possède plus de 1 200 employés, consacre une grande part de
+      ses efforts dans le développement d'Ubuntu @ubuntu_canonical. L'entreprise soutien son
+      développement matériellement et financièrement. Elle génère aussi des revenus avec des
+      services de conseil sur des sujets indépendants d'Ubuntu. Les individus peuvent aussi faire
+      des dons pour soutenir le développement de la distribution. Les versions LTS d'Ubuntu sortent
+      tous les 2 ans, et sont prises en charge pendant 5 ans. Le service payant Ubuntu Pro,
+      commercialisé par Canonical, permet d'ajouter 5 ans de prise en charge supplémentaire. Les
+      ressources minimum recommandées pour une installation sur une machine physique sont 4 Go de
+      mémoire (comme Windows 11) et 25 Go de stockage (2,5x moins que Windows 11) @ubuntu_sys_reqs.
+  ],
+  "Ubuntu constitue une alternative à Debian qui se veut plus axée sur des problématiques d'entreprise. Les configurations par défaut offrent une expérience moins généraliste mais plus lisse. Les offre payantes de Canonical donnent accès à du conseil et à du support de longue durée sans passer par des prestataires tiers. En contrepartie, le projet a des liens juridiques avec les États-Unis, sa gouvernance est moins communautaire, et l'intégration grandissante du Snap Store propriétaire pose des questions sur les directions futures.",
+)
+
 === Synthèse et Recommandation
+
+*Recommandation :* La nature communautaire, libre et robuste de Debian lui confère l'indice
+d'autonomie stratégique le plus élevé. C'est le choix à privilégier pour une équipe technique
+compétente, capable de s'investir dans la configuration des systèmes et dans la résolution
+d'éventuels incidents opérationnels. En revanche, s'il est jugé indispensable d'avoir une proximité
+professionnelle avec l'éditeur du système d'exploitation, alors openSUSE est un choix pertinent.
+Cette alternative allie souveraineté européenne et ouverture vers une solution professionnelle en
+cas de besoin grâce à SUSE Enterprise Linux. Enfin, les deux derniers choix, Fedora et Ubuntu,
+présentent des désavantages conséquents en matières de souveraineté et de gouvernance, mais
+bénéficient d'un écosystème plus répandu que celui d'openSUSE. Ce dernier point peut potentiellement
+augmenter la quantité de documentation communautaire en ligne, ou faciliter la recherche d'employés
+internes compétents familiarisés avec ces distributions. Ubuntu est le choix le moins recommandé,
+accusant d'une intégration progressive avec le Snap Store propriétaire, et d'une démarcation plus
+floue entre gouvernance communautaire et gouvernance commerciale.
 
 #radar_solutions(
   titre: "Comparatif des systèmes d'exploitation pour les postes utilisateurs",
   produits: (
     (name: "Debian", value: (3, 5, 5, 5, 5, 5), color: "#2ecc71"),
     (name: "OpenSUSE", value: (3, 3, 5, 5, 5, 4.5), color: "#ff0000"),
+    (name: "Fedora", value: (0, 1.7, 5, 5, 5, 4), color: "#3498db"),
+    (name: "Ubuntu", value: (0, 1.3, 4.3, 1, 5, 4), color: "#d946ef"),
   ),
 )
 

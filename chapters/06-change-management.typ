@@ -1,6 +1,6 @@
 #import "../conf.typ": *
 
-= Migration vers GNU/Linux
+= Approche théorique d'un projet de migration
 
 Ce chapitre propose une synthèse analytique des retours d’expérience relatifs à la migration vers un
 poste de travail GNU/Linux. Il s'appuie sur la réalisation d'entretiens et l'étude de retours
@@ -161,15 +161,15 @@ trajectoire technologique.
 L’acceptation du changement par les utilisateur⸱ice⸱s finaux ne se décrète pas ; elle se construit
 par une stratégie de marketing interne visant à rendre le nouvel environnement désirable plutôt que
 subi. Les retours d’expérience confirment que l’un des leviers d’adhésion les plus efficaces
-consiste à synchroniser la migration logicielle avec un renouvellement matérielle. Cette association
+consiste à synchroniser la migration logicielle avec un renouvellement matériel. Cette association
 psychologique positive permet de présenter le passage à Linux comme une montée en gamme de
 l’environnement de travail global, et non comme une régression ou une contrainte technique.
 
 Au-delà de l’aspect matériel, l’adhésion se renforce par la démonstration des gains fonctionnels
 intrinsèques au nouveau système, qui se traduisent par une amélioration directe de la qualité de vie
 numérique de l’agent⸱e. La communication doit mettre en exergue des avantages concrets tels que la
-vélocité supérieure de l’indexation et de la recherche de fichiers au sein de l’explorateur (comme
-Nautilus), ou encore la gestion transparente des mises à jour système qui, contrairement aux
+vélocité supérieure de l’indexation et de la recherche de fichiers au sein de l’explorateur de
+fichier, ou encore la gestion transparente des mises à jour système qui, contrairement aux
 environnements Windows, s'exécutent rapidement et ne requièrent que très ponctuellement un
 redémarrage.
 

@@ -1,4 +1,3 @@
-// ltex: language=fr
 #import "../conf.typ": *
 
 == Systèmes d'exploitation pour les postes utilisateurs
@@ -254,6 +253,20 @@ accès à du support étendu et à du conseil professionnel.
 )
 
 === Synthèse et Recommandation
+
+*Recommandation :* La nature communautaire, libre et robuste de Debian lui confère l'indice
+d'autonomie stratégique le plus élevé. C'est le choix à privilégier pour une équipe technique
+compétente, capable de s'investir dans la configuration des systèmes et dans la résolution
+d'éventuels incidents opérationnels. En revanche, s'il est jugé indispensable d'avoir une proximité
+professionnelle avec l'éditeur du système d'exploitation, alors openSUSE est un choix pertinent.
+Cette alternative allie souveraineté européenne et ouverture vers une solution professionnelle en
+cas de besoin grâce à SUSE Enterprise Linux. Enfin, les deux derniers choix, Fedora et Ubuntu,
+présentent des désavantages conséquents en matières de souveraineté et de gouvernance, mais
+bénéficient d'un écosystème plus répandu que celui d'openSUSE. Ce dernier point peut potentiellement
+augmenter la quantité de documentation communautaire en ligne, ou faciliter la recherche d'employés
+internes compétents familiarisés avec ces distributions. Ubuntu est le choix le moins recommandé,
+accusant d'une intégration progressive avec le Snap Store propriétaire, et d'une démarcation plus
+floue entre gouvernance communautaire et gouvernance commerciale.
 
 #radar_solutions(
   titre: "Comparatif des systèmes d'exploitation pour les postes utilisateurs",

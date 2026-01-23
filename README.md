@@ -62,15 +62,25 @@ nix run .#priseEnMain
 nix run
 ```
 
-La configuration Nix du dépôt offre aussi un environnement de développement accessible via la
-commande `nix develop`. Il s'agit d'un shell dans lequel trois scripts de commodité sont rendus
-disponibles :
+## Développement
+
+### Formatage du code
+
+Tous les fichiers du dépôt doivent systématiquement être formatés avec la commande `nix fmt`.
+
+### Environnement de développement
+
+La configuration Nix du dépôt offre un environnement de développement accessible via la commande
+`nix develop`. Il s'agit d'un shell dans lequel trois scripts de commodité sont rendus disponibles :
 
 - `typst-watch-audit-de-souverainte` : équivalent à `nix run .#auditDeSouverainete`.
 - `typst-watch-prise-en-main` : équivalent à `nix run .#priseEnMain`.
 - `treefmt` : équivalent à `nix fmt`.
 
-## Développement
+Pour une description de ces commandes Nix, voir la section [Génération des documents avec
+Nix](#avec-nix).
+
+### Structure du dépôt
 
 Le dépôt a la structure suivante :
 
@@ -85,12 +95,6 @@ Le dépôt a la structure suivante :
   - ...
 - `assets/` : Images, graphiques, schémas d'architecture, polices d'écriture.
 - `data/` : Données brutes pour les tableaux comparatifs (si externalisées en CSV/JSON).
-
-Tous les fichiers du dépôt doivent systématiquement être formatés avec la commande suivante :
-
-```sh
-nix fmt
-```
 
 ## Licence
 

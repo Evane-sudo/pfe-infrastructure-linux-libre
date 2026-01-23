@@ -1,4 +1,4 @@
-= Déclinaision opérationnelle de la migration
+= Déclinaison opérationnelle de la migration
 
 La transition théorique ayant étant définie dans le chapitre précédent, ce chapitre s'attache à la
 déclinaison opérationnelle. Nous allons baser ici la trajectoire de migration sur les solutions
@@ -8,9 +8,9 @@ ayant obtenu le meilleur score IAS (Indice d'Autonomie Stratégique) dans notre 
 
 La première étape consiste à sanctuariser un socle applicatif commun entre les postes Windows et le
 futur système d'exploitation GNU/Linux. L'objectif est d'habituer les utilisateur⸱ice⸱s à des outils
-libres, et de basculer les formats de fichers vers des formats ouverts et interopérables.
+libres, et de basculer les formats de fichiers vers des formats ouverts et interopérables.
 
-En prenant le besoin de classification en terme de confidentialité suivant :
+En prenant le besoin de classification en termes de confidentialité suivant :
 
 #{
   set text(size: 9pt)
@@ -120,8 +120,8 @@ Cette intégration est rendue possible, par des connecteurs tiers (tels que l'ad
 @sendent utilisé par le ministère autrichien) qui s'interfacent directement dans les menus
 d'Outlook, de Teams et des applications Microsoft (Word, Powerpoint, ...). Concrètement, lorsqu'un⸱e
 utilisateur⸱ice envoie une pièce jointe volumineuse ou partage un fichier dans une conversation
-Teams, le fichier est transparentment stocké sur le serveur Nextcloud sécurisé de l'organisation, et
-non sur le cloud public américain.
+Teams, le fichier est stocké de manière transparente sur le serveur Nextcloud sécurisé de
+l'organisation, et non sur le cloud public américain.
 
 Par ailleurs, leur retour d'expérience souligne que l'accompagnement direct par les équipes de
 Nextcloud et de Sendent a été déterminant pour résoudre les points de blocage techniques. Cette
@@ -132,7 +132,7 @@ renforce l'autonomie de l'organisation sans bloquer la production.
 
 Dans le même temps, il est préconisé de déployer une offre de logiciels libres sur les postes de
 travail Windows existants, sans pour autant retirer immédiatement les outils propriétaires
-habituels. Cette stratégie de vise à acculturer les utilisateur⸱ice⸱s en douceur, en laissant
+habituels. Cette stratégie vise à acculturer les utilisateur⸱ice⸱s en douceur, en laissant
 temporairement le choix de l'outil.
 
 L'objectif est de démontrer la valeur ajoutée des solutions libres par la preuve et l'usage
@@ -140,7 +140,7 @@ quotidien, plutôt que par la contrainte administrative.
 
 ==== Navigateur Web
 
-La première étape consiste à pré-installer et configurer *Mozilla Firefox* comme alternative à
+La première étape consiste à préinstaller et configurer *Mozilla Firefox* comme alternative à
 *Google Chrome* ou *Edge*. Pour inciter à la bascule, la DSI peut configurer Firefox avec des
 avantages immédiats pour l'agent⸱e :
 
@@ -155,7 +155,7 @@ de Firefox agit comme un levier naturel d'adoption.
 ==== Collaboratif
 
 Une fois la bascule réussie de la brique "Stockage et Partage" vers Nextcloud l'organisation peut
-baculer vers un système de messagerie électronique hébergée en interne (serveur SMTP/IMAP),
+basculer vers un système de messagerie électronique hébergée en interne (serveur SMTP/IMAP),
 s'affranchissant ainsi progressivement des serveurs Exchange Online.
 
 Pour favoriser une transition douce *Mozilla Thunderbird* peut être déployé et configuré par défaut
@@ -199,9 +199,9 @@ applicatif étant déjà familier et maîtrisé.
 
 == Transition au niveau du système d'exploitation
 
-Une fois le découplage en le système d'exploitation et les logiciels effectué, le socle applicatif
-commun adopté par la majorité des utilisateur⸱ice⸱s, la migration du système d'exploitation peut
-s'engager.
+Une fois le découplage entre le système d'exploitation et les logiciels effectué, le socle
+applicatif commun adopté par la majorité des utilisateur⸱ice⸱s, la migration du système
+d'exploitation peut s'engager.
 
 === Phase 1 : Validation technique (POC)
 
@@ -238,4 +238,3 @@ Une fois la masse critique atteinte (généralement après 2 ans), le poste GNU/
 standard unique. L'attribution d'un poste Windows devient une dérogation technique qui doit être
 justifiée par un impératif métier bloquant (incompatibilité logicielle avérée sans contournement
 possible) et validée par la direction.
-

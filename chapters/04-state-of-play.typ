@@ -65,8 +65,8 @@ Il s'agit des services de bas niveau indispensables à la communication.
 
 Ce bloc gère la conservation du patrimoine informationnel. L'architecture actuelle tend à scinder ce
 rôle en deux :
-- Le *stockage personnel synchronisé*, permettant la mobilité de l'utilisateur⸱ice (accès aux fichiers
-  depuis n'importe quel terminal).
+- Le *stockage personnel synchronisé*, permettant la mobilité de l'utilisateur⸱ice (accès aux
+  fichiers depuis n'importe quel terminal).
 - Le *stockage partagé*, structurant les dossiers d'équipe et les archives froides de
   l'organisation.
 

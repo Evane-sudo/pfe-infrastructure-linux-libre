@@ -1,5 +1,5 @@
-#import "@preview/glossarium:0.5.10": make-glossary, register-glossary, print-glossary, gls, glspl
-#import "./data/glossary.typ" : glossary-entries
+#import "@preview/glossarium:0.5.10": gls, glspl, make-glossary, print-glossary, register-glossary
+#import "./data/glossary.typ": glossary-entries
 
 // Définition des variables globales (Couleurs, etc.)
 #let primary-color = rgb("#1057C8") // Bleu institutionnel/Souverain

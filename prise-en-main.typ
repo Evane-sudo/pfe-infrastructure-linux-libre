@@ -49,53 +49,75 @@
 
 = Introduction & Contexte
 
-L'Indicateur d'Autonomie Stratégique (IAS) est né d'un constat critique : dans un monde numériquement instable, le choix d'un logiciel n'est plus une simple décision technique, mais un acte de souveraineté.
+L'Indicateur d'Autonomie Stratégique (IAS) est né d'un constat critique : dans un monde
+numériquement instable, le choix d'un logiciel n'est plus une simple décision technique, mais un
+acte de souveraineté.
 
 == Un contexte de dépendance critique
 
-L'hégémonie des géants du numérique (notamment américains), couplée à l'instabilité géopolitique actuelle, impose une réévaluation urgente de nos stratégies. La dépendance aux technologies propriétaires n'est plus une option de confort, mais un risque systémique pour les organisations européennes, articulé autour de trois menaces :
+L'hégémonie des géants du numérique (notamment américains), couplée à l'instabilité géopolitique
+actuelle, impose une réévaluation urgente de nos stratégies. La dépendance aux technologies
+propriétaires n'est plus une option de confort, mais un risque systémique pour les organisations
+européennes, articulé autour de trois menaces :
 
-1. *Le Risque Juridique (Extraterritorialité) :* Via des dispositifs comme le *Cloud Act* ou les procédures FISA, les autorités américaines disposent de leviers légaux pour accéder aux données hébergées par leurs entreprises, peu importe la localisation physique des serveurs en Europe.
-2. *Le Risque Opérationnel (Perte de maîtrise) :* Les stratégies d'hybridation imposées par les éditeurs (comme sur le poste de travail Windows) opèrent un transfert de contrôle. Les identités, les clés de chiffrement et les données échappent progressivement à l'organisation.
-3. *Le Risque Environnemental (Obsolescence) :* Les cycles de renouvellement matériel imposés (ex: la transition forcée vers Windows 11 rendant obsolètes des millions de PC fonctionnels) contredisent frontalement les engagements RSE de sobriété numérique.
+1. *Le Risque Juridique (Extraterritorialité) :* Via des dispositifs comme le *Cloud Act* ou les
+  procédures FISA, les autorités américaines disposent de leviers légaux pour accéder aux données
+  hébergées par leurs entreprises, peu importe la localisation physique des serveurs en Europe.
+2. *Le Risque Opérationnel (Perte de maîtrise) :* Les stratégies d'hybridation imposées par les
+  éditeurs (comme sur le poste de travail Windows) opèrent un transfert de contrôle. Les identités,
+  les clés de chiffrement et les données échappent progressivement à l'organisation.
+3. *Le Risque Environnemental (Obsolescence) :* Les cycles de renouvellement matériel imposés (ex:
+  la transition forcée vers Windows 11 rendant obsolètes des millions de PC fonctionnels)
+  contredisent frontalement les engagements RSE de sobriété numérique.
 
 == La réponse : Objectiver la Souveraineté
 
-Face à ces constats, les décideurs se heurtent souvent au "Sovereign Washing" : un brouillage marketing où chaque solution prétend offrir sécurité et indépendance.
+Face à ces constats, les décideurs se heurtent souvent au "Sovereign Washing" : un brouillage
+marketing où chaque solution prétend offrir sécurité et indépendance.
 
-L'objectif de ce projet est de dépasser les promesses commerciales pour fournir une métrique fiable. L'*IAS* agit comme un "Yuka de la souveraineté numérique".
+L'objectif de ce projet est de dépasser les promesses commerciales pour fournir une métrique fiable.
+L'*IAS* agit comme un "Yuka de la souveraineté numérique".
 
-Il ne s'agit pas d'opposer dogmatiquement le libre au propriétaire, mais de mesurer objectivement le *degré de dépendance* (score de 0 à 100) qu'implique l'usage d'une solution. Cet outil permet de transformer une intuition politique en un critère de choix rationnel et mesurable.
+Il ne s'agit pas d'opposer dogmatiquement le libre au propriétaire, mais de mesurer objectivement le
+*degré de dépendance* (score de 0 à 100) qu'implique l'usage d'une solution. Cet outil permet de
+transformer une intuition politique en un critère de choix rationnel et mesurable.
 
 = Vue d'ensemble : Les 6 Piliers
 
-L'évaluation repose sur une approche générale : la souveraineté ne se limite pas à la nationalité de l'éditeur. Pour calculer le score, l'IAS analyse 6 dimensions critiques.
+L'évaluation repose sur une approche générale : la souveraineté ne se limite pas à la nationalité de
+l'éditeur. Pour calculer le score, l'IAS analyse 6 dimensions critiques.
 
 // Tu pourras insérer ton image ici avec #image("chemin/vers/image.png")
 
 1. *AS1 | Maîtrise des données & Juridiction :*
-   Sommes-nous protégés contre l'ingérence d'États tiers ?
-   - _Critères clés :_ Nationalité de l'éditeur, localisation de l'hébergement, chiffrement et exposition aux lois extraterritoriales (Cloud Act/FISA).
+  Sommes-nous protégés contre l'ingérence d'États tiers ?
+  - _Critères clés :_ Nationalité de l'éditeur, localisation de l'hébergement, chiffrement et
+    exposition aux lois extraterritoriales (Cloud Act/FISA).
 
 2. *AS2 | Gouvernance :*
-   Qui décide réellement du futur de nos outils ?
-   - _Critères clés :_ Structure juridique, origine des capitaux, transparence de la roadmap et risques de rachat.
+  Qui décide réellement du futur de nos outils ?
+  - _Critères clés :_ Structure juridique, origine des capitaux, transparence de la roadmap et
+    risques de rachat.
 
 3. *AS3 | Licence & Ouverture :*
-   Avons-nous le droit de voir, modifier et pérenniser le code ?
-   - _Critères clés :_ Nature de la licence (Propriétaire vs Libre), accessibilité réelle du code source pour audit, droit de "fork".
+  Avons-nous le droit de voir, modifier et pérenniser le code ?
+  - _Critères clés :_ Nature de la licence (Propriétaire vs Libre), accessibilité réelle du code
+    source pour audit, droit de "fork".
 
 4. *AS4 | Interopérabilité & Réversibilité :*
-   Pouvons-nous changer de solution sans douleur ?
-   - _Critères clés :_ Usage de standards ouverts, documentation des API, facilité d'export complet des données (anti-verrouillage).
+  Pouvons-nous changer de solution sans douleur ?
+  - _Critères clés :_ Usage de standards ouverts, documentation des API, facilité d'export complet
+    des données (anti-verrouillage).
 
 5. *AS5 | Coût & Support :*
-   Maîtrisons-nous la trajectoire financière et technique ?
-   - _Critères clés :_ Prédictibilité du modèle économique et existence d'un écosystème de prestataires indépendants de l'éditeur.
+  Maîtrisons-nous la trajectoire financière et technique ?
+  - _Critères clés :_ Prédictibilité du modèle économique et existence d'un écosystème de
+    prestataires indépendants de l'éditeur.
 
 6. *AS6 | Pérennité & Sobriété :*
-   La solution est-elle durable et responsable ?
-   - _Critères clés :_ Dynamisme de la communauté, diversité des financements, éco-conception et lutte contre l'obsolescence matérielle.
+  La solution est-elle durable et responsable ?
+  - _Critères clés :_ Dynamisme de la communauté, diversité des financements, éco-conception et
+    lutte contre l'obsolescence matérielle.
 
 = Prérequis & Outillage
 
@@ -104,14 +126,17 @@ L'évaluation a été conçue pour être accessible à tous, sans nécessiter d'
 == Matériel nécessaire
 
 - *Le logiciel :* Nous recommandons vivement l'usage de *LibreOffice Calc* (Logiciel Libre).
-  - *Pourquoi ?* Bien que le fichier soit ouvrable avec Microsoft Excel, l'usage d'une suite bureautique libre est cohérent avec la démarche de souveraineté prônée par ce projet. De plus, la mise en forme et certaines formules sont optimisées pour le format natif OpenDocument (.ods).
+  - *Pourquoi ?* Bien que le fichier soit ouvrable avec Microsoft Excel, l'usage d'une suite
+    bureautique libre est cohérent avec la démarche de souveraineté prônée par ce projet. De plus,
+    la mise en forme et certaines formules sont optimisées pour le format natif OpenDocument (.ods).
 
 - *Le fichier Template :* Le cœur de la méthodologie se trouve dans le fichier :
   `questionnaire-ias-v1.0-template.ods`
   _(Situé à la racine du dossier de livrables ou dans le dossier `/assets`)_.
 
 #tip-box("Conseil de version", [
-  Assurez-vous d'avoir une version récente de LibreOffice (v7.0 ou supérieure) pour garantir le bon fonctionnement du tableur.
+  Assurez-vous d'avoir une version récente de LibreOffice (v7.0 ou supérieure) pour garantir le bon
+  fonctionnement du tableur.
 ])
 
 = Déroulement d'un audit (Pas à Pas)
@@ -140,8 +165,10 @@ Pour chaque logiciel à auditer, créez un nouvel onglet dans le tableur.
 
 == Étape 3 : Noter la solution
 Remplissez la colonne "Réponses" avec la note attribuée pour chaque critère.
-- Pour chaque ligne, référez-vous à l'onglet *Référentiel* pour choisir la bonne note (0, 1, 3 ou 5).
-- Si un critère est inadapté (ex: hébergement pour un outil hors-ligne), sélectionnez "Non Concerné".
+- Pour chaque ligne, référez-vous à l'onglet *Référentiel* pour choisir la bonne note (0, 1, 3 ou
+  5).
+- Si un critère est inadapté (ex: hébergement pour un outil hors-ligne), sélectionnez "Non
+  Concerné".
 #image("./assets/description-note.png")
 
 == Étape 4 : Lecture des Résultats
@@ -159,8 +186,8 @@ automatiquement calculés :
 
 = Évolution de la méthodologie
 
-La méthodologie IAS est conçue pour être vivante. Si vous souhaitez adapter l'outil
-ou affiner les critères, voici la marche à suivre.
+La méthodologie IAS est conçue pour être vivante. Si vous souhaitez adapter l'outil ou affiner les
+critères, voici la marche à suivre.
 
 == Mettre à jour l'outil d'audit
 Le fichier `questionnaire-ias-v1.0-template.ods` contient la logique applicative. Toute modification
@@ -168,8 +195,10 @@ théorique doit être reportée ici.
 
 === Ajouter un critère ou une catégorie
 Les piliers sont structurés de manière séquentielle dans les onglets :
-1. *Référentiel :* Insérez une nouvelle ligne à l'endroit désiré (au sein d'un pilier existant). Renseignez les définitions pour les notes 0, 1, 3 et 5.
-2. *Grille d'évaluation :* Insérez la même ligne au même endroit. Vérifiez que les formules de calcul des totaux (en bas de chaque section) incluent bien cette nouvelle ligne.
+1. *Référentiel :* Insérez une nouvelle ligne à l'endroit désiré (au sein d'un pilier existant).
+  Renseignez les définitions pour les notes 0, 1, 3 et 5.
+2. *Grille d'évaluation :* Insérez la même ligne au même endroit. Vérifiez que les formules de
+  calcul des totaux (en bas de chaque section) incluent bien cette nouvelle ligne.
 
 === Modifier le système de notation
 Si vous souhaitez changer les valeurs (ex: remplacer 0/1/3/5 par 0/10/20/30) :
@@ -218,14 +247,22 @@ Voici les retours d'expérience de l'équipe de conception. Lisez ceci pour pér
 
 = Conclusion
 
-L'IAS n'est pas une fin en soi, mais un point de départ. Plus qu'un simple outil de notation, ce projet est une *boussole* pour naviguer dans un écosystème numérique de plus en plus complexe et politisé.
+L'IAS n'est pas une fin en soi, mais un point de départ. Plus qu'un simple outil de notation, ce
+projet est une *boussole* pour naviguer dans un écosystème numérique de plus en plus complexe et
+politisé.
 
-En reprenant ce travail, vous n'héritez pas seulement d'un tableur, mais d'une *méthodologie de contre-pouvoir*. Vous donnez aux décideurs les moyens de voir au-delà du marketing pour mesurer la réalité de leurs dépendances.
+En reprenant ce travail, vous n'héritez pas seulement d'un tableur, mais d'une *méthodologie de
+contre-pouvoir*. Vous donnez aux décideurs les moyens de voir au-delà du marketing pour mesurer la
+réalité de leurs dépendances.
 
 *Votre mission pour la suite :*
-- *Gardez l'outil vivant :* La technologie évolue vite (IA générative, Informatique Quantique...). Nos critères d'aujourd'hui seront peut-être obsolètes demain. N'hésitez pas à remettre en cause nos choix, à modifier les barèmes et à ajouter de nouveaux piliers.
-- *Soyez critiques :* La souveraineté est un combat permanent. Ne prenez aucune "évidence" technique pour acquise si elle implique une perte de maîtrise.
+- *Gardez l'outil vivant :* La technologie évolue vite (IA générative, Informatique Quantique...).
+  Nos critères d'aujourd'hui seront peut-être obsolètes demain. N'hésitez pas à remettre en cause
+  nos choix, à modifier les barèmes et à ajouter de nouveaux piliers.
+- *Soyez critiques :* La souveraineté est un combat permanent. Ne prenez aucune "évidence" technique
+  pour acquise si elle implique une perte de maîtrise.
 - *Diffusez la méthode :* Une méthodologie ne vaut que si elle est partagée.
 
-Nous avons posé les premières briques d'une informatique plus libre et résiliente. C'est désormais à vous de construire la suite.
+Nous avons posé les premières briques d'une informatique plus libre et résiliente. C'est désormais à
+vous de construire la suite.
 

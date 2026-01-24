@@ -49,37 +49,70 @@
 
 = Introduction & Contexte
 
-*En deux mots :* L'Indicateur d'autonomie stratégique (IAS) est un "Yuka de la souveraineté
-numérique". Il permet de noter de 0 à 100 le niveau d'indépendance d'un logiciel.
+L'Indicateur d'Autonomie Stratégique (IAS) est né d'un constat critique : dans un monde numériquement instable, le choix d'un logiciel n'est plus une simple décision technique, mais un acte de souveraineté.
 
-*Pourquoi ce projet ?*
-Dans un contexte géopolitique tendu, utiliser un logiciel n'est pas neutre. Les entreprises risquent
-l'espionnage (Cloud Act) ou la perte de contrôle de leurs données. Le problème actuel est le
-"Sovereign Washing" : le marketing brouille les pistes.
+== Un contexte de dépendance critique
 
-*Notre solution :* Une grille d'analyse objective pour mesurer la dépendance réelle, au-delà des
-promesses commerciales.
+L'hégémonie des géants du numérique (notamment américains), couplée à l'instabilité géopolitique actuelle, impose une réévaluation urgente de nos stratégies. La dépendance aux technologies propriétaires n'est plus une option de confort, mais un risque systémique pour les organisations européennes, articulé autour de trois menaces :
+
+1. *Le Risque Juridique (Extraterritorialité) :* Via des dispositifs comme le *Cloud Act* ou les procédures FISA, les autorités américaines disposent de leviers légaux pour accéder aux données hébergées par leurs entreprises, peu importe la localisation physique des serveurs en Europe.
+2. *Le Risque Opérationnel (Perte de maîtrise) :* Les stratégies d'hybridation imposées par les éditeurs (comme sur le poste de travail Windows) opèrent un transfert de contrôle. Les identités, les clés de chiffrement et les données échappent progressivement à l'organisation.
+3. *Le Risque Environnemental (Obsolescence) :* Les cycles de renouvellement matériel imposés (ex: la transition forcée vers Windows 11 rendant obsolètes des millions de PC fonctionnels) contredisent frontalement les engagements RSE de sobriété numérique.
+
+== La réponse : Objectiver la Souveraineté
+
+Face à ces constats, les décideurs se heurtent souvent au "Sovereign Washing" : un brouillage marketing où chaque solution prétend offrir sécurité et indépendance.
+
+L'objectif de ce projet est de dépasser les promesses commerciales pour fournir une métrique fiable. L'*IAS* agit comme un "Yuka de la souveraineté numérique".
+
+Il ne s'agit pas d'opposer dogmatiquement le libre au propriétaire, mais de mesurer objectivement le *degré de dépendance* (score de 0 à 100) qu'implique l'usage d'une solution. Cet outil permet de transformer une intuition politique en un critère de choix rationnel et mesurable.
 
 = Vue d'ensemble : Les 6 Piliers
 
-Pour calculer le score d'une solution, l'IAS analyse 6 dimensions critiques. Si un pilier
-s'effondre, l'autonomie est compromise.
+L'évaluation repose sur une approche générale : la souveraineté ne se limite pas à la nationalité de l'éditeur. Pour calculer le score, l'IAS analyse 6 dimensions critiques.
 
 // Tu pourras insérer ton image ici avec #image("chemin/vers/image.png")
-1. *AS1 | Données & Juridiction :* Où sont mes données et quelles lois s'y appliquent ?
-2. *AS2 | Gouvernance :* Qui dirige l'entreprise éditrice ?
-3. *AS3 | Licence & Ouverture :* Puis-je auditer et modifier le code ?
-4. *AS4 | Interopérabilité :* Suis-je libre de partir (réversibilité) ?
-5. *AS5 | Coût & Support :* Le modèle économique est-il sain ?
-6. *AS6 | Pérennité & Sobriété :* Le projet est-il vivant et éco-conçu ?
+
+1. *AS1 | Maîtrise des données & Juridiction :*
+   Sommes-nous protégés contre l'ingérence d'États tiers ?
+   - _Critères clés :_ Nationalité de l'éditeur, localisation de l'hébergement, chiffrement et exposition aux lois extraterritoriales (Cloud Act/FISA).
+
+2. *AS2 | Gouvernance :*
+   Qui décide réellement du futur de nos outils ?
+   - _Critères clés :_ Structure juridique, origine des capitaux, transparence de la roadmap et risques de rachat.
+
+3. *AS3 | Licence & Ouverture :*
+   Avons-nous le droit de voir, modifier et pérenniser le code ?
+   - _Critères clés :_ Nature de la licence (Propriétaire vs Libre), accessibilité réelle du code source pour audit, droit de "fork".
+
+4. *AS4 | Interopérabilité & Réversibilité :*
+   Pouvons-nous changer de solution sans douleur ?
+   - _Critères clés :_ Usage de standards ouverts, documentation des API, facilité d'export complet des données (anti-verrouillage).
+
+5. *AS5 | Coût & Support :*
+   Maîtrisons-nous la trajectoire financière et technique ?
+   - _Critères clés :_ Prédictibilité du modèle économique et existence d'un écosystème de prestataires indépendants de l'éditeur.
+
+6. *AS6 | Pérennité & Sobriété :*
+   La solution est-elle durable et responsable ?
+   - _Critères clés :_ Dynamisme de la communauté, diversité des financements, éco-conception et lutte contre l'obsolescence matérielle.
 
 = Prérequis & Outillage
 
-La méthodologie complète est implémentée dans un tableur automatisé au format ouvert.
+L'évaluation a été conçue pour être accessible à tous, sans nécessiter d'environnement complexe.
 
 == Matériel nécessaire
-- *Un tableur :* Nous recommandons *LibreOffice Calc* (ou Excel).
-- *Le fichier Template :* `questionnaire-ias-v1.0-template.ods` (fourni dans les livrables).
+
+- *Le logiciel :* Nous recommandons vivement l'usage de *LibreOffice Calc* (Logiciel Libre).
+  - *Pourquoi ?* Bien que le fichier soit ouvrable avec Microsoft Excel, l'usage d'une suite bureautique libre est cohérent avec la démarche de souveraineté prônée par ce projet. De plus, la mise en forme et certaines formules sont optimisées pour le format natif OpenDocument (.ods).
+
+- *Le fichier Template :* Le cœur de la méthodologie se trouve dans le fichier :
+  `questionnaire-ias-v1.0-template.ods`
+  _(Situé à la racine du dossier de livrables ou dans le dossier `/assets`)_.
+
+#tip-box("Conseil de version", [
+  Assurez-vous d'avoir une version récente de LibreOffice (v7.0 ou supérieure) pour garantir le bon fonctionnement du tableur.
+])
 
 = Déroulement d'un audit (Pas à Pas)
 
@@ -89,11 +122,16 @@ Le fichier est conçu pour comparer plusieurs solutions au sein d'un même docum
 Ouvrez le fichier et consultez d'abord l'onglet *Référentiel*. C'est votre boussole : il liste tous
 les critères et définit précisément ce qui justifie une note de 0, 1, 3 ou 5 pour chacun d'eux.
 
+#image("./assets/onglet-referentiel.png")
+
 == Étape 2 : Préparer l'évaluation d'un logiciel
-Pour chaque logiciel à auditer (ex: "Solution A"), créez un nouvel onglet dans le tableur.
+Pour chaque logiciel à auditer, créez un nouvel onglet dans le tableur.
 1. Dupliquez l'onglet modèle (nommé "Grille d'évaluation").
 2. Renommez cet onglet avec le nom du logiciel (ex: "Zoom", "Teams").
 3. Renseignez les informations de la solution en haut de la grille.
+
+#image("./assets/description-onglet.png")
+#image("./assets/description-grille.png")
 
 #tip-box("Comparatif", [
   Vous pouvez créer autant d'onglets que nécessaire. Cela permet de comparer directement plusieurs
@@ -102,16 +140,17 @@ Pour chaque logiciel à auditer (ex: "Solution A"), créez un nouvel onglet dans
 
 == Étape 3 : Noter la solution
 Remplissez la colonne "Réponses" avec la note attribuée pour chaque critère.
-- Pour chaque ligne, référez-vous à l'onglet *Référentiel* pour choisir la bonne note (0, 1, 3 ou
-  5).
-- Si un critère est inadapté (ex: hébergement pour un outil hors-ligne), sélectionnez "Non
-  Concerné".
+- Pour chaque ligne, référez-vous à l'onglet *Référentiel* pour choisir la bonne note (0, 1, 3 ou 5).
+- Si un critère est inadapté (ex: hébergement pour un outil hors-ligne), sélectionnez "Non Concerné".
+#image("./assets/description-note.png")
 
 == Étape 4 : Lecture des Résultats
 Une fois la grille remplie, descendez tout *en bas du tableau* de l'onglet courant. Vous y trouverez
 automatiquement calculés :
 - Le score de chaque pilier (AS1 à AS6).
 - La *Note Globale IAS* de la solution (sur 100).
+
+#image("./assets/description-total.png")
 
 #alert-box("Attention aux zéros", [
   Vérifiez si des critères ont obtenu la note 0 ("Non-Autonome"). Même avec une bonne moyenne
@@ -120,28 +159,25 @@ automatiquement calculés :
 
 = Évolution de la méthodologie
 
-La méthodologie IAS est conçue pour être vivante ("Open Source"). Si vous souhaitez adapter l'outil
+La méthodologie IAS est conçue pour être vivante. Si vous souhaitez adapter l'outil
 ou affiner les critères, voici la marche à suivre.
 
-== 1. Mettre à jour l'outil d'audit
+== Mettre à jour l'outil d'audit
 Le fichier `questionnaire-ias-v1.0-template.ods` contient la logique applicative. Toute modification
 théorique doit être reportée ici.
 
-=== A. Ajouter un critère ou une catégorie
-Les piliers sont structurés de manière séquentielle dans les onglets.
-1. *Onglet Référentiel :* Insérez une nouvelle ligne à l'endroit désiré (au sein d'un pilier
-  existant). Renseignez les définitions pour les notes 0, 1, 3 et 5.
-2. *Onglet Grille d'évaluation :* Insérez la même ligne au même endroit.
-3. *Validation :* Vérifiez que les formules de calcul des totaux (en bas de chaque section) incluent
-  bien cette nouvelle ligne.
+=== Ajouter un critère ou une catégorie
+Les piliers sont structurés de manière séquentielle dans les onglets :
+1. *Référentiel :* Insérez une nouvelle ligne à l'endroit désiré (au sein d'un pilier existant). Renseignez les définitions pour les notes 0, 1, 3 et 5.
+2. *Grille d'évaluation :* Insérez la même ligne au même endroit. Vérifiez que les formules de calcul des totaux (en bas de chaque section) incluent bien cette nouvelle ligne.
 
-=== B. Modifier le système de notation
+=== Modifier le système de notation
 Si vous souhaitez changer les valeurs (ex: remplacer 0/1/3/5 par 0/10/20/30) :
 1. Faites la modification visuelle dans l'onglet *Référentiel*.
 2. Mettez à jour les listes déroulantes (Validation des données) dans l'onglet *Grille
   d'évaluation*.
 
-=== C. Créer un nouveau Pilier (ex: AS7)
+=== Créer un nouveau Pilier (ex: AS7)
 Puisque les piliers sont listés les uns à la suite des autres, la procédure est similaire à l'ajout
 d'un critère, mais à plus grande échelle.
 
@@ -182,6 +218,14 @@ Voici les retours d'expérience de l'équipe de conception. Lisez ceci pour pér
 
 = Conclusion
 
-Ce projet est une brique pour construire une informatique plus libre. En reprenant ce travail, vous
-ne récupérez pas juste un document, mais une méthode d'aide à la décision stratégique.
+L'IAS n'est pas une fin en soi, mais un point de départ. Plus qu'un simple outil de notation, ce projet est une *boussole* pour naviguer dans un écosystème numérique de plus en plus complexe et politisé.
+
+En reprenant ce travail, vous n'héritez pas seulement d'un tableur, mais d'une *méthodologie de contre-pouvoir*. Vous donnez aux décideurs les moyens de voir au-delà du marketing pour mesurer la réalité de leurs dépendances.
+
+*Votre mission pour la suite :*
+- *Gardez l'outil vivant :* La technologie évolue vite (IA générative, Informatique Quantique...). Nos critères d'aujourd'hui seront peut-être obsolètes demain. N'hésitez pas à remettre en cause nos choix, à modifier les barèmes et à ajouter de nouveaux piliers.
+- *Soyez critiques :* La souveraineté est un combat permanent. Ne prenez aucune "évidence" technique pour acquise si elle implique une perte de maîtrise.
+- *Diffusez la méthode :* Une méthodologie ne vaut que si elle est partagée.
+
+Nous avons posé les premières briques d'une informatique plus libre et résiliente. C'est désormais à vous de construire la suite.
 

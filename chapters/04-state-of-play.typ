@@ -1,4 +1,4 @@
-#import "../conf.typ": *
+#import "../macros.typ": *
 
 // TODO: Reprendre cette partie pour faire quelque chose de plus rédigé, appliquer l'IAS aux
 // différentes briques. Montrer que toutes les briques dépendent de M$ et que ça peut poser pb.

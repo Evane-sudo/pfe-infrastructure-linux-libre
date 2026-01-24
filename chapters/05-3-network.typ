@@ -1,1 +1,1 @@
-#import "../conf.typ": *
+#import "../macros.typ": *

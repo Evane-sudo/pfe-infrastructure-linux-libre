@@ -1,6 +1,6 @@
 // chapters/03-methodologie.typ
 
-#import "../conf.typ": *
+#import "../macros.typ": *
 
 = Méthodologie d'évaluation et de notation
 

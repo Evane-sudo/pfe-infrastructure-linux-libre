@@ -1,4 +1,4 @@
-#import "../conf.typ": *
+#import "../macros.typ": *
 
 == Brique fonctionnelle : Stockage et Partage
 #v(0.6em)

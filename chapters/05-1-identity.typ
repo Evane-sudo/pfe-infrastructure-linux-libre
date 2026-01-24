@@ -1,4 +1,4 @@
-#import "../conf.typ": *
+#import "../macros.typ": *
 
 == Brique fonctionnelle : IAM (Identity & Access Management)
 #v(0.6em)

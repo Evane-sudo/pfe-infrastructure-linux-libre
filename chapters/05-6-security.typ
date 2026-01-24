@@ -1,4 +1,4 @@
-#import "../conf.typ": *
+#import "../macros.typ": *
 
 == Brique fonctionnelle : Sécurité des Endpoints (EDR/XDR)
 

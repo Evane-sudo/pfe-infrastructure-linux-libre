@@ -1,4 +1,4 @@
-#import "../conf.typ": *
+#import "../macros.typ": *
 
 = Approche théorique d'un projet de migration
 

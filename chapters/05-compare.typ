@@ -1,5 +1,3 @@
-#import "../conf.typ": *
-
 = Analyse comparative des alternatives
 
 #include "05-1-identity.typ"

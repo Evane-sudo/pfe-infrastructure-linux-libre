@@ -1,4 +1,4 @@
-#import "../conf.typ": *
+#import "../macros.typ": *
 
 == Systèmes d'exploitation pour les postes utilisateurs
 

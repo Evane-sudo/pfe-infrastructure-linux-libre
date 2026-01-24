@@ -1,8 +1,14 @@
-#import "conf.typ": project
+#import "layout.typ": project
 
 #show: project.with(
   title: "Audit de souveraineté : Poste de Travail",
   subtitle: "Analyse de dépendance et scénarios de migration autour du poste de travail",
+  description: [
+    Cette étude est un livrable du projet de fin d'études de six étudiants de l'#link(
+      "https://ece.fr",
+    )[ECE], sous le pilotage d'#link("https://edf.fr")[EDF], au bénéfice de d'EDF ; sa publication
+    se fait ddans le cadre de ce partenariat.
+  ],
   authors: (
     "Luca Soler",
     "Antoine Grenouillet",
@@ -12,7 +18,7 @@
     "Evane Lipou",
   ),
   version: "1.0",
-  date: datetime.today().display("[day] [month repr:long] [year]"),
+  date: datetime.today(),
 )
 
 #include "chapters/01-executive-summary.typ"

@@ -208,7 +208,7 @@ accès à du support étendu et à du conseil professionnel.
   [
     - *Maîtrise des données & Juridiction (0/5) :* Ubuntu est développé par l'entreprise britannique
       Canonical Group Ltd. Le Royaume-Unis est concerné par le "US-UK Data Access Agreement", un
-      accord conclus en 2022 sous l'égide du CLOUD Act américain. L'entreprise possède une filiale
+      accord conclus en 2022 sous l'égide du @cloud-act américain. L'entreprise possède une filiale
       appelée "Canonical USA Inc." qui est basée aux États-Unis, ce qui renforce ses liens avec la
       juridiction américaine. Les infrastructures de construction des paquets logiciel au format deb
       sont celles de leur service appelé Launchpad, principalement localisé au Royaume-Unis. Les
@@ -502,9 +502,9 @@ Puppet est une solution basée sur des agents installés sur les machines.
       ou des développements en Ruby.
     - *Coût (3/5) :*
       - *Enterprise :* Coûteux, tarification par nœud.
-      - *Open Source :* Gratuit en licence, mais TCO (Total Cost of Ownership) élevé. La maintenance
-        de la stack technique (Java/Jetty, PuppetDB, PostgreSQL) et l'écriture du code Puppet
-        demandent une expertise rare sur le marché du travail et donc coûteuse.
+      - *Open Source :* Gratuit en licence, mais @TCO élevé. La maintenance de la stack technique
+        (Java/Jetty, PuppetDB, PostgreSQL) et l'écriture du code Puppet demandent une expertise rare
+        sur le marché du travail et donc coûteuse.
     - *Pérennité (2.5/5) :* Base installée dans de nombreuses grandes organisations. Cependant, la
       dynamique d'innovation est en net recul face à l'essor de l'IaC immuable (Terraform) et de
       l'approche *agentless* (Ansible). Le projet est mature mais perçu comme étant en phase de

@@ -95,7 +95,10 @@
 
           auditDeSouverainete = typstBuild {
             nativeBuildInputs = [
-              typstEnvAuditDeSouverainete
+              (pkgs.typst.withPackages (typstPkgs: [
+                typstPkgs.echarm
+                typstPkgs.glossarium
+              ]))
             ];
           };
 

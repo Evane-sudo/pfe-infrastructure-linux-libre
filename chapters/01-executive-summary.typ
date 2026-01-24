@@ -40,8 +40,8 @@ compromise".
 == Méthodologie d'Évaluation
 
 Pour fonder le choix d'alternatives sur des critères mesurables, une méthodologie rigoureuse a été
-construite, nommée *Indice d'Autonomie Stratégique (IAS)*. Cet indice permet d'évaluer chaque
-solution sur 100 points à travers six piliers :
+construite, nommée *@IAS*. Cet indice permet d'évaluer chaque solution sur 100 points à travers six
+piliers :
 
 1. *AS1 | Maîtrise des données & Juridiction* : Sommes-nous protégés contre l'ingérence d'États
   tiers ? (Analyse de la nationalité, de l'hébergement et du chiffrement).

@@ -80,7 +80,7 @@ sur des milliers de terminaux.
 === Sécurité
 Ce bloc agit directement sur le poste. Il assure :
 - L'*intégrité du système* via le chiffrement du disque (protection contre le vol physique).
-- La *surveillance comportementale* (EDR) pour détecter et bloquer les processus malveillants en
+- La *surveillance comportementale* (@EDR) pour détecter et bloquer les processus malveillants en
   temps réel.
 - Le *filtrage des flux* entrants et sortants (Firewall local).
 
@@ -118,7 +118,7 @@ de circonscrire strictement le périmètre du "Poste Bureautique".
 L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur⸱ice ou
 nécessaires à la maintenance du terminal :
 - *Système d'exploitation (OS)* : L'environnement d'exécution (remplacement de Windows).
-- *Sécurité du Poste* : Protection résidente (EDR) et mécanismes de durcissement.
+- *Sécurité du Poste* : Protection résidente (@EDR) et mécanismes de durcissement.
 - *Suite Bureautique* : Traitement de texte, tableur et présentation.
 - *Collaboration & Communication* : Messagerie (Mail/Agenda) et outils de travail collaboratif
 (Chat/Visio).

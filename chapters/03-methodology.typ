@@ -56,10 +56,10 @@ licence qui accorde (ou non) les "4 libertés" fondamentales.
 Il est impératif de distinguer la posture politique de la capacité opérationnelle, distinction
 soulignée par les travaux récents sur la géopolitique du numérique @coelho_livre.
 
-- *Souveraineté Numérique :* Capacité de l'État ou de l'organisation à faire respecter ses droits et
-  sa législation dans le cyberespace. Elle s'oppose à l'extra-territorialité du droit (ex: Cloud Act
-  @cloud_act). C'est une notion juridique.
-- *Autonomie Stratégique :* Capacité à agir librement, à choisir ses dépendances et à ne pas être
+- *@souverainete-numerique :* Capacité de l'État ou de l'organisation à faire respecter ses droits
+  et sa législation dans le cyberespace. Elle s'oppose à l'extra-territorialité du droit (ex: Cloud
+  Act @cloud_act). C'est une notion juridique.
+- *@autonomie-strategique :* Capacité à agir librement, à choisir ses dépendances et à ne pas être
   soumis à la coercition d'un tiers (fournisseur ou état étranger). L'objectif n'est pas l'autarcie,
   mais la maîtrise des dépendances critiques. C'est une notion opérationnelle.
 

@@ -51,15 +51,16 @@ En prenant le besoin de classification en termes de confidentialité suivant :
 
 Nextcloud ayant obtenu le meilleur score IAS pour la brique fonctionnelle stockage et partage, nous
 basons notre scénario de migration sur cet outil. Au-delà du stockage, la solution offre une réponse
-native aux exigences de la Politique de Marquage et de Protection de l'Information (MPIP).
+native aux exigences de la Politique de Marquage et de Protection de l'Information (@MPIP).
 
 == Gestion de l'héritage MPIP
 
 L'obstacle technique le plus critique lors d'une migration hors de Onedrive et Sharepoint concerne
-la gestion des étiquettes de sensibilité Microsoft MPIP (*Microsoft Purview Information Protection*)
-@microsoft_mpip. Ce dispositif, qui couple classification et chiffrement, crée une adhérence forte à
-l'écosystème Azure Active Directory : les documents chiffrés deviennent techniquement illisibles en
-dehors de la suite MS Office et sans une authentification Microsoft active.
+la gestion des étiquettes de sensibilité Microsoft @MPIP (*Microsoft Purview Information
+Protection*) @microsoft_mpip. Ce dispositif, qui couple classification et chiffrement, crée une
+adhérence forte à l'écosystème Azure Active Directory : les documents chiffrés deviennent
+techniquement illisibles en dehors de la suite MS Office et sans une authentification Microsoft
+active.
 
 Dans une stratégie de migration vers des solutions souveraines et open source (LibreOffice,
 Nextcloud), cette protection constitue un point de blocage majeur, rendant les archives
@@ -90,8 +91,8 @@ fonctionnels :
 
 - *Les Étiquettes Système (System Tags) :* Elles permettent le marquage des données. Contrairement
   aux étiquettes utilisateurs, celles-ci sont administrées centralement et peuvent être invisibles
-  pour l'utilisateur final. Ce mécanisme répond à l'exigence de "Marquage" du MPIP, notamment via le
-  module de balisage automatisé (Automated Tagging) @nextcloud_automated_tagging.
+  pour l'utilisateur final. Ce mécanisme répond à l'exigence de "Marquage" du @MPIP, notamment via
+  le module de balisage automatisé (Automated Tagging) @nextcloud_automated_tagging.
 - *Le Contrôle d'Accès aux Fichiers (File Access Control) :* Ce moteur de règles permet d'appliquer
   des restrictions dynamiques basées sur les étiquettes (ex: interdire le partage public d'un
   document marqué "C3" ou bloquer l'accès depuis une IP hors du réseau sécurisé)

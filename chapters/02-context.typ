@@ -2,27 +2,27 @@
 
 L'hégémonie des géants du numérique et l'évolution rapide des contraintes géopolitiques et
 environnementales imposent aujourd'hui une réévaluation complète de la stratégie autour du poste de
-travail.
+travail bureautique.
 
 == Le constat des dépendances
 
 La dépendance aux technologies propriétaires, principalement américaines, n'est plus une simple
-question de choix technique, mais un risque systémique avéré.
+question de choix technique, mais un risque avéré pour les organisation européennes.
 
 L'écosystème actuel est verrouillé par une poignée d'éditeurs (Microsoft, Google, Amazon). Cette
 domination impose des cycles de renouvellement matériel forcés. À titre d'exemple, la transition
-vers Windows 11 rend environ 400 millions de terminaux Windows 10 incompatibles à court terme,
-obligeant les organisations à remplacer des machines fonctionnelles uniquement pour suivre
-l'évolution logicielle.
+vers Windows 11 rend environ 400 millions de terminaux Windows 10 incompatibles à court terme
+@windows_10_ending, obligeant les organisations à remplacer des machines fonctionnelles uniquement
+pour suivre l'évolution logicielle.
 
-L'usage massif de solutions propriétaires et cloud expose les données européennes au droit
-américain. Des dispositifs comme le Cloud Act @cloud_act permettent aux autorités américaines
-d'accéder aux données hébergées par leurs entreprises, quelle que soit leur localisation
-géographique. En effet, des incidents récents (comme les sanctions technologiques touchant l'Iran
-@ostraca_iran, ou les restrictions d'accès à des services cloud pour certaines institutions
-internationales @next_sanctions_cpi) démontrent que les infrastructures numériques (OS, Cloud,
-systèmes de paiement) peuvent être utilisées comme des leviers de politique étrangère, menaçant la
-continuité d'activité des entités dépendantes.
+L'usage massif de solutions @saas et cloud expose les données européennes au droit américain. Des
+dispositifs comme le @cloud-act @cloud_act permettent aux autorités américaines d'accéder aux
+données hébergées par leurs entreprises, quelle que soit leur localisation géographique. En effet,
+des incidents récents (comme les sanctions technologiques touchant l'Iran @ostraca_iran, ou les
+restrictions d'accès à des services cloud pour certaines institutions internationales
+@next_sanctions_cpi) démontrent que les infrastructures numériques (OS, Cloud, systèmes de paiement)
+peuvent être utilisées comme des leviers de politique étrangère, menaçant la continuité d'activité
+des entités dépendantes.
 
 De plus, ce modèle entraîne des coûts récurrents élevés (licences, abonnements) sur lesquels les
 organisations n'ont presque pas de levier de négociation.
@@ -54,7 +54,7 @@ témoignent des déploiements d'envergure réussis en France.
 
 - *La Gendarmerie Nationale (GendBuntu) :* Il s'agit de la référence majeure avec 85 000 postes
   migrés sous une version dérivée d'Ubuntu. Initié pour des raisons d'indépendance technique et de
-  réduction des coûts (baisse de 40% du TCO constatée entre 2008 et 2015), ce projet a prouvé la
+  réduction des coûts (baisse de 40% du @TCO constatée entre 2008 et 2015), ce projet a prouvé la
   faisabilité d'une migration massive et industrielle. Elle a permis une maîtrise totale du cycle de
   vie des logiciels et une indépendance vis-à-vis des éditeurs.
 

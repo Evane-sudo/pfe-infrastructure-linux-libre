@@ -25,15 +25,14 @@ déterminants structurels et humains qui permettent de prémunir le projet contr
 L'analyse économique d'une migration vers des solutions libres ne saurait se limiter à la simple
 soustraction des coûts de licences propriétaires. Si la réduction des dépenses de fonctionnement est
 une réalité constatée dans la quasi-totalité des organisations ayant franchi le pas, elle doit être
-appréhendée à travers le prisme du Coût Total de Possession (TCO - Total Cost of Ownership).
-L'économie réalisée n'est pas une fin en soi, mais le résultat d'une réallocation stratégique des
-ressources : le budget quitte la rente logicielle pour investir dans le capital humain et la
-pérennité du système d'information.
+appréhendée à travers le prisme du Coût Total de Possession (@TCO). L'économie réalisée n'est pas
+une fin en soi, mais le résultat d'une réallocation stratégique des ressources : le budget quitte la
+rente logicielle pour investir dans le capital humain et la pérennité du système d'information.
 
 === De la dépense de licence à l'investissement humain
 
 Les retours d'expérience, notamment celui de la Gendarmerie nationale, font état d'une baisse
-significative du TCO, estimée à environ 40 % sur la durée. Cette économie structurelle repose sur
+significative du @TCO, estimée à environ 40 % sur la durée. Cette économie structurelle repose sur
 deux leviers principaux. Le premier : la suppression des coûts de licences (système d'exploitation,
 antivirus, suite bureautique) génère une marge de manœuvre budgétaire immédiate. Le second est lié à
 la sobriété numérique : la moindre exigence matérielle des distributions GNU/Linux permet d'allonger

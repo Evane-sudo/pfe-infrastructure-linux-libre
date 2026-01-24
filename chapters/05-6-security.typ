@@ -2,7 +2,7 @@
 
 == Brique fonctionnelle : Sécurité des Endpoints (EDR/XDR)
 
-Cette section analyse les solutions de détection et de réponse aux incidents (EDR/XDR). L'objectif
+Cette section analyse les solutions de détection et de réponse aux incidents (@EDR/XDR). L'objectif
 est de remplacer des solutions propriétaires comme Microsoft Defender ou CrowdStrike par une
 solution assurant une télémétrie transparente et une maîtrise totale des données.
 
@@ -30,7 +30,7 @@ facto de l'Open Source.
       sont incluses.
     - *Interopérabilité (4,5/5)* : Utilise JSON et une API REST complète. Intégration aisée avec
       TheHive, Cortex, Grafana.
-    - *Coût (5/5)* : Licence 0€. Modèle économique basé sur le service. TCO maîtrisé.
+    - *Coût (5/5)* : Licence 0€. Modèle économique basé sur le service. @TCO maîtrisé.
     - *Pérennité (4,5/5)* : Communauté massive, releases fréquentes. Risque technologique nul.
   ],
   "Wazuh représente le choix rationnel pour concilier sécurité avancée et souveraineté. Sa note de 81/100 reflète une adéquation quasi-parfaite, ne concédant des points que sur la nationalité US de l'entité support, risque mitigé par la licence GPLv2 qui sanctuarise le code.",
@@ -38,7 +38,7 @@ facto de l'Open Source.
 
 === HarfangLab
 
-HarfangLab est un EDR français certifié par l'ANSSI, conçu pour l'excellence technique et la faible
+HarfangLab est un @EDR français certifié par l'ANSSI, conçu pour l'excellence technique et la faible
 empreinte ressource.
 
 #fact-sheet(

@@ -515,7 +515,7 @@ Puppet est une solution basée sur des agents installés sur les machines.
 
 === OpenVox (Vox Pupuli)
 
-OpenVox est un fork communautaire de Puppet, lancé officiellement fin 2024 / début 2025 par
+OpenVox est un @fork communautaire de Puppet, lancé officiellement fin 2024 / début 2025 par
 l'organisation Vox Pupuli. Il a été créé pour assurer la survie d'une version totalement libre du
 moteur de gestion de configuration, suite à l'arrêt du développement public et à la fermeture
 progressive du code par l'éditeur propriétaire Perforce. Il vise une compatibilité avec l'écosystème
@@ -550,7 +550,7 @@ Puppet existant.
       Puppet), il doit encore faire ses preuves sur la durée pour garantir le maintien des paquets
       de sécurité sur le long terme sans le financement d'une entreprise marraine majeure.
   ],
-  "OpenVox incarne la résilience de la communauté DevOps face à la stratégie de la terre brûlée de Perforce. En forkat le moteur Puppet pour le placer sous la gouvernance neutre de Vox Pupuli, le projet offre une porte de sortie vitale aux organisations massivement investies dans le langage Puppet mais refusant le verrouillage commercial. C'est la solution de continuité par excellence pour pérenniser un parc Legacy sans subir de chantage à la licence.",
+  "OpenVox incarne la résilience de la communauté DevOps face à la stratégie de la terre brûlée de Perforce. En forkant le moteur Puppet pour le placer sous la gouvernance neutre de Vox Pupuli, le projet offre une porte de sortie vitale aux organisations massivement investies dans le langage Puppet mais refusant le verrouillage commercial. C'est la solution de continuité par excellence pour pérenniser un parc Legacy sans subir de chantage à la licence.",
 )
 
 === Rudder

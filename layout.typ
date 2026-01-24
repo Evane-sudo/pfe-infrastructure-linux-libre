@@ -1,3 +1,6 @@
+#import "@preview/glossarium:0.5.10": make-glossary, register-glossary, print-glossary, gls, glspl
+#import "./data/glossary.typ" : glossary-entries
+
 // Définition des variables globales (Couleurs, etc.)
 #let primary-color = rgb("#1057C8") // Bleu institutionnel/Souverain
 #let secondary-color = rgb("#333333")
@@ -39,6 +42,9 @@
   set par(justify: true)
   show math.equation: set text(weight: 400)
   show link: underline
+  // Initialisation du glossaire
+  show: make-glossary
+  register-glossary(glossary-entries)
 
   // 4. Configuration des titres
   set heading(numbering: "1.1.")
@@ -112,4 +118,9 @@
 
   // --- Corps du document ---
   body
+
+  heading(level: 1, numbering: none)[Glossaire]
+  print-glossary(glossary-entries)
+
+  bibliography("data/references.bib", title: "Bibliographie", style: "ieee")
 }

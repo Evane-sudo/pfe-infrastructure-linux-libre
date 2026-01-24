@@ -28,5 +28,3 @@
 #include "chapters/05-compare.typ"
 #include "chapters/06-change-management.typ"
 #include "chapters/07-migration-process.typ"
-
-#bibliography("data/references.bib", title: "Bibliographie", style: "ieee")

@@ -5,8 +5,6 @@
 = Méthodologie d'évaluation et de notation
 
 
-@cpu
-
 Cette section détaille le cadre théorique et les métriques utilisées pour évaluer l'autonomie
 stratégique numérique des solutions auditées.
 // TODO: Reprendre l'introduction du chapitre pour mieux décrire ce qui est en jeu ici dire que on a
@@ -47,7 +45,7 @@ licence qui accorde (ou non) les "4 libertés" fondamentales.
 
     [*Logiciel Libre*],
     [Approche philosophique : Liberté d'utiliser, étudier, modifier et redistribuer.],
-    [#text(fill: green)[*Maîtrise totale*]. \ Garantie de pérennité (fork possible) et
+    [#text(fill: green)[*Maîtrise totale*]. \ Garantie de pérennité (@fork possible) et
       d'indépendance.],
   ),
   caption: [Comparaison des modèles de distribution logicielle],
@@ -71,7 +69,7 @@ maintient l'organisation dans une dépendance contractuelle et technique vis-à-
 certaines formes d'Open Source conservant des verrous commerciaux, le logiciel libre transfère la
 maîtrise intégrale de l'outil à l'organisation. En garantissant juridiquement les libertés d'étude,
 de modification et de redistribution, il offre une assurance contre l'obsolescence programmée ou
-l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (fork). Cette
+l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (@fork). Cette
 capacité à auditer le code et à en maintenir l'évolution en interne ou via un tiers constitue la
 condition sine qua non pour s'affranchir de toute coercition extérieure et choisir ses dépendances
 sans les subir.

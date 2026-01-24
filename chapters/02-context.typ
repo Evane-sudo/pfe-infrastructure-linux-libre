@@ -25,7 +25,7 @@ systèmes de paiement) peuvent être utilisées comme des leviers de politique �
 continuité d'activité des entités dépendantes.
 
 De plus, ce modèle entraîne des coûts récurrents élevés (licences, abonnements) sur lesquels les
-organisations n'ont presque pas levier de négociation.
+organisations n'ont presque pas de levier de négociation.
 
 == L'ambition de souveraineté : Pourquoi maintenant ?
 

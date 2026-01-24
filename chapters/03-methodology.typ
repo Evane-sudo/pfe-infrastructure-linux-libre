@@ -4,6 +4,9 @@
 
 = Méthodologie d'évaluation et de notation
 
+
+@cpu
+
 Cette section détaille le cadre théorique et les métriques utilisées pour évaluer l'autonomie
 stratégique numérique des solutions auditées.
 // TODO: Reprendre l'introduction du chapitre pour mieux décrire ce qui est en jeu ici dire que on a
@@ -43,7 +46,7 @@ licence qui accorde (ou non) les "4 libertés" fondamentales.
       logiciel.],
 
     [*Logiciel Libre*],
-    [Approche philosophique Liberté d'utiliser, étudier, modifier et redistribuer.],
+    [Approche philosophique : Liberté d'utiliser, étudier, modifier et redistribuer.],
     [#text(fill: green)[*Maîtrise totale*]. \ Garantie de pérennité (fork possible) et
       d'indépendance.],
   ),
@@ -80,11 +83,12 @@ choix de ses outils numériques afin d'assurer une maîtrise des dépendances cr
 
 Dans un contexte géopolitique instable, la dépendance technologique constitue un risque critique
 pour les organisations européennes. Inspiré par les travaux du Cigref @cigref2025, du "Cloud
-Sovereignty Framework" @eu_cloud_sov de l'UE et du référentiel SecNumCloud @anssi_secnumcloud de
-l'ANSSI, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
+Sovereignty Framework" @eu_cloud_sov de l'UE, du référentiel SecNumCloud @anssi_secnumcloud de
+l'ANSSI, et aussi majoritairement du travail de l'aDRI qui a créé l'Indice de Résilience Numérique
+(IRN) @irn, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
 
-Cet indicateur permet d'objectiver le choix des briques logicielles selon six piliers, dépassant la
-simple analyse fonctionnelle ou financière.
+Cet indice permet de fonder le choix d’alternatives sur des critères mesurables selon six piliers,
+dépassant la simple analyse fonctionnelle ou financière.
 
 Nous avons fait le choix méthodologique d'une échelle discrète, interdisant les notes intermédiaires
 (comme 2 ou 4) lors de l'évaluation unitaire des critères. Ce parti pris répond à trois objectifs
@@ -213,7 +217,7 @@ six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargea
       "Nature de la licence",
       "Type de contrat régissant l'usage et la modification (Propriétaire, Open Core, ou Libre).",
       "Propriétaire fermée sans droit de modification.",
-      "Open Core : cœur libre, mais fonctions vitales/sécurité fermées.",
+      "Open Core : cœur ouvert, fonctions supplémentaires sous licence propriétaire.",
       "Open Source",
       "Logiciel Libre",
     )
@@ -232,8 +236,8 @@ six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargea
       "Possibilité de forker ou de redistribuer la solution en cas d'arrêt de l'éditeur.",
       "Interdiction stricte de copier, redistribuer ou maintenir.",
       "Redistribution limitée à un cadre contractuel ou interne strict.",
-      "Droit de Fork autorisé mais restreint par la marque ou brevets.",
-      "Droit de Fork total : autonomie garantie si l'éditeur disparaît.",
+      "Droit de fork autorisé mais restreint par la marque ou brevets.",
+      "Droit de fork total : autonomie garantie si l'éditeur disparaît.",
     )
   },
 )
@@ -346,7 +350,7 @@ six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargea
       "Consommation de ressources et optimisation du code.",
       "Logiciel peu optimisé.",
       "Aucune optimisation. Consommation énergétique élevée.",
-      "Code optimisé pour les environnements virtualisés classiques.",
+      "Code optimisé.",
       "Éco-conçu : faible empreinte.",
     )
     criteria_table(

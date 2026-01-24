@@ -24,7 +24,7 @@ Le schéma ci-dessous modélise l'architecture en distinguant deux sphères logi
 - La zone d’administration : matérialisant l'environnement géré par les administrateur⸱ice⸱s
   (identité, mécanismes de gouvernance, ...).
 - La zone poste de travail : matérialisant l'environnement numérique manipulé par les
-  utilisateur⸱ices (applications, suite bureautique, collaboration, ...).
+  utilisateur⸱ice⸱s (applications, suite bureautique, collaboration, ...).
 
 #figure(
   image("../assets/schema-gestion-parc-windows.png", width: auto),
@@ -65,7 +65,7 @@ Il s'agit des services de bas niveau indispensables à la communication.
 
 Ce bloc gère la conservation du patrimoine informationnel. L'architecture actuelle tend à scinder ce
 rôle en deux :
-- Le *stockage personnel synchronisé*, permettant la mobilité de l'utilisateur (accès aux fichiers
+- Le *stockage personnel synchronisé*, permettant la mobilité de l'utilisateur⸱ice (accès aux fichiers
   depuis n'importe quel terminal).
 - Le *stockage partagé*, structurant les dossiers d'équipe et les archives froides de
   l'organisation.
@@ -115,7 +115,7 @@ L’autonomie stratégique du poste de travail actuel est, par conséquent, fort
 Afin de garantir la faisabilité et la pertinence de la recherche d'alternatives, il est nécessaire
 de circonscrire strictement le périmètre du "Poste Bureautique".
 
-L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur ou
+L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur⸱ice ou
 nécessaires à la maintenance du terminal :
 - *Système d'exploitation (OS)* : L'environnement d'exécution (remplacement de Windows).
 - *Sécurité du Poste* : Protection résidente (EDR) et mécanismes de durcissement.

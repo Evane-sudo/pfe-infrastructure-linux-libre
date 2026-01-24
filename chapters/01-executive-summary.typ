@@ -12,7 +12,7 @@ propriétaires américaines n'est plus un choix technique, mais un risque avér�
 européennes.
 
 Tout d'abord, sur le plan juridique, l'extraterritorialité du droit américain, incarnée par le Cloud
-Act et les procédures FISA, institue un risque permanent de captation des données. Les autorités
+Act et les procédures FISA, constitue un risque permanent de captation des données. Les autorités
 américaines disposent d'un levier légal pour accéder aux informations hébergées par leurs
 entreprises, rendant inopérante la seule garantie de la localisation physique des données sur le sol
 européen.
@@ -43,7 +43,7 @@ Pour fonder le choix d'alternatives sur des critères mesurables, une méthodolo
 construite, nommée *Indice d'Autonomie Stratégique (IAS)*. Cet indice permet d'évaluer chaque
 solution sur 100 points à travers six piliers :
 
-1. *AS1 | Maîtrise des données et Juridiction* : Sommes-nous protégés contre l'ingérence d'États
+1. *AS1 | Maîtrise des données & Juridiction* : Sommes-nous protégés contre l'ingérence d'États
   tiers ? (Analyse de la nationalité, de l'hébergement et du chiffrement).
 2. *AS2 | Gouvernance* : Qui décide du futur de nos outils ? (Structure de l'éditeur, transparence
   de la roadmap et contrôle de l'actionnariat).
@@ -79,7 +79,7 @@ toute approche brutale au profit d'une stratégie progressive, structurée en qu
 
 3. Industrialisation par opportunité : Déploiement du système souverain avec le cycle naturel de
   renouvellement du matériel, rendant la transition techniquement fluide et budgétairement neutre.
-  Il est toujours possible de demander à conserver un poste Windows
+  Il est toujours possible de demander à conserver un poste Windows.
 
 4. Inversion de la norme : Le poste souverain devient le standard par défaut de l'organisation.
   L'attribution d'un poste Windows devient une exception, qui doit être formellement justifiée par

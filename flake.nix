@@ -127,6 +127,7 @@
         devShells = {
           # `nix develop` brings into scope convenience scripts for development
           default = typixLib.devShell {
+            fontsPath = commonFontPaths;
             packages = [
               # script `typst-watch-audit-de-souverainete` that runs `typst watch` on main.typ
               typstWatchAuditDeSouverainete

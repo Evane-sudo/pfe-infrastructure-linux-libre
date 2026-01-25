@@ -52,10 +52,18 @@
             }
             // additionalArgs
           );
+        # Typst compiler with an environment containing the appropriate Typst packages
+        typstEnvAuditDeSouverainete = pkgs.typst.withPackages (typstPackages: [
+          typstPackages.echarm_0_3_1
+          typstPackages.glossarium_0_5_10
+        ]);
         # the following two packages are defined here because they are needed in both self.apps and
         # self.devShells
         typstWatchAuditDeSouverainete = typstWatch {
           scriptName = "typst-watch-audit-de-souverainete";
+          runtimeInputs = [
+            typstEnvAuditDeSouverainete
+          ];
         };
         typstWatchPriseEnMain = typstWatch {
           scriptName = "typst-watch-prise-en-main";
@@ -87,9 +95,7 @@
 
           auditDeSouverainete = typstBuild {
             nativeBuildInputs = [
-              (pkgs.typst.withPackages (typstPkgs: [
-                typstPkgs.echarm
-              ]))
+              typstEnvAuditDeSouverainete
             ];
           };
 
@@ -121,6 +127,7 @@
         devShells = {
           # `nix develop` brings into scope convenience scripts for development
           default = typixLib.devShell {
+            fontsPath = commonFontPaths;
             packages = [
               # script `typst-watch-audit-de-souverainete` that runs `typst watch` on main.typ
               typstWatchAuditDeSouverainete

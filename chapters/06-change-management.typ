@@ -275,4 +275,3 @@ informatique.
   image("../assets/Roadmap.png", width: auto),
   caption: [Roadmap conduite du changement],
 ) <schema_roadmap>
-

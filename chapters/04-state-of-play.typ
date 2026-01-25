@@ -131,5 +131,3 @@ Les couches d'infrastructure basse et de gestion des identités ne font pas part
 comparative. Ainsi, l'annuaire d'entreprise (*Identity Access Management* - IAM, AD/Entra ID), les
 services réseaux (DNS, DHCP) et la gestion des certificats (PKI) sont considérés comme des prérequis
 existants auxquels la nouvelle solution devra s'interfacer.
-
-

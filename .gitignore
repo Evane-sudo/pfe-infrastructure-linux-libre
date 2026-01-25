@@ -1,3 +1,6 @@
+# produced by Typst:
 *.pdf
 # produced by `nix build`:
-result
+/result
+# produced by LibreOffice:
+.~lock.*

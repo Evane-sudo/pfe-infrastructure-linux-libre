@@ -265,4 +265,3 @@ réalité de leurs dépendances.
 
 Nous avons posé les premières briques d'une informatique plus libre et résiliente. C'est désormais à
 vous de construire la suite.
-

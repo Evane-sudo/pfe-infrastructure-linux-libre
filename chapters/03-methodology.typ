@@ -16,11 +16,37 @@ stratégique numérique des solutions auditées.
 La précision terminologique est critique dans un contexte où le terme "souveraineté" est de plus en
 plus souvent utilisé comme un argument marketing, du "sovereign washing" @tuta.
 
+=== Souveraineté Numérique et Autonomie Stratégique
+
+Il est impératif de distinguer la posture politique de la capacité opérationnelle, distinction
+soulignée par les travaux récents sur la géopolitique du numérique @coelho_livre.
+
+- *@souverainete-numerique :* Capacité de l'État ou de l'organisation à faire respecter ses droits
+  et sa législation dans le cyberespace. Elle s'oppose à l'extra-territorialité du droit (ex:
+  @cloud-act @cloud_act). C'est une notion juridique.
+- *@autonomie-strategique :* Capacité à agir librement, à choisir ses dépendances et à ne pas être
+  soumis à la coercition d'un tiers (fournisseur ou état étranger). L'objectif n'est pas l'autarcie,
+  mais la maîtrise des dépendances critiques. C'est une notion opérationnelle.
+
+Dans cette perspective, le logiciel libre s'impose comme le seul levier technologique capable de
+concrétiser l'autonomie stratégique d'une organisation. Contrairement au modèle propriétaire, qui
+maintient l'organisation dans une dépendance contractuelle et technique vis-à-vis de l'éditeur, ou à
+certaines formes d'Open Source conservant des verrous commerciaux, le logiciel libre transfère la
+maîtrise intégrale de l'outil à l'organisation. En garantissant juridiquement les libertés d'étude,
+de modification et de redistribution, il offre une assurance contre l'obsolescence programmée ou
+l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (@fork). Cette
+capacité à auditer le code et à en maintenir l'évolution en interne ou via un tiers constitue la
+condition sine qua non pour s'affranchir de toute coercition extérieure et choisir ses dépendances
+sans les subir.
+
+L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le
+choix de ses outils numériques afin d'assurer une maîtrise des dépendances critiques.
+
 === Logiciel Libre, Open Source et Propriétaire
 
-Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisateur⸱ice. Si l'accès au
-code source est une condition _sine qua non_ de l'auditabilité, c'est bien la nature juridique de la
-licence qui accorde (ou non) les "4 libertés" fondamentales.
+Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisateur⸱ice sur le
+logiciel. Si l'accès au code source est une condition _sine qua non_ de l'auditabilité, c'est bien
+la nature juridique de la licence qui accorde (ou non) les "4 libertés" fondamentales.
 // TODO: Reformuler ça c'est pas très clair à la relecture
 
 #figure(
@@ -51,31 +77,6 @@ licence qui accorde (ou non) les "4 libertés" fondamentales.
   caption: [Comparaison des modèles de distribution logicielle],
 )
 
-=== Souveraineté Numérique et Autonomie Stratégique
-
-Il est impératif de distinguer la posture politique de la capacité opérationnelle, distinction
-soulignée par les travaux récents sur la géopolitique du numérique @coelho_livre.
-
-- *@souverainete-numerique :* Capacité de l'État ou de l'organisation à faire respecter ses droits
-  et sa législation dans le cyberespace. Elle s'oppose à l'extra-territorialité du droit (ex: Cloud
-  Act @cloud_act). C'est une notion juridique.
-- *@autonomie-strategique :* Capacité à agir librement, à choisir ses dépendances et à ne pas être
-  soumis à la coercition d'un tiers (fournisseur ou état étranger). L'objectif n'est pas l'autarcie,
-  mais la maîtrise des dépendances critiques. C'est une notion opérationnelle.
-
-Dans cette perspective, le logiciel libre s'impose comme le seul levier technologique capable de
-concrétiser l'autonomie stratégique d'une organisation. Contrairement au modèle propriétaire, qui
-maintient l'organisation dans une dépendance contractuelle et technique vis-à-vis de l'éditeur, ou à
-certaines formes d'Open Source conservant des verrous commerciaux, le logiciel libre transfère la
-maîtrise intégrale de l'outil à l'organisation. En garantissant juridiquement les libertés d'étude,
-de modification et de redistribution, il offre une assurance contre l'obsolescence programmée ou
-l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (@fork). Cette
-capacité à auditer le code et à en maintenir l'évolution en interne ou via un tiers constitue la
-condition sine qua non pour s'affranchir de toute coercition extérieure et choisir ses dépendances
-sans les subir.
-
-L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le
-choix de ses outils numériques afin d'assurer une maîtrise des dépendances critiques.
 
 == Construction de l'Indice d'Autonomie Stratégique (IAS)
 
@@ -376,8 +377,8 @@ Cette distinction est cruciale pour la lecture des résultats :
 
 - *Le cas du "Standard du marché"* : Une solution propriétaire leader (type Microsoft 365 ou
   CrowdStrike) peut offrir des fonctionnalités de pointe et une ergonomie excellente, tout en
-  obtenant un score IAS critique (proche de 0/100). Cela indique que l'usage de cet outil, bien que
-  confortable, place l'organisation dans une situation de dépendance forte et subie.
+  obtenant un score IAS quasi nul. Cela indique que l'usage de cet outil, bien que confortable,
+  place l'organisation dans une situation de dépendance forte et subie.
 
 - *Le choix éclairé* : L'objectif de l'IAS n'est pas d'interdire dogmatiquement les solutions ayant
   un score faible, mais de transformer une dépendance invisible en un risque géré. Si une solution à
@@ -385,5 +386,5 @@ Cette distinction est cruciale pour la lecture des résultats :
   crédible), ce choix devient une "prise de risque acceptée" qui devra être documentée et
   potentiellement compensée par d'autres mesures de sécurité.
 
-Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais le coût politique et stratégique de
-son adoption pour une organisation.
+Ainsi, l'IAS ne juge pas la pertinence métier de l'outil, mais calcule le coût politique et
+stratégique de son adoption pour une organisation.

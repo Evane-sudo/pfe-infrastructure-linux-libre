@@ -39,10 +39,20 @@ essentielles s'architecturant autour d'un poste de travail.
 === Identité et Conformité
 
 Ce bloc a pour rôle de :
+
 - *Authentifier* les utilisateur⸱ice⸱s et les machines.
 - *Autoriser* l'accès aux ressources
 - *Gouverner la donnée* en appliquant des étiquettes de sensibilité qui suivent l'information
   partout où elle transite.
+
+*Entra ID *: #score-badge(39)
+
+*Analyse :*
+#text(style: "italic")[
+  Dans l'architecture actuelle, cette brique repose majoritairement sur Entra ID (Azure AD). La note
+  IAS est impactée par la localisation des annuaires dans le cloud américain et la soumission au
+  Cloud Act.
+]
 
 === Gestion de Parc (Maintien en Condition Opérationnelle)
 
@@ -50,6 +60,16 @@ Ce bloc assure le cycle de vie technique du poste de travail. Il remplit trois f
 - L'*enrôlement* initial du matériel dans le système d'information.
 - La *configuration* des paramètres du système d'exploitation (stratégies de sécurité, réglages).
 - La *distribution* des mises à jour logicielles et des correctifs de sécurité (Patch Management).
+
+*Windows 11 :* #score-badge(28)
+
+*Intune :* #score-badge(37)
+
+*Analyse :*
+#text(style: "italic")[
+  La gestion via Intune implique une télémétrie forcée. Le contrôle sur les mises à jour limité,
+  réduisant l'autonomie opérationnelle.
+]
 
 === Socle Réseau
 
@@ -70,12 +90,26 @@ rôle en deux :
 - Le *stockage partagé*, structurant les dossiers d'équipe et les archives froides de
   l'organisation.
 
+*Onedrive :* #score-badge(40)
+
+*Analyse :*
+#text(style: "italic")[
+  Le stockage des données sur des clouds publics (Microsoft) pose des problèmes majeurs de
+  juridiction et de confidentialité (chiffrement géré par l'hébergeur).
+]
+
 === Applications (Outillage Métier)
 
 Ce bloc représente la couche de productivité. Son rôle est de mettre à disposition les exécutables
-nécessaires au travail quotidien. L'enjeu théorique est ici la *gestion des conteneurs applicatifs*
-: comment livrer, isoler et mettre à jour une application (bureautique ou métier) de manière fiable
-sur des milliers de terminaux.
+nécessaires au travail quotidien.
+
+*Suite bureautique Microsoft :* #score-badge(30)
+
+*Analyse :*
+#text(style: "italic")[
+  Dépendance forte au format propriétaire (MSIX/Win32).
+  // Compléter ici avec la note et l'analyse spécifique...
+]
 
 === Sécurité
 Ce bloc agit directement sur le poste. Il assure :
@@ -84,27 +118,45 @@ Ce bloc agit directement sur le poste. Il assure :
   temps réel.
 - Le *filtrage des flux* entrants et sortants (Firewall local).
 
+*Defender :* #score-badge(37)
+
+*Analyse :*
+#text(style: "italic")[
+  L'intégration de Defender crée une "boîte noire" qui exfiltre des métadonnées comportementales
+  vers le cloud de l'éditeur pour analyse.
+  // Compléter ici avec la note et l'analyse spécifique...
+]
+
 === Collaboration
-// TODO: retravailler cette partie
-Ce bloc fonctionnel a pour rôle de :
-- Messagerie instantanée
-- Communication par mail
+
+Ce bloc fonctionnel est devenu le point d'entrée principal de l'environnement de travail numérique.
+Il agrège :
+- *Les échanges synchrones* : Messagerie instantanée, visioconférence et téléphonie.
+- *Les échanges asynchrones* : Messagerie électronique classique (Mail) et gestion de temps
+  (Agenda/Calendrier).
+- *La co-édition* : Capacité à travailler à plusieurs en temps réel sur le même document.
+
+*Teams :* #score-badge(30)
+
+*Exchange online :* #score-badge(41)
+
+*Analyse :*
+#text(style: "italic")[
+  //TODO: faire mieux
+]
 
 == Évaluation et Conclusion
 
-L’application de notre grille d'évaluation, ainsi que l'application de l’IAS aux briques déployées
-révèle un score de souveraineté globalement *critique*.
+L’application de notre grille d'évaluation via l'IAS aux briques déployées révèle un score de
+souveraineté globalement *critique*.
 
-Malgré la persistance de briques locales (ADDS, SCCM), la bascule vers le *Cloud First* opère un
-transfert de maîtrise significatif vers l'éditeur américain Microsoft, concernant à la fois les
-identités, les données et les clés de chiffrement.
+La bascule vers le *Cloud First* opère un transfert de maîtrise significatif vers l'éditeur
+américain Microsoft, concernant à la fois les identités, les données et les clés de chiffrement.
 
 La dépendance identifiée est double :
 
 1. *Dépendance Technologique* : Une adhérence structurelle rendant complexe la reconstruction de
-  l'infrastructure sans briques Microsoft. L'intégration native de "Microsoft Defender" dans l'OS
-  crée un verrouillage fort, rendant difficile l'adoption d'une sécurité tierce sans perte
-  fonctionnelle.
+  l'infrastructure sans briques Microsoft.
 2. *Dépendance Opérationnelle* : La nécessité quasi-obligatoire d'un accès aux services cloud pour
   administrer le poste au quotidien.
 
@@ -121,13 +173,7 @@ nécessaires à la maintenance du terminal :
 - *Sécurité du Poste* : Protection résidente (@EDR) et mécanismes de durcissement.
 - *Suite Bureautique* : Traitement de texte, tableur et présentation.
 - *Collaboration & Communication* : Messagerie (Mail/Agenda) et outils de travail collaboratif
-(Chat/Visio).
+  (Chat/Visio).
 - *Gestion de parc* : Outils de déploiement, de configuration et de maintien en condition
-opérationnelle.
+  opérationnelle.
 
-*Hors Périmètre :*
-
-Les couches d'infrastructure basse et de gestion des identités ne font pas partie de cette étude
-comparative. Ainsi, l'annuaire d'entreprise (*Identity Access Management* - IAM, AD/Entra ID), les
-services réseaux (DNS, DHCP) et la gestion des certificats (PKI) sont considérés comme des prérequis
-existants auxquels la nouvelle solution devra s'interfacer.

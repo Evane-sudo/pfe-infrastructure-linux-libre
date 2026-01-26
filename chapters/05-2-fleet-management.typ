@@ -14,14 +14,14 @@ avec la plus large compatibilité matérielle.
 
 Chaque distribution Linux se distingue par la vision et les choix de ses mainteneurs :
 - la façon dont sont articulés l'ensemble des paquets logiciels peut différer ;
-- certains paquets logiciels peuvent être nativement installés, parfois avec des customisations
+- certains paquets logiciels peuvent être nativement installés, parfois avec des personnalisations
   importantes ;
 - les configurations par défaut sont souvent très différentes ;
 - les garanties données en termes de stabilité des mises à jour et d'interopérabilité des paquets
   sont variables.
 
 Concernant ce dernier point, nous avons choisi d'écarter les distributions suivant un modèle de mise
-à jour continue par rolling release, notamment toutes celles basées sur Archlinux. Le risque
+à jour continue par rolling release, notamment toutes celles basées sur Arch Linux. Le risque
 d'instabilité non maîtrisé de cette approche nous semble être trop coûteux opérationnellement pour
 envisager des déploiements à grande échelle. Inversement, les distributions suivant un modèle de
 mises à jour ponctuelles par releases versionnées paraissent appropriées. Ce fonctionnement permet
@@ -62,7 +62,7 @@ internationale financée par des dons et constituée intégralement de bénévol
       des bénévoles. Le projet suit un modèle démocratique dans lequel les décisions sont prises
       collectivement par ses membres, et documentées publiquement @debian_constitution. N'importe
       qui peut devenir contributeur @debian_diversity. Le projet ne sert les intérêts d'aucune
-      entreprise.
+      entreprise spécifique.
     - *Licence (5/5) :* Les composants de Debian sont tous placés sous des licences libres suivants
       les Debian Free Software Guidelines (DFSG) @debian_social_contract. Les sources sont
       auditables, modifiables, et redistribuables, sans restrictions. Les processus sont également
@@ -289,8 +289,8 @@ l’ensemble des mécanismes permettant de déployer automatiquement un poste GN
 vierge, sans intervention manuelle.
 
 Cette étape couvre le démarrage via le réseau (PXE / iPXE @pxe), l’installation automatisée du
-système (Debian / Scibian), l’application des premières configurations et l’intégration du poste
-dans les briques centrales du système d’information (IAM, inventaire, configuration).
+système, l’application des premières configurations et l’intégration du poste dans les briques
+centrales du système d’information (IAM, inventaire, configuration).
 
 Contrairement à la configuration continue, le provisioning est une opération ponctuelle qui vise à
 produire un poste conforme, reproductible et prêt à être pris en charge par les outils de gestion du
@@ -303,8 +303,8 @@ exclusivement sur des outils libres, standards et auto-hébergés.
 === iPXE + Preseed + scripts
 
 Une chaîne iPXE + Preseed + scripts de post-installation permet d’automatiser intégralement
-l’installation Debian/Scibian : boot réseau, installation non interactive, configuration initiale,
-puis intégration aux briques centrales (IAM, inventaire, durcissement).
+l’installation du système d'exploitation : boot réseau, installation non interactive, configuration
+initiale, puis intégration aux briques centrales (IAM, inventaire, durcissement).
 
 #fact-sheet(
   "iPXE + Preseed + scripts",
@@ -324,7 +324,7 @@ puis intégration aux briques centrales (IAM, inventaire, durcissement).
     - *Pérennité (4/5)* : Socle simple, durable et sobre. Risque limité, mais dépendance à
       l’ingénierie interne pour maintenir les templates.
   ],
-  "Cette chaîne constitue le socle le plus cohérent pour un provisioning souverain Debian/Scibian : légère, maîtrisable et reproductible. Elle permet d’industrialiser rapidement le déploiement tout en gardant une maîtrise totale de la chaîne technique.",
+  "Cette chaîne constitue le socle le plus cohérent pour un provisioning souverain : légère, maîtrisable et reproductible. Elle permet d’industrialiser rapidement le déploiement tout en gardant une maîtrise totale de la chaîne technique.",
 )
 
 === FAI (Fully Automated Install)
@@ -371,7 +371,7 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
     - *Coût (3/5)* : Licence 0€ mais coûts d'exploitation plus élevés (stack lourde).
     - *Pérennité (4/5)* : Projets pérennes, mais complexité et dépendances plus importantes.
   ],
-  "Foreman est très pertinent pour des besoins d’orchestration et de gestion de parc à grande échelle, mais il peut être surdimensionné pour un provisioning Debian/Scibian orienté sobriété et maîtrise opérationnelle.",
+  "Foreman est très pertinent pour des besoins d’orchestration et de gestion de parc à grande échelle, mais il peut être surdimensionné pour un provisioning orienté sobriété et maîtrise opérationnelle.",
 )
 
 === Synthèse et Recommandation Provisioning
@@ -394,10 +394,10 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
 )
 
 *Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note
-28/30). Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et
-limite la complexité opérationnelle. *FAI* est une alternative crédible pour des scénarios avancés.
-*Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API)
-devient prioritaire.
+28/30). Elle maximise la maîtrise de bout en bout, reste parfaitement compatible avec la majorité
+des distribution GNU/Linux et limite la complexité opérationnelle. *FAI* est une alternative
+crédible pour des scénarios avancés. *Foreman* est à considérer uniquement si un besoin fort de
+plateforme centralisée (dashboard/API) devient prioritaire.
 
 #radar_solutions(
   titre: "Comparatif des solutions de provisioning",
@@ -441,9 +441,9 @@ Ansible est une solution libre sans-agent pour l'automatisation de la configurat
   "États-Unis 🇺🇸",
   "GPLv3 (ansible-core) / Propriétaire (Ansible Automation Platform)",
   "Support Enterprise disponible",
-  71,
+  73,
   [
-    - *Maîtrise des données & Juridiction (2.67/5)* : Solution auto-hébergeable fonctionnant sans
+    - *Maîtrise des données & Juridiction (3.34/5)* : Solution auto-hébergeable fonctionnant sans
       agent (réduction de la surface d'attaque). La confidentialité des données dépend de
       l'implémentation (ex: utilisation d'Ansible Vault pour les secrets) et de la sécurisation du
       nœud de contrôle.
@@ -526,7 +526,7 @@ Puppet existant.
   "Mondial / Communautaire 🌐",
   "Apache 2.0",
   "Gratuit. Support via partenaires communautaires.",
-  77.2,
+  73,
   [
     - *Maîtrise des données & Juridiction (4/5)* : Solution strictement identique à Puppet sur le
       plan technique (Architecture Agent/Serveur). Auto-hébergeable sans aucune dépendance à un
@@ -539,10 +539,10 @@ Puppet existant.
       L'objectif est de maintenir tout l'outillage nécessaire (y compris les paquets serveurs et
       agents) sous licence permissive, là où l'éditeur historique tend à ne plus distribuer la
       version libre de binaires prêts à l'emploi.
-    - *Interopérabilité (3/5)* : Repose sur un DSL (Domain Specific Language) propriétaire basé sur
-      Ruby. Bien que puissant pour la gestion d’état, ce langage crée une barrière à l’entrée et une
-      dette technique (compétences rares). L’intégration nécessite souvent des modules spécifiques
-      ou des développements en Ruby.
+    - *Interopérabilité (1.75/5)* : Repose sur un DSL (Domain Specific Language) propriétaire basé
+      sur Ruby. Bien que puissant pour la gestion d’état, ce langage crée une barrière à l’entrée et
+      une dette technique (compétences rares). L’intégration nécessite souvent des modules
+      spécifiques ou des développements en Ruby.
     - *Coût (3.67/5)* : Totalement gratuit. Le coût se reporte sur l'expertise humaine (comme pour
       toute solution libre).
     - *Pérennité (2.5/5)* : Projet jeune (créé en réaction à l'abandon de facto de la version libre
@@ -603,9 +603,9 @@ solutions correspondant à des besoins différents.
     table.header([], [*Ansible*], [*Puppet*], [*OpenVox*], [*Rudder*]),
     table.hline(stroke: 0.5pt + black),
     [*Score global*],
-    score-badge(71),
+    score-badge(73),
     score-badge(47),
-    score-badge(77.2),
+    score-badge(73),
     score-badge(68),
     [*Juridiction*], [🇺🇸 US], [🇺🇸 US], [International 🌐], [🇪🇺 EU],
     [*Approche*],
@@ -637,9 +637,9 @@ fermeture de l'écosystème.
 #radar_solutions(
   titre: "Comparatif des solutions de configuration des postes",
   produits: (
-    (name: "Ansible", value: (2.67, 1, 5, 4.5, 4.3, 3.5), color: "#2ecc71"),
+    (name: "Ansible", value: (3.33, 1, 5, 4.5, 4.3, 3.5), color: "#2ecc71"),
     (name: "Puppet", value: (2.67, 0.33, 2.33, 3, 3, 2.5), color: "#ff0000"),
     (name: "Rudder", value: (4.33, 4.33, 2.33, 3, 3.5, 3), color: "#3498db"),
-    (name: "OpenVox", value: (4, 5, 5, 3, 3.67, 2.5), color: "#d946ef"),
+    (name: "OpenVox", value: (4, 5, 5, 3, 1.75, 2.5), color: "#d946ef"),
   ),
 )

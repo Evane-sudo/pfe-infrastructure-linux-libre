@@ -220,7 +220,7 @@ Linux. Pour chaque blocage identifié, une solution technique est actée (virtua
 l'application Windows, accès via un bureau distant, ou recherche d'équivalent web) avant de passer à
 l'échelle supérieure.
 
-==== Phase 3 : Industrialisation par opportunité de renouvellement
+=== Phase 3 : Industrialisation par opportunité de renouvellement
 
 C'est la phase critique de massification. Elle s'adosse au cycle naturel de renouvellement du
 matériel (20 à 25% du parc par an) pour éviter une campagne de migration massive et coûteuse.
@@ -233,7 +233,7 @@ Il faut prévoir un utilitaire permettant de migrer les données locales du post
 vers le poste de travail GNU/Linux. Pour ce qui est des logiciels du socle commun applicatif,
 l'utilisateur⸱ice retrouvera les mêmes outils que sur son poste Windows.
 
-==== Phase 4 : Inversion de la norme
+=== Phase 4 : Inversion de la norme
 
 Une fois la masse critique atteinte (généralement après 2 ans), le poste GNU/Linux devient le
 standard unique. L'attribution d'un poste Windows devient une dérogation technique qui doit être

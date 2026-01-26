@@ -88,4 +88,12 @@
       par opposition au modèle @on-premise.
     ],
   ),
+  (
+    key: "scibian",
+    long: "Scibian",
+    description: [
+      Distribution GNU/Linux basée sur Debian, utilisée notamment au sein d'EDF pour les besoins de
+      R&D et d'ingénierie industrielle @scibian_debconf @scibian_org.
+    ],
+  ),
 )

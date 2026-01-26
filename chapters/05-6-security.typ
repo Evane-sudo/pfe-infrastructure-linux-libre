@@ -38,8 +38,8 @@ facto de l'Open Source.
 
 === HarfangLab
 
-HarfangLab est un @EDR français certifié par l'ANSSI, conçu pour l'excellence technique et la faible
-empreinte ressource.
+HarfangLab est un @EDR français certifié par l'ANSSI, conçu pour l'excellence technique et une faible
+empreinte en ressource mémoire et CPU.
 
 #fact-sheet(
   "HarfangLab",

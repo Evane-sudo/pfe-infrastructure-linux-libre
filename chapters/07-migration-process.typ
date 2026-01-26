@@ -156,14 +156,16 @@ de Firefox agit comme un levier naturel d'adoption.
 ==== Collaboratif
 
 Une fois la bascule réussie de la brique "Stockage et Partage" vers Nextcloud l'organisation peut
-basculer vers un système de messagerie électronique hébergée en interne (serveur SMTP/IMAP),
+basculer vers un système de messagerie électronique hébergée en interne (Open-Xchange par exemple),
 s'affranchissant ainsi progressivement des serveurs Exchange Online.
 
-Pour favoriser une transition douce *Mozilla Thunderbird* peut être déployé et configuré par défaut
-sur les postes Windows. Dans un premier temps ce dernier est relié à Exchange Online ce qui permet
-d'habituer les utilisateur⸱ice⸱s à son interface. Une fois la bascule vers une messagerie
-internalisée, la configuration de *Mozilla Thunderbird* sera adaptée afin de pouvoir se connecter de
-manière transparente au nouvel environnement.
+Il est préconisé de favoriser une transition douce. Comme montré par l'exemple de la migration plus
+de 30.000 boîtes mail, effectué par l'état germanique Schleswig-Holstein @schleswig_email_migration
+le montre, *Mozilla Thunderbird* peut être déployé et configuré par défaut sur les postes Windows.
+Dans un premier temps ce dernier est relié à Exchange Online ce qui permet d'habituer les
+utilisateur⸱ice⸱s à son interface. Une fois la bascule vers une messagerie internalisée, la
+configuration de *Mozilla Thunderbird* sera adaptée afin de pouvoir se connecter de manière
+transparente au nouvel environnement mail.
 
 ==== Messagerie instantanée
 
@@ -171,15 +173,14 @@ Dans la même veine, en remplacement des solutions de discussion propriétaires 
 l'organisation va basculer ses échanges temps réel vers *Element* (basé sur le protocole standard
 Matrix).
 
-Ce choix stratégique apporte des garanties immédiates :
-
-- *Confidentialité :* Contrairement aux outils Microsoft, Element propose le chiffrement de bout en
-  bout par défaut ; même les administrateurs serveur ne peuvent lire les conversations.
-- *Souveraineté :* L'hébergement du serveur Matrix en interne garantit que l'historique des
-  conversations et les métadonnées restent la propriété exclusive de l'organisation.
-- *Fédération :* L'architecture permet, si nécessaire, de communiquer de manière sécurisée avec
-  d'autres administrations ou entités externes utilisant le même protocole, sans créer de comptes
-  invités complexes à maintenir.
+D'un point de vue opérationnel, cette transition repose sur l'internalisation du service via le
+déploiement d'un serveur Matrix au sein du système d'information de l'organisation, garantissant
+ainsi la relocalisation de l'historique des conversations et une souveraineté totale sur les
+métadonnées. Sur le plan de la sécurité, l'architecture bascule vers un modèle où le chiffrement de
+bout en bout (E2EE), activé par défaut, rend les échanges techniquement inaccessibles aux
+administrateur⸱ice⸱s eux-mêmes. Enfin, la fluidité des interconnexions est assurée par le mécanisme
+de fédération, qui permet de collaborer directement avec d'autres entités externes compatibles sans
+la lourdeur administrative de la gestion des comptes invités.
 
 ==== Suite bureautique
 

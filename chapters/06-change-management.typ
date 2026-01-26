@@ -253,6 +253,27 @@ Cette méthode de déploiement progressive permet de migrer la majorité de l'or
 environnement GNU/Linux tout en assurant la continuité opérationnelle sans contraindre ni brusquer
 les utilisateur⸱ice⸱s.
 
+== Accessibilité numérique
+
+L'adoption d'un poste de travail GNU/Linux ne saurait se faire au détriment de l'inclusion. Si la
+migration répond à des impératifs de souveraineté et d'écologie dans le cadre de la Responsabilité
+Sociétale des Entreprises (RSE), elle doit également garantir l'accessibilité numérique pour toutes
+et tous. Les environnements de bureau GNU/Linux modernes intègrent nativement des technologies
+d'assistance conformes aux standards internationaux (lecteur d'écran Orca, gestion des
+contrastes élevés, loupe, navigation au clavier). De plus, la nature ouverte des solutions
+retenues constitue un atout majeur par rapport aux solutions propriétaires : elle offre la
+possibilité technique d'adapter ou de modifier le code des interfaces pour répondre à des besoins
+spécifiques de handicap, sans dépendre du bon vouloir ou de la feuille de route d'un éditeur tiers.
+
+Cependant, le fonctionnement des technologies d’assistance ne se limite pas au niveau du système
+d’exploitation, et concerne toute la chaîne applicative : leur disponibilité au niveau du système
+n’emporte pas nécessairement leur fonctionnement au sein des diverses applications utilisées. Ainsi
+si les applications les plus communes et utilisées bénéficient d’un bon niveau de support, ce n’est
+pas le cas de logiciels moins courants, pour lesquels aucune attention particulière n’a été apportée
+par les éditeurs de ces solutions. En particulier, si l’accessibilité des navigateurs web est
+globalement satisfaisante, c’est très loin d’être le cas pour les applications et contenus accédés
+via ces navigateurs.
+
 == Continuité de service et blocages techniques résiduels
 
 L’approche dogmatique visant une éradication totale des systèmes propriétaires est à proscrire au

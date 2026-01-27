@@ -1,4 +1,3 @@
-
 #import "../macros.typ": *
 
 == Systèmes d'exploitation pour les postes utilisateurs
@@ -311,7 +310,7 @@ initiale, puis intégration aux briques centrales (IAM, inventaire, durcissement
   "Communautaire",
   "Libre (standards PXE/DHCP/TFTP/HTTP + outils GPL)",
   "Communautaire",
-  4.7,
+  94,
   [
     - *Données (5/5)* : Déploiement entièrement On-Premise. Aucun flux vers un cloud tiers. Contrôle
       total des images, scripts et artefacts.
@@ -338,7 +337,7 @@ classes de configuration. Très flexible, il demande en contrepartie une experti
   "Communautaire",
   "GPLv2",
   "Communautaire",
-  4.0,
+  89,
   [
     - *Données (5/5)* : Déploiement On-Premise, contrôle total.
     - *Gouvernance (4/5)* : Projet stable, mais moins “mainstream” que d’autres outils.
@@ -361,7 +360,7 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
   "International",
   "GPLv3",
   "Communautaire. Support pro disponible.",
-  3.9,
+  86,
   [
     - *Données (5/5)* : Déploiement On-Premise possible.
     - *Gouvernance (4/5)* : Projets structurés, roadmaps actives.
@@ -386,7 +385,7 @@ d’images disque), avec des fonctionnalités de gestion (inventaire, tâches pl
   "Communautaire",
   "GPL (logiciel libre)",
   "Communautaire",
-  4.1,
+  72,
   [
     - *Données (5/5)* : Déploiement entièrement On-Premise. Contrôle total des images, scripts et
       flux de provisioning.
@@ -402,7 +401,7 @@ d’images disque), avec des fonctionnalités de gestion (inventaire, tâches pl
       devenir plus coûteuse à maintenir à grande échelle qu’un provisioning déclaratif (templates +
       post-install).
   ],
-  "FOG est une alternative crédible lorsqu’un besoin fort d’imaging (clonage, multicast) est prioritaire. Dans un contexte Debian/Scibian orienté sobriété et maîtrise, il reste cependant moins naturel qu’une chaîne iPXE + Preseed + scripts, car il recentre la logique sur des images à maintenir plutôt que sur des templates déclaratifs."
+  "FOG est une alternative crédible lorsqu’un besoin fort d’imaging (clonage, multicast) est prioritaire. Dans un contexte Debian/Scibian orienté sobriété et maîtrise, il reste cependant moins naturel qu’une chaîne iPXE + Preseed + scripts, car il recentre la logique sur des images à maintenir plutôt que sur des templates déclaratifs.",
 )
 
 === Synthèse et Recommandation Provisioning
@@ -429,8 +428,8 @@ d’images disque), avec des fonctionnalités de gestion (inventaire, tâches pl
 28/30). Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et
 limite la complexité opérationnelle. *FAI* est une alternative crédible pour des scénarios avancés.
 *Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API)
-devient prioritaire. *FOG* constitue une option pertinente lorsque l’imaging (clonage, multicast) est
-prioritaire, au prix d’une maintenance accrue des images par rapport à une approche déclarative.
+devient prioritaire. *FOG* constitue une option pertinente lorsque l’imaging (clonage, multicast)
+est prioritaire, au prix d’une maintenance accrue des images par rapport à une approche déclarative.
 
 
 #radar_solutions(

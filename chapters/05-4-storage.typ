@@ -28,7 +28,7 @@ collaboratifs.
   "Europe / Allemagne 🇪🇺",
   "AGPLv3 (Cœur libre)",
   "Communautaire. Support professionnel disponible.",
-  4.5,
+  90,
   [
     - *Données (5/5)* : Hébergement On-Premise ou chez un hébergeur européen. Contrôle total des
       données, absence de dépendance Cloud extra-UE.
@@ -57,7 +57,7 @@ sur un modèle hybride entre logiciel libre et fonctionnalités propriétaires.
   "International",
   "GPLv3 / Propriétaire",
   "Freemium / Licence commerciale",
-  3.5,
+  67,
   [
     - *Données (4/5)* : Déploiement On-Premise possible, mais certaines fonctions avancées peuvent
       dépendre de la version commerciale.
@@ -81,7 +81,7 @@ n’apporte pas nativement une expérience moderne de synchronisation et d’acc
   "Communautaire",
   "GPLv3",
   "Communautaire",
-  3.0,
+  87,
   [
     - *Données (5/5)* : Déploiement On-Premise, contrôle total des données.
     - *Gouvernance (4/5)* : Projet communautaire historique et stable.

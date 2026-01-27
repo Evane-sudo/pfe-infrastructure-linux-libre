@@ -24,7 +24,7 @@ GNU/Linux.
   "International / Communautaire (Soutien Red Hat)",
   "GPLv3 (100 % Libre)",
   "Communautaire. Support professionnel disponible.",
-  4.7,
+  76,
   [
     - *Données (5/5)* : Déploiement On-Premise. Les identités, secrets et journaux restent
       intégralement sous contrôle de l’organisation.
@@ -51,7 +51,7 @@ progressive depuis des environnements Windows existants.
   "Communautaire / Europe",
   "GPLv3",
   "Communautaire",
-  3.6,
+  83,
   [
     - *Données (5/5)* : Déploiement On-Premise. Aucun transfert de données hors SI.
     - *Gouvernance (4/5)* : Projet communautaire ancien et stable.
@@ -74,7 +74,7 @@ au prix d’une forte complexité opérationnelle.
   "Communautaire",
   "BSD / MIT",
   "Communautaire",
-  3.2,
+  90,
   [
     - *Données (5/5)* : Contrôle total des données et des secrets.
     - *Gouvernance (4/5)* : Projets stables mais fragmentés.

@@ -17,15 +17,15 @@ audio et vidéo ainsi que la sécurité des données.
 #v(0.6em)
 
 Private Discuss est la seule solution propriétaire de la liste et la solution actuellement en place
-chez EDF sur une partie des postes. Il s'agit d'un produit français privé très accés sur la
-sécurité. Sa nature de produit propriétaire en fait une solution clé en main qui évite la difficulté
-d'avoir à mettre en place et gérer une solution open source. Cependant, cela implique une certaine
-dépendance à l'éditeur.
+chez EDF sur une partie des postes. Il s'agit d'un produit français privé très axé sur la sécurité.
+Sa nature de produit propriétaire en fait une solution clé en main qui évite la difficulté d'avoir à
+mettre en place et gérer une solution open source. Cependant, cela implique une certaine dépendance
+à l'éditeur.
 #fact-sheet(
   "Private Discuss",
   "France",
   "Propriétaire",
-  "License SaaS classique",
+  "Licence SaaS",
   3,
   [
     - *Données (5/5)* : Hébergement On-Premise ou chez un hébergeur français. La sécurité des
@@ -48,14 +48,14 @@ dépendance à l'éditeur.
 #v(0.6em)
 
 Element est le client pour le protocole d'échange de données Matrix développé par les développeurs
-de Matrix eux-même. Il s'agit d'une solution open source au design moderne et aux fonctionnalités
+de Matrix eux-mêmes. Il s'agit d'une solution open source au design moderne et aux fonctionnalités
 complètes. Le fait qu'il repose sur le protocole Matrix le rend particulièrement sûr.
 
 #fact-sheet(
   "Element",
   "UK",
   "Open source",
-  "License support entreprise",
+  "Licence support entreprise",
   4.5,
   [
     - *Données (3,5/5)* : Hébergement On-Premise ou chez un hébergeur au choix, chiffrement, mais
@@ -85,7 +85,7 @@ solution choisie pour la brique "workplace" ou "stockage".
   "Nextcloud Talk",
   "Allemagne",
   "Open source",
-  "License support entreprise",
+  "Licence support entreprise",
   5,
   [
     - *Données (4,5/5)* : Hébergement On-Premise ou chez un hébergeur au choix, chiffrement, éditeur

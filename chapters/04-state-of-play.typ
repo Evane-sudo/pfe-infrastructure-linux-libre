@@ -176,4 +176,3 @@ nécessaires à la maintenance du terminal :
   (Chat/Visio).
 - *Gestion de parc* : Outils de déploiement, de configuration et de maintien en condition
   opérationnelle.
-

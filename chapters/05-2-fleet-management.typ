@@ -1,4 +1,3 @@
-
 #import "../macros.typ": *
 
 == Systèmes d'exploitation pour les postes utilisateurs
@@ -402,7 +401,7 @@ d’images disque), avec des fonctionnalités de gestion (inventaire, tâches pl
       devenir plus coûteuse à maintenir à grande échelle qu’un provisioning déclaratif (templates +
       post-install).
   ],
-  "FOG est une alternative crédible lorsqu’un besoin fort d’imaging (clonage, multicast) est prioritaire. Dans un contexte Debian/Scibian orienté sobriété et maîtrise, il reste cependant moins naturel qu’une chaîne iPXE + Preseed + scripts, car il recentre la logique sur des images à maintenir plutôt que sur des templates déclaratifs."
+  "FOG est une alternative crédible lorsqu’un besoin fort d’imaging (clonage, multicast) est prioritaire. Dans un contexte Debian/Scibian orienté sobriété et maîtrise, il reste cependant moins naturel qu’une chaîne iPXE + Preseed + scripts, car il recentre la logique sur des images à maintenir plutôt que sur des templates déclaratifs.",
 )
 
 === Synthèse et Recommandation Provisioning
@@ -429,8 +428,8 @@ d’images disque), avec des fonctionnalités de gestion (inventaire, tâches pl
 28/30). Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et
 limite la complexité opérationnelle. *FAI* est une alternative crédible pour des scénarios avancés.
 *Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API)
-devient prioritaire. *FOG* constitue une option pertinente lorsque l’imaging (clonage, multicast) est
-prioritaire, au prix d’une maintenance accrue des images par rapport à une approche déclarative.
+devient prioritaire. *FOG* constitue une option pertinente lorsque l’imaging (clonage, multicast)
+est prioritaire, au prix d’une maintenance accrue des images par rapport à une approche déclarative.
 
 
 #radar_solutions(

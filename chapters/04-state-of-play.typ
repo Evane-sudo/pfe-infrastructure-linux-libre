@@ -45,14 +45,14 @@ Ce bloc a pour rôle de :
 - *Gouverner la donnée* en appliquant des étiquettes de sensibilité qui suivent l'information
   partout où elle transite.
 
-*Entra ID *: #score-badge(39)
-
-*Analyse :*
-#text(style: "italic")[
-  Dans l'architecture actuelle, cette brique repose majoritairement sur Entra ID (Azure AD). La note
-  IAS est impactée par la localisation des annuaires dans le cloud américain et la soumission au
-  Cloud Act.
-]
+#fact-sheet( "Microsoft Entra ID", "USA 🇺🇸", "Propriétaire", "SaaS (Abonnement)", 39, [ 
+  - *Données (0,7/5)* : Soumis au droit américain (CLOUD Act, FISA). Hébergement sur Azure (non souverain). Les clés de l'identité sont gérées par l'éditeur. 
+  - *Gouvernance (1/5)* : Géant technologique US. Roadmap décidée unilatéralement, évolutions parfois forcées. 
+  - *Licence (0/5)* : Code fermé. Aucun audit indépendant possible. 
+  - *Interopérabilité (3,5/5)* : Excellent support des standards (SAML, OIDC) et API Graph puissante, mais réversibilité très complexe (Lock-in fort). 
+  - *Coût (3/5)* : Modèle SaaS captif. Les fonctions de sécurité avancées nécessitent des licences coûteuses. 
+  - *Pérennité (3,5/5)* : Leader mondial financièrement intouchable, mais empreinte écologique élevée (service "always-on" mondial). ], 
+  "Entra ID est le choix de la 'Facilité & Intégration'. Techniquement irréprochable et champion des standards d'authentification. Cependant, son score de souveraineté est critique : confier les clés de l'identité numérique à un acteur soumis à une juridiction extra-européenne expose mécaniquement tout le système d'information.", )
 
 === Gestion de Parc (Maintien en Condition Opérationnelle)
 
@@ -63,7 +63,14 @@ Ce bloc assure le cycle de vie technique du poste de travail. Il remplit trois f
 
 *Windows 11 :* #score-badge(28)
 
-*Intune :* #score-badge(37)
+#fact-sheet( "Microsoft Intune", "USA 🇺🇸", "Propriétaire", "SaaS (Abonnement)", 38, [ 
+  - *Données (0,7/5)* : Soumis au droit américain (CLOUD Act). Hébergement sur Azure (non souverain). Télémétrie des terminaux et clés de chiffrement gérées par l'éditeur. 
+  - *Gouvernance (1/5)* : Stratégie décidée aux USA. Dépendance totale aux cycles de vie Microsoft. 
+  - *Licence (0/5)* : Code fermé, impossible à auditer indépendamment. 
+  - *Interopérabilité (3/5)* : Pilotage par API Graph excellent. Mais réversibilité critique : changer de MDM implique souvent la réinitialisation complexe des appareils (Vendor Lock-in extrême). 
+  - *Coût (3/5)* : Souvent inclus dans les bundles (E3/E5), créant un effet d'aubaine, mais le coût réel est élevé et captif. 
+  - *Pérennité (3,5/5)* : Solidité financière maximale. Empreinte carbone élevée due à la communication constante appareils-cloud. ], 
+  "Intune est le choix de la 'Convergence'. C'est la solution la plus fluide pour gérer un parc Windows. Cependant, c'est aussi celle qui verrouille le plus le client : la sortie est techniquement douloureuse (réenrôlement des postes) et juridiquement, le parc entier passe sous pavillon américain.", )
 
 *Analyse :*
 #text(style: "italic")[
@@ -90,7 +97,14 @@ rôle en deux :
 - Le *stockage partagé*, structurant les dossiers d'équipe et les archives froides de
   l'organisation.
 
-*Onedrive :* #score-badge(40)
+#fact-sheet( "Microsoft OneDrive", "USA 🇺🇸", "Propriétaire", "SaaS (Abonnement + Stockage)", 42, [ 
+  - *Données (0,7/5)* : Soumis au droit américain (CLOUD Act). Hébergement sur l'infrastructure Azure/SharePoint. Chiffrement géré par Microsoft (accès technique possible). 
+  - *Gouvernance (1/5)* : Stratégie produit décidée unilatéralement aux USA. Intégration forcée avec Teams/SharePoint. 
+  - *Licence (0/5)* : Code fermé. Aucune transparence sur le moteur de synchronisation ou de déduplication. 
+  - *Interopérabilité (4/5)* : Point fort relatif. Les fichiers stockés sont des standards ISO (Office Open XML, PDF). L'API Graph est excellente. La récupération des fichiers est simple, mais la réversibilité des métadonnées (partages, historique) est complexe. 
+  - *Coût (3/5)* : Inclus dans les licences M365 de base, mais coût additionnel pour le stockage excédentaire. Modèle captif par le volume. 
+  - *Pérennité (3,5/5)* : Pérennité financière absolue. Impact environnemental fort (réplication des données et versioning gourmand). ], 
+  "OneDrive est le choix de la 'Productivité'. Il offre une expérience utilisateur fluide et repose sur des formats de fichiers standards, ce qui limite le verrouillage technique sur la donnée brute. Cependant, la souveraineté juridique est nulle et la dépendance aux fonctionnalités collaboratives (co-édition, liens de partage) crée un frein puissant à la sortie.", )
 
 *Analyse :*
 #text(style: "italic")[
@@ -118,7 +132,14 @@ Ce bloc agit directement sur le poste. Il assure :
   temps réel.
 - Le *filtrage des flux* entrants et sortants (Firewall local).
 
-*Defender :* #score-badge(37)
+#fact-sheet( "Microsoft Defender", "USA 🇺🇸", "Propriétaire", "SaaS (Abonnement)", 40, [ 
+  - *Données (0,7/5)* : Soumis au droit américain (CLOUD Act, FISA). Hébergement sur Azure. La télémétrie de sécurité (fichiers suspects, métadonnées) est analysée dans le cloud Microsoft. 
+  - *Gouvernance (1/5)* : Stratégie globale décidée aux USA. Roadmap unilatérale. 
+  - *Licence (0/5)* : Code fermé. Impossible de vérifier comment le moteur traite les données sensibles. 
+  - *Interopérabilité (3/5)* : API Graph très complète pour l'orchestration. Cependant, les politiques de détection et les règles d'exclusion sont propriétaires : la migration vers un autre EDR nécessite de tout reconstruire. 
+  - *Coût (3/5)* : Souvent perçu comme "gratuit" car inclus dans les licences E5, mais le coût facial est élevé. Modèle captif. 
+  - *Pérennité (3,5/5)* : Pérennité financière assurée. Impact écologique notable dû à l'analyse cloud intensive (IA/ML). ], 
+  "Microsoft Defender est le choix de la 'Performance'. Régulièrement classé leader mondial pour sa capacité de détection et sa facilité de gestion. C'est un standard de fait. Cependant, son score de souveraineté est faible : l'analyse des menaces en temps réel implique l'envoi de métadonnées critiques vers une infrastructure sous juridiction américaine.", )
 
 *Analyse :*
 #text(style: "italic")[

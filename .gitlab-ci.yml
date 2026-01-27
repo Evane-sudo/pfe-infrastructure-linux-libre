@@ -1,29 +1,64 @@
+workflow:
+  rules:
+    # temporarily disable all pipelines while waiting for compute minute quotas to be reset
+    - when: never
+    # only run pipelines on MRs and pushes to the main branch
+    - if: $CI_PIPELINE_SOURCE != "merge_request_event" && ($CI_PIPELINE_SOURCE != "push" || $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH)
+      when: never
+    # required because pipelines that don't match any defined rule are dropped
+    - when: always
+
 formatting:
+  rules:
+    - changes:
+      - "**/*.{yml,nix,md,typ,bib}"
   image: nixos/nix
   script:
     - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
     - nix flake check
 
-build:
-  parallel:
-    matrix:
-      - TITLE: audit de souverainete
-      - TITLE: prise en main
+.build:
   image: nixos/nix
   script:
     - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
-
-    # Derive the flake package name from the title by converting it to camel case with `sed`.
-    # Example: `hello world` become `helloWorld`.
-    - nix profile add nixpkgs#gnused
-    - flake_pkg_name=$(echo "$TITLE" | sed --regexp-extended 's/ ([a-z])/\U\1/g')
-
-    - nix build ".#${flake_pkg_name}"
+    - nix build "${FLAKE_PKG_NAME}"
     # copy the symlinked `result` PDF to the current directory
-    - cp result "${TITLE}.pdf"
+    - cp result "${DOC_NAME}"
   artifacts:
     paths:
-      - ${TITLE}.pdf
+      - ${DOC_NAME}
+    expire_in: 1 week
   environment:
-    name: ${CI_COMMIT_REF_SLUG} / ${TITLE}
-    url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${TITLE}.pdf
+    name: ${CI_COMMIT_REF_SLUG} / ${ENV_NAME}
+    url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${DOC_NAME}
+
+build / audit de souverainete:
+  rules:
+    - changes:
+      - .gitlab-ci.yml
+      - flake.*
+      - main.typ
+      - layout.typ
+      - macros.typ
+      - chapters/**/*
+      - assets/**/*
+      - data/**/*.{typ,bib}
+  extends: .build
+  variables:
+    FLAKE_PKG_NAME: .#auditDeSouverainete
+    DOC_NAME: audit de souveraineté.pdf
+    ENV_NAME: audit de souverainete
+
+build / prise en main:
+  rules:
+    - changes:
+      - .gitlab-ci.yml
+      - flake.*
+      - prise-en-main.typ
+      - layout.typ
+      - assets/**/*
+  extends: .build
+  variables:
+    FLAKE_PKG_NAME: .#priseEnMain
+    DOC_NAME: prise en main.pdf
+    ENV_NAME: prise en main

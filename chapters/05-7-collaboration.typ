@@ -26,7 +26,7 @@ mettre en place et gérer une solution open source. Cependant, cela implique une
   "France",
   "Propriétaire",
   "Licence SaaS",
-  3,
+  59,
   [
     - *Données (5/5)* : Hébergement On-Premise ou chez un hébergeur français. La sécurité des
       données est le coeur de la solution.
@@ -56,7 +56,7 @@ complètes. Le fait qu'il repose sur le protocole Matrix le rend particulièreme
   "UK",
   "Open source",
   "Licence support entreprise",
-  4.5,
+  87,
   [
     - *Données (3,5/5)* : Hébergement On-Premise ou chez un hébergeur au choix, chiffrement, mais
       éditeur anglais.
@@ -86,7 +86,7 @@ solution choisie pour la brique "workplace" ou "stockage".
   "Allemagne",
   "Open source",
   "Licence support entreprise",
-  5,
+  94,
   [
     - *Données (4,5/5)* : Hébergement On-Premise ou chez un hébergeur au choix, chiffrement, éditeur
       européen.

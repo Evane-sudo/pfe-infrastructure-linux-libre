@@ -310,7 +310,7 @@ initiale, puis intégration aux briques centrales (IAM, inventaire, durcissement
   "Communautaire",
   "Libre (standards PXE/DHCP/TFTP/HTTP + outils GPL)",
   "Communautaire",
-  4.7,
+  94,
   [
     - *Données (5/5)* : Déploiement entièrement On-Premise. Aucun flux vers un cloud tiers. Contrôle
       total des images, scripts et artefacts.
@@ -337,7 +337,7 @@ classes de configuration. Très flexible, il demande en contrepartie une experti
   "Communautaire",
   "GPLv2",
   "Communautaire",
-  4.0,
+  89,
   [
     - *Données (5/5)* : Déploiement On-Premise, contrôle total.
     - *Gouvernance (4/5)* : Projet stable, mais moins “mainstream” que d’autres outils.
@@ -360,7 +360,7 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
   "International",
   "GPLv3",
   "Communautaire. Support pro disponible.",
-  3.9,
+  86,
   [
     - *Données (5/5)* : Déploiement On-Premise possible.
     - *Gouvernance (4/5)* : Projets structurés, roadmaps actives.
@@ -385,7 +385,7 @@ d’images disque), avec des fonctionnalités de gestion (inventaire, tâches pl
   "Communautaire",
   "GPL (logiciel libre)",
   "Communautaire",
-  4.1,
+  72,
   [
     - *Données (5/5)* : Déploiement entièrement On-Premise. Contrôle total des images, scripts et
       flux de provisioning.

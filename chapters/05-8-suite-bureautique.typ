@@ -30,7 +30,7 @@ qui garantit une transition plus simple d'un logiciel à l'autre.
   "Europe / Lettonie 🇪🇺",
   "AGPLv3 (Cœur libre)",
   "Communautaire. Support professionnel disponible.",
-  4.5,
+  76,
   [
     - *Données (4/5)* : Hébergement On-Premise ou chez un hébergeur européen. Contrôle total des
       données, absence de dépendance Cloud extra-UE. Editeur non français, lié à des entités au

@@ -1,3 +1,4 @@
+
 #import "../macros.typ": *
 
 == Systèmes d'exploitation pour les postes utilisateurs
@@ -299,7 +300,6 @@ parc.
 Dans une logique de souveraineté et de maîtrise de la chaîne technique, cette sous-brique s’appuie
 exclusivement sur des outils libres, standards et auto-hébergés.
 
-
 === iPXE + Preseed + scripts
 
 Une chaîne iPXE + Preseed + scripts de post-installation permet d’automatiser intégralement
@@ -374,30 +374,64 @@ orchestration). Très complète, mais plus lourde à opérer dans un contexte de
   "Foreman est très pertinent pour des besoins d’orchestration et de gestion de parc à grande échelle, mais il peut être surdimensionné pour un provisioning orienté sobriété et maîtrise opérationnelle.",
 )
 
+=== FOG Project
+#v(0.6em)
+
+FOG Project est une solution libre de clonage et de déploiement de postes via le réseau. Elle
+s'appuie sur PXE/iPXE pour amorcer les machines, puis orchestre l’imaging (capture/déploiement
+d’images disque), avec des fonctionnalités de gestion (inventaire, tâches planifiées, multicast).
+
+#fact-sheet(
+  "FOG Project",
+  "Communautaire",
+  "GPL (logiciel libre)",
+  "Communautaire",
+  4.1,
+  [
+    - *Données (5/5)* : Déploiement entièrement On-Premise. Contrôle total des images, scripts et
+      flux de provisioning.
+    - *Gouvernance (4/5)* : Projet communautaire structuré, mais avec une communauté plus restreinte
+      que les standards Debian.
+    - *Licence (5/5)* : Logiciel libre, code auditable et modifiable.
+    - *Interopérabilité (3.5/5)* : Très pertinent pour l’imaging et le déploiement via PXE/iPXE,
+      mais moins intégré nativement à Debian/Preseed qu’une chaîne dédiée (nécessite cadrage des
+      workflows et du post-install).
+    - *Coût (5/5)* : Licence 0€. Coûts limités à l'infrastructure (stockage, réseau) et à
+      l’exploitation.
+    - *Pérennité (3/5)* : Solution éprouvée pour l’imaging, mais l’approche “images disque” peut
+      devenir plus coûteuse à maintenir à grande échelle qu’un provisioning déclaratif (templates +
+      post-install).
+  ],
+  "FOG est une alternative crédible lorsqu’un besoin fort d’imaging (clonage, multicast) est prioritaire. Dans un contexte Debian/Scibian orienté sobriété et maîtrise, il reste cependant moins naturel qu’une chaîne iPXE + Preseed + scripts, car il recentre la logique sur des images à maintenir plutôt que sur des templates déclaratifs."
+)
+
 === Synthèse et Recommandation Provisioning
 
 #figure(
   table(
-    columns: (auto, 1fr, 1fr, 1fr),
+    columns: (auto, 1fr, 1fr, 1fr, 1fr),
     inset: 10pt,
     stroke: none,
-    table.header([], [*iPXE + Preseed*], [*FAI*], [*Foreman*]),
+    table.header([], [*iPXE + Preseed*], [*FAI*], [*Foreman*], [*FOG*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score IASSN*], score-badge(4.7), score-badge(4.0), score-badge(3.9),
-    [*Licence*], [Libre], [GPLv2], [GPLv3],
+    [*Score IASSN*], score-badge(4.7), score-badge(4.0), score-badge(3.9), score-badge(4.1),
+    [*Licence*], [Libre], [GPLv2], [GPLv3], [GPL],
     [*Orientation*],
     [Léger & souverain],
     [Debian expert],
     [Plateforme complète],
+    [Imaging & clonage],
   ),
   caption: [Comparatif synthétique des solutions de provisioning],
 )
 
 *Recommandation :* la chaîne *iPXE + Preseed + scripts* est retenue comme solution cible (Note
-28/30). Elle maximise la maîtrise de bout en bout, reste parfaitement compatible avec la majorité
-des distribution GNU/Linux et limite la complexité opérationnelle. *FAI* est une alternative
-crédible pour des scénarios avancés. *Foreman* est à considérer uniquement si un besoin fort de
-plateforme centralisée (dashboard/API) devient prioritaire.
+28/30). Elle maximise la maîtrise de bout en bout, reste parfaitement compatible Debian/Scibian et
+limite la complexité opérationnelle. *FAI* est une alternative crédible pour des scénarios avancés.
+*Foreman* est à considérer uniquement si un besoin fort de plateforme centralisée (dashboard/API)
+devient prioritaire. *FOG* constitue une option pertinente lorsque l’imaging (clonage, multicast) est
+prioritaire, au prix d’une maintenance accrue des images par rapport à une approche déclarative.
+
 
 #radar_solutions(
   titre: "Comparatif des solutions de provisioning",
@@ -416,6 +450,11 @@ plateforme centralisée (dashboard/API) devient prioritaire.
       name: "Foreman",
       value: (5, 4, 5, 4, 3, 4),
       color: "rgb(241, 196, 15)",
+    ),
+    (
+      name: "FOG",
+      value: (5, 4, 5, 3.5, 5, 3),
+      color: "rgb(155, 89, 182)",
     ),
   ),
 )

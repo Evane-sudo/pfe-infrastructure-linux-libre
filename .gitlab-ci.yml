@@ -1,3 +1,11 @@
+workflow:
+  rules:
+    # only run pipelines on MRs and pushes to the main branch
+    - if: $CI_PIPELINE_SOURCE != "merge_request_event" && ($CI_PIPELINE_SOURCE != "push" || $CI_COMMIT_BRANCH != $CI_DEFAULT_BRANCH)
+      when: never
+    # required because pipelines that don't match any defined rule are dropped
+    - when: always
+
 formatting:
   image: nixos/nix
   script:

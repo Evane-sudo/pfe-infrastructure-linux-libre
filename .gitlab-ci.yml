@@ -7,16 +7,15 @@ workflow:
     - when: always
 
 formatting:
+  rules:
+    - changes:
+      - "**/*.{yml,nix,md,typ,bib}"
   image: nixos/nix
   script:
     - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
     - nix flake check
 
-build:
-  parallel:
-    matrix:
-      - TITLE: audit de souverainete
-      - TITLE: prise en main
+.build:
   image: nixos/nix
   script:
     - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
@@ -35,3 +34,30 @@ build:
   environment:
     name: ${CI_COMMIT_REF_SLUG} / ${TITLE}
     url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${TITLE}.pdf
+
+build / audit de souverainete:
+  rules:
+    - changes:
+      - .gitlab-ci.yml
+      - flake.*
+      - main.typ
+      - layout.typ
+      - macros.typ
+      - chapters/**/*
+      - assets/**/*
+      - data/**/*.{typ,bib}
+  extends: .build
+  variables:
+    TITLE: audit de souverainete
+
+build / prise en main:
+  rules:
+    - changes:
+      - .gitlab-ci.yml
+      - flake.*
+      - prise-en-main.typ
+      - layout.typ
+      - assets/**/*
+  extends: .build
+  variables:
+    TITLE: prise en main

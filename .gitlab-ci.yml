@@ -25,6 +25,7 @@ formatting:
   artifacts:
     paths:
       - ${DOC_NAME}
+    expire_in: 1 week
   environment:
     name: ${CI_COMMIT_REF_SLUG} / ${ENV_NAME}
     url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${DOC_NAME}

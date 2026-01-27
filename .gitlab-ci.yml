@@ -19,21 +19,15 @@ formatting:
   image: nixos/nix
   script:
     - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
-
-    # Derive the flake package name from the title by converting it to camel case with `sed`.
-    # Example: `hello world` become `helloWorld`.
-    - nix profile add nixpkgs#gnused
-    - flake_pkg_name=$(echo "$TITLE" | sed --regexp-extended 's/ ([a-z])/\U\1/g')
-
-    - nix build ".#${flake_pkg_name}"
+    - nix build "${FLAKE_PKG_NAME}"
     # copy the symlinked `result` PDF to the current directory
-    - cp result "${TITLE}.pdf"
+    - cp result "${DOC_NAME}"
   artifacts:
     paths:
-      - ${TITLE}.pdf
+      - ${DOC_NAME}
   environment:
-    name: ${CI_COMMIT_REF_SLUG} / ${TITLE}
-    url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${TITLE}.pdf
+    name: ${CI_COMMIT_REF_SLUG} / ${ENV_NAME}
+    url: https://${CI_SERVER_HOST}/${CI_PROJECT_PATH}/-/jobs/${CI_JOB_ID}/artifacts/file/${DOC_NAME}
 
 build / audit de souverainete:
   rules:
@@ -48,7 +42,9 @@ build / audit de souverainete:
       - data/**/*.{typ,bib}
   extends: .build
   variables:
-    TITLE: audit de souverainete
+    FLAKE_PKG_NAME: .#auditDeSouverainete
+    DOC_NAME: audit de souveraineté.pdf
+    ENV_NAME: audit de souverainete
 
 build / prise en main:
   rules:
@@ -60,4 +56,6 @@ build / prise en main:
       - assets/**/*
   extends: .build
   variables:
-    TITLE: prise en main
+    FLAKE_PKG_NAME: .#priseEnMain
+    DOC_NAME: prise en main.pdf
+    ENV_NAME: prise en main

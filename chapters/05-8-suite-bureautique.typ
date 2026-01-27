@@ -48,7 +48,7 @@ qui garantit une transition plus simple d'un logiciel à l'autre.
   "Only Office est la solution la plus adaptée pour passer de Microsoft Office à une suite bureautique open-source. Cette solution permet de garder les documents existants sans problèmes et de conserver le savoir-faire technique des collaborateurs qui retrouveront une interface et des fonctionnalités quasiment identiques. C'est un point crucial pour faciliter la conduite du changement.",
 )
 
-=== Synthèse et Recommandation Stockage
+=== Synthèse et Recommandation suite bureautique
 #v(0.6em)
 
 *Recommandation :* *Only Office* est retenu comme solution cible. Il apparaît comme étant la seule

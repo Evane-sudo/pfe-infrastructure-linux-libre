@@ -81,7 +81,7 @@ Il s'agit d'une excellente solution particulièrement simple à mettre en place 
   "Nextcloud Talk est le choix de la proximité et de l'intégration : si l'équipe utilise déjà Nextcloud pour ses fichiers, Talk s'impose naturellement pour centraliser les échanges internes sans multiplier les outils",
 )
 
-=== Synthèse et Recommandation Stockage
+=== Synthèse et Recommandation Collaboration
 #v(0.6em)
 
 *Recommandation :* *Aucune* n'est retenue comme solution cible.

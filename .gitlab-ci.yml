@@ -11,7 +11,7 @@ workflow:
 formatting:
   rules:
     - changes:
-      - "**/*.{yml,nix,md,typ,bib}"
+        - "**/*.{yml,nix,md,typ,bib}"
   image: nixos/nix
   script:
     - echo experimental-features = nix-command flakes >> /etc/nix/nix.conf
@@ -35,14 +35,14 @@ formatting:
 build / audit de souverainete:
   rules:
     - changes:
-      - .gitlab-ci.yml
-      - flake.*
-      - main.typ
-      - layout.typ
-      - macros.typ
-      - chapters/**/*
-      - assets/**/*
-      - data/**/*.{typ,bib}
+        - .gitlab-ci.yml
+        - flake.*
+        - main.typ
+        - layout.typ
+        - macros.typ
+        - chapters/**/*
+        - assets/**/*
+        - data/**/*.{typ,bib}
   extends: .build
   variables:
     FLAKE_PKG_NAME: .#auditDeSouverainete
@@ -52,11 +52,11 @@ build / audit de souverainete:
 build / prise en main:
   rules:
     - changes:
-      - .gitlab-ci.yml
-      - flake.*
-      - prise-en-main.typ
-      - layout.typ
-      - assets/**/*
+        - .gitlab-ci.yml
+        - flake.*
+        - prise-en-main.typ
+        - layout.typ
+        - assets/**/*
   extends: .build
   variables:
     FLAKE_PKG_NAME: .#priseEnMain

@@ -25,9 +25,8 @@
       if counter(page).get().first() > 1 {
         set text(size: 9pt, fill: secondary-color)
         grid(
-          columns: (1fr, 1fr),
-          align(left)[#title],
-          align(right)[#date.display("[day] [month repr:long] [year]") | v#version],
+          columns: (1fr, 0.5fr),
+          align(left)[#title], align(right)[#date.display("[day]/[month]/[year]") | v#version],
         )
         line(length: 100%, stroke: 0.5pt + gray)
       }
@@ -101,7 +100,7 @@
     ]
 
     #v(1em)
-    #text(size: 11pt, date.display("[day] [month repr:long] [year]"))
+    #text(size: 11pt, date.display("[day]/[month]/[year]"))
   ]
 
   pagebreak()

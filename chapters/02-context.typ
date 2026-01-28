@@ -8,7 +8,7 @@ Cette étude vise à dresser un état des lieux de la dépendance technologique 
 de travail Windows.
 
 Elle propose ensuite une trajectoire de migration vers un environnement numérique souverain, en
-s'appuyant sur des alternatives éprouvées pour garantir l'autonomie stratégique de l'organisation.
+s'appuyant sur des alternatives éprouvées afin de garantir l'autonomie stratégique de l'organisation.
 
 == Le constat des dépendances
 
@@ -17,9 +17,8 @@ simple arbitrage technique mais constitue un risque avéré pour les organisatio
 
 Ce déséquilibre se traduit par une fuite massive de capitaux. 265 Md€ de dépenses numériques des
 entreprises européennes, soit près de 80 %, sortent de l’Union européenne. À trajectoire constante,
-ce montant pourrait atteindre 500 Md€ par an dans les prochaines années (d’ici 2030)
-@cigref_capitaux_numerique, @eu_capitaux_numerique, @eurostat_capitaux_numerique,
-@ecdpm_capitaux_numerique.
+ce montant pourrait atteindre 500 Md€ par an d’ici 2030 @cigref_capitaux_numerique,
+@eu_capitaux_numerique, @eurostat_capitaux_numerique, @ecdpm_capitaux_numerique.
 
 Au-delà de cet aspect économique, cette dépendance s'articule autour de trois axes :
 
@@ -43,23 +42,16 @@ organisations n'ont presque pas de levier de négociation.
 
 == L'ambition de souveraineté : Pourquoi maintenant ?
 
-Si la question du logiciel libre n'est pas nouvelle, la convergence de plusieurs facteurs rend cette
-ambition de souveraineté prioritaire aujourd'hui.
+Tout d'abord, au niveau de la stratégie de Responsabilité Sociétale des Entreprises (RSE), l'urgence
+écologique impose une gestion durable du parc informatique. Il s'agit de limiter la production
+massive de déchets électroniques, notamment ceux induits par les politiques des éditeurs
+propriétaires — comme le montre le renouvellement forcé de millions de machines suite à la fin du
+support de Windows 10.
 
-Tout d'abord, au niveau de la stratégie de Responsabilité Sociétale des Entreprises (RSE) et de
-l'urgence écologique. La prise de conscience environnementale est un moteur puissant. Maintenir un
-parc informatique durable et lutter contre l'obsolescence programmée générée par les éditeurs
-propriétaires (déchets électroniques massifs liés à la fin de support de Windows 10) devient un
-impératif de RSE.
-
-La souveraineté numérique est devenue une préoccupation partagée par les citoyens et les
-professionnels. Pour EDF, s'aligner sur des valeurs de transparence, de collaboration et
-d'indépendance (propres au logiciel libre) est une question de cohérence avec la mission de service
-public.
-
-L'écosystème libre propose désormais des briques technologiques matures, robustes et éprouvées pour
-le poste de travail (navigateurs, suites bureautiques, outils de collaboration), rendant la
-transition techniquement réaliste.
+De plus, la souveraineté numérique est devenue une préoccupation partagée par les citoyens et les
+professionnels français. Pour toute organisation, s'aligner sur des valeurs de transparence, de
+collaboration et d'indépendance (propres au logiciel libre) est un gage de responsabilité ; et même
+une question de cohérence avec la mission de service public pour les organisations concernées.
 
 == Exemples de réussites
 
@@ -98,3 +90,10 @@ stratégies de défense nationale et de souveraineté numérique :
     "https://canaima.softwarelibre.gob.ve/",
   )[Canaima]) pour ses administrations publiques, afin de s'affranchir des licences propriétaires
   étrangères.
+
+== Problématique
+Cette étude cherche à répondre à la problématique suivante :
+
+_Comment garantir l'autonomie stratégique et la souveraineté numérique de l'organisation en
+articulant la réflexion autour du poste de travail, tout en conciliant les impératifs de sobriété
+numérique, de maîtrise budgétaire et de maintien de la performance métier ?_

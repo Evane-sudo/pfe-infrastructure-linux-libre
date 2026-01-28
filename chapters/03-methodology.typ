@@ -39,6 +39,10 @@ capacité à auditer le code et à en maintenir l'évolution en interne ou via u
 condition _sine qua non_ pour s'affranchir de toute coercition extérieure et choisir ses dépendances
 sans les subir.
 
+De plus l'écosystème libre propose désormais des briques technologiques matures, robustes et
+éprouvées pour le poste de travail (navigateurs, suites bureautiques, outils de collaboration),
+rendant la transition techniquement réaliste.
+
 L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le
 choix de ses outils numériques afin d'assurer une maîtrise des dépendances critiques.
 
@@ -70,7 +74,7 @@ la nature juridique de la licence qui accorde (ou non) les "4 libertés" fondame
       logiciel.],
 
     [*Logiciel Libre*],
-    [Approche philosophique : Liberté d'utiliser, étudier, modifier et redistribuer.],
+    [Liberté d'utiliser, étudier, modifier et redistribuer.],
     [#text(fill: green)[*Maîtrise totale*]. \ Garantie de pérennité (@fork possible) et
       d'indépendance.],
   ),
@@ -83,17 +87,22 @@ la nature juridique de la licence qui accorde (ou non) les "4 libertés" fondame
 Dans un contexte géopolitique instable, la dépendance technologique constitue un risque critique
 pour les organisations européennes. Inspiré par les travaux du Cigref @cigref2025, du "Cloud
 Sovereignty Framework" @eu_cloud_sov de l'UE, du référentiel SecNumCloud @anssi_secnumcloud de
-l'ANSSI, et aussi majoritairement du travail de l'ADRI qui a créé l'Indice de Résilience Numérique
-(IRN) @irn, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
+l'ANSSI, et principalement du travail de l'aDRI qui a créé l'Indice de Résilience Numérique (IRN)
+@irn, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
 
-Cependant, une distinction méthodologique fondamentale justifie la création de l'IAS en complément
-de l'IRN. Là où l'IRN agit comme un indicateur *macroscopique* destiné aux Directions Générales
-pour mesurer la vulnérabilité globale de l'organisation (culture du risque, processus, part globale
-des dépenses), l'IAS se positionne comme son pendant *opérationnel et microscopique*.
+Cet indice permet de fonder le choix d’alternatives sur des faits mesurables, il est structuré
+autour de six piliers. Afin d'assurer une analyse granulaire et précise, chaque pilier est subdivisé
+en plusieurs critères, permettant d'identifier avec exactitude les forces et les dépendances de
+chaque solution auditée. Cependant, une distinction méthodologique fondamentale justifie la création
+de l'IAS en complément de l'IRN. Là où l'IRN agit comme un indicateur *macroscopique* destiné aux
+Directions Générales pour mesurer la vulnérabilité globale de l'organisation (culture du risque,
+processus, part globale des dépenses), l'IAS se positionne comme son pendant *opérationnel et
+microscopique*.
 
 L'IAS ne note pas l'entreprise, mais la solution technique elle-même. Il constitue le levier
-d'action permettant aux DSI de concrétiser les objectifs de résilience fixés par l'IRN, en descendant
-au niveau de granularité nécessaire pour arbitrer factuellement entre deux logiciels concurrents.
+d'action permettant aux DSI de concrétiser les objectifs de résilience fixés par l'IRN, en
+descendant au niveau de granularité nécessaire pour arbitrer factuellement entre deux logiciels
+concurrents.
 
 Cet indice permet ainsi de fonder le choix d’alternatives sur des critères mesurables selon six
 piliers, dépassant la simple analyse fonctionnelle ou financière.
@@ -124,7 +133,7 @@ $
 $
 #set align(left)
 
-== Les 6 Piliers de l'Indice d'Autonomie Stratégique
+== Les six Piliers de l'Indice d'Autonomie Stratégique
 
 L'évaluation des solutions repose sur une décomposition multidimensionnelle de la "Souveraineté".
 Chaque pilier répond à une question vitale pour l'organisation :

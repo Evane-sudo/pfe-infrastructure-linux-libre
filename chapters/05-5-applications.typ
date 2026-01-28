@@ -58,11 +58,52 @@ Windows, à macOS, ou à quelque chose d'unique.
   "KDE Plasma est un bon choix en matière de souveraineté européenne, car représenté par une organisation siégeant en Allemagne. Pour la migration, c'est un produit flexible : il est possible de lui donner une apparence visuelle très similaire à Windows 10 ou 11, afin de familiariser rapidement les utilisateur·ice·s. L'un de ses possibles défauts est la multiplicité des options, qui peut perdre un utilisateur s'aventurant profondément dans les menus de configuration. Cet aspect peut être mitigé par la fonctionnalité Kiosk, permettant de verrouiller l'accès à certaines configurations.",
 )
 
+=== GNOME
+
+GNOME est l'environnement de bureau par défaut de la plupart des grandes distributions Linux
+d'entreprise (RHEL, SLES, Ubuntu, Debian). Il propose une approche ergonomique unique, axée sur la
+simplicité. Son apparence par défaut est différente de celle de Windows, mais cela peut être remédié
+par son système d'extensions, permettant de modifier son interface.
+
+#fact-sheet(
+  "GNOME",
+  "États-Unis 🇺🇸",
+  "GPLv2",
+  "Dons",
+  77,
+  [
+    - *Maîtrise des données & Juridiction (0/5) :* Le projet GNOME est porté par la fondation GNOME,
+      basée aux États-Unis.
+    - *Gouvernance (5/5) :* La fondation GNOME est une organisation à but non lucratif, et n'a donc
+      pas d'actionnaires. La gouvernance est transparente. la plupart des décisions sont prises de
+      façon informelle et collaborative entre les contributeurs. Ces derniers ont aussi un droit de
+      vote dans les élections des membres du conseil d'administration, conférant à chacun un pouvoir
+      d'influence la direction globale du projet.
+    - *Licence (5/5) :* GNOME est sous licence libre GPLv2. Son code source est accessible
+      publiquement, et la GPL permet sa modification et sa redistribution.
+    - *Interopérabilité (5/5) :* GNOME fonctionne sur la plupart des distributions Linux, et il est
+      même l'environnement de bureau par défaut de la plupart des distributions majeures. Il repose
+      sur le framework graphique GTK, qui dispose d'API documentées et stables permettant
+      d'intéragir avec les éléments graphiques.
+    - *Coût (5/5) :* GNOME est gratuit et est projeté pour le rester. Sa documentation est large et
+      publiquement accessible. La communauté d'entraide est également active sur le forum officiel.
+      GNOME étant l'environnement de bureau le plus utilisé dans les distributions Linux
+      professionnelles, il est maîtrisé par les ESN.
+    - *Pérennité (3/5) :* Le projet GNOME reçoit annuellement des contributions d'environ 1 000
+      contributeurs répartis internationalement. Il est financé par des dons individuels, ainsi que
+      par plusieurs organisations via son programme d'adhésion au conseil consultatif, comprenant
+      entre autres Canonical, Debian, Google, Red Hat, SUSE, sans dépendance unique sur une
+      organisation donnée.
+  ],
+  "GNOME est le choix du standard industriel, massivement déployé dans l'écosystème Linux. Par défaut, son ergonomie est déroutante pour un·e utilisateur·ice de Windows. Cependant, il existe des extensions, comme \"Dash to Panel\", \"Arc Menu\", ou les extensions de ZorinOS, qui permettent de transformer GNOME pour offrir une expérience proche de celle de Windows. Cela ajoute malgré tout une dépendance sur des extensions tierces qui se doivent d'être maintenues sur le long terme par leurs développeurs, sous peine de problèmes de compatibilité avec les nouvelles versions majeures de GNOME.",
+)
+
 === Synthèse et Recommandation
 
 #radar_solutions(
   titre: "Comparatif des environnements de bureau",
   produits: (
     (name: "KDE Plasma", value: (3, 5, 5, 5, 5, 3.5), color: "#2ecc71"),
+    (name: "GNOME", value: (0, 5, 5, 5, 5, 3), color: "#ff0000"),
   ),
 )

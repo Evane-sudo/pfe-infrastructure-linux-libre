@@ -37,25 +37,24 @@ Windows, à macOS, ou à quelque chose d'unique.
       d'actionnaires. Le développement de KDE Plasma est communautaire et transparent. Les décisions
       sont prises collectivement par la communauté.
     - *Licence (5/5) :* KDE Plasma est sous licence libre GPLv2. Son code source est accessible
-      publiquement, et la GPL garantie le droit de le modifier et de le redistribuer librement.
+      publiquement, et la GPL garantit le droit de le modifier et de le redistribuer librement.
     - *Interopérabilité (5/5) :* KDE Plasma fonctionne sur la plupart des distributions Linux, et
       sur les distributions BSD. Il repose sur le framewrok graphique Qt, qui offre des API
       documentées et stables pour le développement d'outils pouvant intéragir avec l'environnement
       graphique.
     - *Coût (5/5) :* KDE Plasma est gratuit et vise à le rester. Il est publiquement documenté sous
-      plusieurs formes : manuels, pages sur le wiki KDE userBase, et catégorie dédiée sur le forum
-      de KDE. Le framework grpahique sur lequel repose Plasma, Qt, est documenté et très répandu.
-      Une ESN quelconque doit facilement être capable de développer des widgets spécifiques pour
-      Plasma.
-    - *Pérennité (5/5) :* La communauté KDE est un regroupement international de plusieurs milliers
-      de membres, développant activement leurs différents produits, dont Plasma. Le projet KDE est
-      financé par des dons individuels, ainsi que par le parrainage de plusieurs entreprises telles
-      que Canonical, Google, et SUSE, sans dépendance unique sur un sponsor spécifique. Malgré sa
-      richesse visuelle, Plasma a une consommation de ressources relativement bien optimisée. Il
-      peut rouner sur du matériel ancien. Les versions majeures n'ont plus de LTS depuis la version
-      6, et les versions mineures ne sont maintenues que pendant 4 mois chacune.
+      plusieurs formes : manuels, pages sur le wiki KDE UserBase, et catégorie dédiée sur le forum
+      de KDE. Le framework graphique Qt sur lequel repose Plasma, est documenté et très répandu. Une
+      ESN quelconque peut facilement être capable de développer des widgets spécifiques pour Plasma.
+    - *Pérennité (3,5/5) :* La communauté KDE est un regroupement international de plusieurs
+      milliers de membres, développant activement leurs différents produits, dont Plasma. Le projet
+      KDE est financé par des dons individuels, ainsi que par le parrainage de plusieurs entreprises
+      telles que Canonical, Google, et SUSE, sans dépendance unique sur un sponsor spécifique.
+      Malgré sa richesse visuelle, Plasma a une consommation de ressources relativement bien
+      optimisée. Il peut tourner sur du matériel ancien. Les versions majeures n'ont plus de LTS
+      depuis la version 6, et les versions mineures ne sont maintenues que pendant 4 mois chacune.
   ],
-  "KDE Plasma est un bon choix en matière de souveraineté européenne, car représenté par une organisation siégeant en Allemagne. Pour la migration, c'est un produit flexible : il est possible de lui donner une apparence visuelle très similaire à Windows 10 ou 11, afin de familiariser rapidement les utilisateur·ice·s. L'un de ses possibles défauts est la multiplicité des options, qui peut perdre un utilisateur s'aventurant profondément dans les menus de configuration. Cet aspect peut être mitigé par la fonctionnalité Kiosk, permettant de verrouiller l'accès à certaines configurations.",
+  "KDE Plasma est un bon choix en matière de souveraineté européenne, car représenté par une organisation siégeant en Allemagne. Pour la migration, c'est un produit flexible : il est possible de lui donner une apparence visuelle très similaire à Windows 10 ou 11, afin de familiariser rapidement les utilisateur·ice·s. L'un de ses possibles défauts est la multiplicité des options, qui peut perdre un·e utilisateur·ice s'aventurant profondément dans les menus de configuration. Cet aspect peut être mitigé par la fonctionnalité Kiosk, permettant de verrouiller l'accès à certaines configurations.",
 )
 
 === GNOME

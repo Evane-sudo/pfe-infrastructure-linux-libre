@@ -1,1 +1,68 @@
 #import "../macros.typ": *
+
+== Environnements de bureau
+
+L'environnement de bureau est l'élément qui fait le lien entre l'utilisateur et le système
+d'exploitation. C'est l'interface graphique qui gère les fenêtres, la barre des tâches, le menu de
+démarrage, les icônes et les préférences d'affichage.
+
+Dans le cadre d'une migration depuis Windows, le choix de l'environnement de bureau est un facteur
+critique d'acceptation du changement. Les utilisateurs ont des réflexes musculaires et visuels qui
+se sont ancrées sur plusieurs années. Par exemple, ils ont l'habitude de trouver le menu "Démarrer"
+en bas à gauche, la zone de notification en bas à droite, et une gestion des fenêtres spécifique à
+Windows. Une rupture trop brutale avec ces habitudes peut entraîner une perte de productivité et un
+rejet de la solution libre choisie pour la migration.
+
+Nous avons sélectionné des environnements de bureau de l'écosystème Linux qui sont capables
+d'adopter une interface similaire à celle de Windows, certains nativement, d'autres avec de la
+configuration.
+
+=== KDE Plasma
+
+KDE Plasma est l'un des environnements de bureau les plus anciens et matures de l'écosystème libre.
+Il est développé par une communauté internationale, ancrée légalement dans une organisation à but
+non lucratif basée en Allemagne. Plasma est réputé pour sa modularité : il peut ressembler à
+Windows, à macOS, ou à quelque chose d'unique.
+
+#fact-sheet(
+  "KDE Plasma",
+  "Allemagne 🇩🇪",
+  "GPLv2",
+  "Dons",
+  88,
+  [
+    - *Maîtrise des données & Juridiction (3/5) :* Le projet KDE est représenté légalement par
+      l'association à but non lucratif KDE e.V. basée en Allemagne.
+    - *Gouvernance (5/5) :* KDE e.V. est une association à but non lucratif, et n'a donc pas
+      d'actionnaires. Le développement de KDE Plasma est communautaire et transparent. Les décisions
+      sont prises collectivement par la communauté.
+    - *Licence (5/5) :* KDE Plasma est sous licence libre GPLv2. Son code source est accessible
+      publiquement, et la GPL garantie le droit de le modifier et de le redistribuer librement.
+    - *Interopérabilité (5/5) :* KDE Plasma fonctionne sur la plupart des distributions Linux, et
+      sur les distributions BSD. Il repose sur le framewrok graphique Qt, qui offre des API
+      documentées et stables pour le développement d'outils pouvant intéragir avec l'environnement
+      graphique.
+    - *Coût (5/5) :* KDE Plasma est gratuit et vise à le rester. Il est publiquement documenté sous
+      plusieurs formes : manuels, pages sur le wiki KDE userBase, et catégorie dédiée sur le forum
+      de KDE. Le framework grpahique sur lequel repose Plasma, Qt, est documenté et très répandu.
+      Une ESN quelconque doit facilement être capable de développer des widgets spécifiques pour
+      Plasma.
+    - *Pérennité (5/5) :* La communauté KDE est un regroupement international de plusieurs milliers
+      de membres, développant activement leurs différents produits, dont Plasma. Le projet KDE est
+      financé par des dons individuels, ainsi que par le parrainage de plusieurs entreprises telles
+      que Canonical, Google, et SUSE, sans dépendance unique sur un sponsor spécifique. Malgré sa
+      richesse visuelle, Plasma a une consommation de ressources relativement bien optimisée. Il
+      peut rouner sur du matériel ancien. Les versions majeures n'ont plus de LTS depuis la version
+      6, et les versions mineures ne sont maintenues que pendant 4 mois chacune.
+  ],
+  "KDE Plasma est un bon choix en matière de souveraineté européenne, car représenté par une organisation siégeant en Allemagne. Pour la migration, c'est un produit flexible : il est possible de lui donner une apparence visuelle très similaire à Windows 10 ou 11, afin de familiariser rapidement les utilisateur·ice·s. L'un de ses possibles défauts est la multiplicité des options, qui peut perdre un utilisateur s'aventurant profondément dans les menus de configuration. Cet aspect peut être mitigé par la fonctionnalité Kiosk, permettant de verrouiller l'accès à certaines configurations.",
+)
+
+=== Synthèse et Recommandation
+
+#radar_solutions(
+  titre: "Comparatif des environnements de bureau",
+  produits: (
+    (name: "KDE Plasma", value: (3, 5, 5, 5, 5, 3.5), color: "#2ecc71"),
+  ),
+)

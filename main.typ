@@ -9,8 +9,8 @@
   description: [
     Cette étude est un livrable du projet de fin d'études de six étudiants de l'#link(
       "https://ece.fr",
-    )[ECE], sous le pilotage d'#link("https://edf.fr")[EDF], au bénéfice de d'EDF ; sa publication
-    se fait ddans le cadre de ce partenariat.
+    )[ECE], sous le pilotage d'#link("https://edf.fr")[EDF], au bénéfice d'EDF ; sa publication
+    se fait dans le cadre de ce partenariat.
   ],
   authors: (
     "Luca Soler",

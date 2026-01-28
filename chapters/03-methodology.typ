@@ -36,7 +36,7 @@ maîtrise intégrale de l'outil à l'organisation. En garantissant juridiquement
 de modification et de redistribution, il offre une assurance contre l'obsolescence programmée ou
 l'abandon d'un produit par son éditeur grâce à la possibilité de créer une dérivation (@fork). Cette
 capacité à auditer le code et à en maintenir l'évolution en interne ou via un tiers constitue la
-condition sine qua non pour s'affranchir de toute coercition extérieure et choisir ses dépendances
+condition _sine qua non_ pour s'affranchir de toute coercition extérieure et choisir ses dépendances
 sans les subir.
 
 L'évaluation qui suit vise donc à mesurer l'*Autonomie Stratégique* de l'organisation à travers le
@@ -83,11 +83,20 @@ la nature juridique de la licence qui accorde (ou non) les "4 libertés" fondame
 Dans un contexte géopolitique instable, la dépendance technologique constitue un risque critique
 pour les organisations européennes. Inspiré par les travaux du Cigref @cigref2025, du "Cloud
 Sovereignty Framework" @eu_cloud_sov de l'UE, du référentiel SecNumCloud @anssi_secnumcloud de
-l'ANSSI, et aussi majoritairement du travail de l'aDRI qui a créé l'Indice de Résilience Numérique
+l'ANSSI, et aussi majoritairement du travail de l'ADRI qui a créé l'Indice de Résilience Numérique
 (IRN) @irn, nous avons construit l'*Indice d'Autonomie Stratégique (IAS)*.
 
-Cet indice permet de fonder le choix d’alternatives sur des critères mesurables selon six piliers,
-dépassant la simple analyse fonctionnelle ou financière.
+Cependant, une distinction méthodologique fondamentale justifie la création de l'IAS en complément
+de l'IRN. Là où l'IRN agit comme un indicateur *macroscopique* destiné aux Directions Générales
+pour mesurer la vulnérabilité globale de l'organisation (culture du risque, processus, part globale
+des dépenses), l'IAS se positionne comme son pendant *opérationnel et microscopique*.
+
+L'IAS ne note pas l'entreprise, mais la solution technique elle-même. Il constitue le levier
+d'action permettant aux DSI de concrétiser les objectifs de résilience fixés par l'IRN, en descendant
+au niveau de granularité nécessaire pour arbitrer factuellement entre deux logiciels concurrents.
+
+Cet indice permet ainsi de fonder le choix d’alternatives sur des critères mesurables selon six
+piliers, dépassant la simple analyse fonctionnelle ou financière.
 
 Nous avons fait le choix méthodologique d'une échelle discrète, interdisant les notes intermédiaires
 (comme 2 ou 4) lors de l'évaluation unitaire des critères. Ce parti pris répond à trois objectifs

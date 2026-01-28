@@ -114,7 +114,7 @@ extrêmes ou une certification ANSSI deviennent bloquants.
   produits: (
     (
       name: "Microsoft Defender",
-      value: (1, 1, 1, 3, 1, 5),
+      value: (0.7, 0, 1, 3, 3, 3.5),
       color: "rgb(217, 70, 239)",
     ),
     (

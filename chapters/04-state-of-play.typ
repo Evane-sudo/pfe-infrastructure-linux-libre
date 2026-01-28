@@ -21,9 +21,9 @@ Cette configuration matérialise la stratégie de transition vers le modèle *Cl
 l'éditeur.
 
 Le schéma ci-dessous modélise l'architecture en distinguant deux sphères logiques :
-- La zone d’administration : matérialisant l'environnement géré par les administrateur⸱ice⸱s
+- *La zone d’administration* : matérialisant l'environnement géré par les administrateur⸱ice⸱s
   (identité, mécanismes de gouvernance, ...).
-- La zone poste de travail : matérialisant l'environnement numérique manipulé par les
+- *La zone poste de travail* : matérialisant l'environnement numérique manipulé par les
   utilisateur⸱ice⸱s (applications, suite bureautique, collaboration, ...).
 
 #figure(

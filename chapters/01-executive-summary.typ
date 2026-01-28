@@ -59,7 +59,7 @@ piliers :
 == Stratégie de Déploiement : "L'Inversion de la Norme"
 
 La trajectoire de migration étudiée s'appuie sur la sélection des solutions ayant obtenu les
-meilleurs scores d'Indice d'Autonomie Stratégique (IAS) et tire les enseignements des précédents
+meilleurs scores d'IAS et tire les enseignements des précédents
 historiques, qu'il s'agisse des succès (Gendarmerie Nationale) ou des échecs (Ville de Munich).
 
 L'analyse de ces retours d'expérience met en lumière une condition _sine qua non_ de réussite : la
@@ -70,17 +70,17 @@ inébranlable pour légitimer la démarche et surmonter la résistance au change
 Fort de ce soutien, le déploiement opérationnel d'un poste de travail souverain se doit d'écarter
 toute approche brutale au profit d'une stratégie progressive, structurée en quatre phases :
 
-1. Sanctuarisation du socle applicatif commun : Découplage des usages et du système d'exploitation
+1. *Sanctuarisation du socle applicatif commun* : Découplage des usages et du système d'exploitation
   par le déploiement prioritaire des logiciels à haut score IAS (Firefox, Thunderbird,
   LibreOffice/OnlyOffice) sur le parc Windows existant.
 
-2. Validation par la preuve (POC) : Mise en œuvre sur un périmètre volontaire permettant de valider
+2. *Validation par la preuve (POC)* : Mise en œuvre sur un périmètre volontaire permettant de valider
   l'intégration technique du poste souverain.
 
-3. Industrialisation par opportunité : Déploiement du système souverain avec le cycle naturel de
+3. *Industrialisation par opportunité* : Déploiement du système souverain avec le cycle naturel de
   renouvellement du matériel, rendant la transition techniquement fluide et budgétairement neutre.
   Il est toujours possible de demander à conserver un poste Windows.
 
-4. Inversion de la norme : Le poste souverain devient le standard par défaut de l'organisation.
+4. *Inversion de la norme* : Le poste souverain devient le standard par défaut de l'organisation.
   L'attribution d'un poste Windows devient une exception, qui doit être formellement justifiée par
   des impératifs métiers bloquants.

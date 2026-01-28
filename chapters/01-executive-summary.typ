@@ -2,7 +2,8 @@
 
 Cette étude cherche à dresser un état des lieux de la dépendance technologique liée au poste de
 travail Windows et propose une trajectoire de migration vers un environnement souverain, basée sur
-des alternatives éprouvées.
+grille d'analyse évaluant l'autonomie stratégique de l'organisation par rapport aux alternatives
+éprouvées présentes sur le marché.
 
 == Contexte
 
@@ -31,51 +32,52 @@ de sobriété numérique.
 
 == Diagnostic : Le Poste de Travail
 
-L'analyse de l'architecture actuelle du poste de travail Windows, révèle une stratégie d'hybridation
-imposée par l'éditeur Microsoft. Ce verrouillage opère un transfert de maîtrise significatif : les
-identités (Entra ID), les données et les clés de chiffrement échappent progressivement au contrôle
-de l'organisation. L'autonomie stratégique du poste de travail actuel est jugée "fortement
-compromise".
+L'analyse de l'architecture actuelle autour du poste de travail Windows, révèle une stratégie
+d'hybridation imposée par l'éditeur Microsoft. Ce verrouillage opère un transfert de maîtrise
+significatif : les identités, les données et les clés de chiffrement échappent progressivement au
+contrôle de l'organisation. L'autonomie stratégique de l'organisation autour du poste de travail
+Windows actuel est jugée "fortement compromise".
 
 == Méthodologie d'Évaluation
 
-Pour fonder le choix d'alternatives sur des critères mesurables, une méthodologie rigoureuse a été
-construite, nommée *@IAS*. Cet indice permet d'évaluer chaque solution sur 100 points à travers six
-piliers :
+Pour évaluer le choix d'alternatives sur des critères mesurables, une méthodologie rigoureuse a été
+construite, nous l'avons nommée *@IAS*. Cet indice permet d'évaluer chaque solution sur 100 points à
+travers six dimensions/piliers :
 
 1. *AS1 | Maîtrise des données & Juridiction* : Sommes-nous protégés contre l'ingérence d'États
   tiers ? (Analyse de la nationalité, de l'hébergement et du chiffrement).
 2. *AS2 | Gouvernance* : Qui décide du futur de nos outils ? (Structure de l'éditeur, transparence
-  de la roadmap et contrôle de l'actionnariat).
+  de la feuille de route et contrôle de l'actionnariat).
 3. *AS3 | Licence & Ouverture* : Avons-nous le droit de voir, modifier et repartir avec le code ?
-  (Nature de la licence et accessibilité réelle du code source).
+  (Nature de la licence et accessibilité du code source).
 4. *AS4 | Interopérabilité & Réversibilité* : Pouvons-nous changer de solution sans douleur ? (Usage
   de standards ouverts, qualité des API et facilité d'export des données).
-5. *AS5 | Coût & Support* : Maîtrisons-nous la trajectoire financière ? (Modèle de facturation et
-  existence d'un écosystème d'experts indépendant de l'éditeur).
+5. *AS5 | Coût & Support* : Maîtrisons-nous les coûts totaux de la solution ? (Modèle de facturation
+  et existence d'un écosystème d'experts autour de la solution).
 6. *AS6 | Pérennité & Sobriété* : La solution est-elle durable et responsable ? (Dynamisme de la
   communauté, diversité des financements et éco-conception).
 
-== Stratégie de Déploiement : "L'Inversion de la Norme"
+== Stratégie de mise en œuvre
 
 La trajectoire de migration étudiée s'appuie sur la sélection des solutions ayant obtenu les
-meilleurs scores d'IAS et tire les enseignements des précédents
-historiques, qu'il s'agisse des succès (Gendarmerie Nationale) ou des échecs (Ville de Munich).
+meilleurs scores d'@IAS et tire les enseignements des précédents historiques, qu'il s'agisse des
+succès (Gendarmerie Nationale) ou des échecs (Ville de Munich).
 
 L'analyse de ces retours d'expérience met en lumière une condition _sine qua non_ de réussite : la
 nécessité d'un sponsor fort au niveau de la Direction Générale. La migration vers un environnement
-souverain est une transformation culturelle autant que technique ; elle exige un portage politique
+souverain est une transformation culturelle plus que technique ; elle exige un portage politique
 inébranlable pour légitimer la démarche et surmonter la résistance au changement.
 
 Fort de ce soutien, le déploiement opérationnel d'un poste de travail souverain se doit d'écarter
-toute approche brutale au profit d'une stratégie progressive, structurée en quatre phases :
+toute approche brutale au profit d'une stratégie progressive sur le temps long, structurée en quatre
+phases :
 
 1. *Sanctuarisation du socle applicatif commun* : Découplage des usages et du système d'exploitation
   par le déploiement prioritaire des logiciels à haut score IAS (Firefox, Thunderbird,
   LibreOffice/OnlyOffice) sur le parc Windows existant.
 
-2. *Validation par la preuve (POC)* : Mise en œuvre sur un périmètre volontaire permettant de valider
-  l'intégration technique du poste souverain.
+2. *Validation par la preuve (POC)* : Mise en œuvre sur un périmètre volontaire permettant de
+  valider l'intégration technique du poste souverain.
 
 3. *Industrialisation par opportunité* : Déploiement du système souverain avec le cycle naturel de
   renouvellement du matériel, rendant la transition techniquement fluide et budgétairement neutre.

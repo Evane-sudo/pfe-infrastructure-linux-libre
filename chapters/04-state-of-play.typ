@@ -64,7 +64,7 @@ Ce bloc a pour rôle de :
     - *Pérennité (3,5/5)* : Leader mondial financièrement intouchable, mais empreinte écologique
       élevée (service "always-on" mondial).
   ],
-  "Entra ID est le choix de la 'Facilité & Intégration'. Techniquement irréprochable et champion des standards d'authentification. Cependant, son score de souveraineté est critique : confier les clés de l'identité numérique à un acteur soumis à une juridiction extra-européenne expose mécaniquement tout le système d'information.",
+  "Entra ID est est l'outil d'authentification et d'autorisation de Microsoft. Son score IAS est critique, en effet confier les clés chiffrement des identités numérique à un acteur soumis à une juridiction extra-européenne expose tout le système d'information.",
 )
 
 === Gestion de Parc (Maintien en Condition Opérationnelle)
@@ -74,7 +74,33 @@ Ce bloc assure le cycle de vie technique du poste de travail. Il remplit trois f
 - La *configuration* des paramètres du système d'exploitation (stratégies de sécurité, réglages).
 - La *distribution* des mises à jour logicielles et des correctifs de sécurité (Patch Management).
 
-*Windows 11 :* #score-badge(28)
+#fact-sheet(
+  "Windows 11",
+  "USA 🇺🇸",
+  "Propriétaire",
+  "Coût par machine (Abonnement)",
+  8,
+  [
+    - *Données (0,34/5)* : Collecte native et continue de données télémétriques et diagnostiques
+      vers les serveurs de l'éditeur. Soumission au cadre légal américain (FISA, Cloud Act)
+      permettant l'accès aux données par les autorités fédérales.
+    - *Gouvernance (0,34/5)* : Contrôle unilatéral des évolutions par une société cotée. Les mises à
+      jour de fonctionnalités et l'intégration de services tiers (publicité, IA) sont souvent
+      imposées sans consentement explicite de l'utilisateur.
+    - *Licence (0/5)* : Système "Boîte noire" au code source fermé. Interdiction totale d'audit
+      indépendant approfondi, de modification du noyau ou de redistribution d'une version allégée.
+    - *Interopérabilité (2,5/5)* : Écosystème applicatif immense (Win32/.NET) mais non portable,
+      créant une forte captivité (Vendor Lock-in). L'adhérence au matériel via TPM 2.0 renforce le
+      verrouillage technologique.
+    - *Coût (3,67/5)* : Coûts d'acquisition souvent masqués (OEM) ou prévisibles (Volume Licensing).
+      L'écosystème de support est omniprésent, facilitant la maintenance malgré la complexité du
+      système.
+    - *Pérennité (1,5/5)* : Obsolescence matérielle programmée via des prérequis stricts (CPU
+      récents, TPM 2.0) excluant un parc informatique fonctionnel. Consommation élevée de ressources
+      système par rapport aux alternatives légères.
+  ],
+  "Windows est le système d'exploitation bureautique leader sur le marché. Cependant, son adoption impose une télémétrique active, et une dépendance envers les décisions stratégiques de Microsoft, comme pour l'obsolescence de millions de terminaux lors de la bascule vers Windows 11.",
+)
 
 #fact-sheet(
   "Microsoft Intune",
@@ -91,12 +117,12 @@ Ce bloc assure le cycle de vie technique du poste de travail. Il remplit trois f
     - *Interopérabilité (3/5)* : Pilotage par API Graph excellent. Mais réversibilité critique :
       changer de MDM implique souvent la réinitialisation complexe des appareils (Vendor Lock-in
       extrême).
-    - *Coût (3/5)* : Souvent inclus dans les bundles (E3/E5), créant un effet d'aubaine, mais le
-      coût réel est élevé et captif.
+    - *Coût (3/5)* : Modèle de rente, les licences sont souvent incluses dans les bundles (E3/E5)
+      liés aux postes.
     - *Pérennité (3,5/5)* : Solidité financière maximale. Empreinte carbone élevée due à la
       communication constante appareils-cloud.
   ],
-  "Intune est le choix de la 'Convergence'. C'est la solution la plus fluide pour gérer un parc Windows. Cependant, c'est aussi celle qui verrouille le plus le client : la sortie est techniquement douloureuse (réenrôlement des postes) et juridiquement, le parc entier passe sous pavillon américain.",
+  "Intune est la solution centralisée de gestion d'un parc informatique Windows.",
 )
 
 *Analyse :*
@@ -145,7 +171,7 @@ rôle en deux :
     - *Pérennité (3,5/5)* : Pérennité financière absolue. Impact environnemental fort (réplication
       des données et versioning gourmand).
   ],
-  "OneDrive est le choix de la 'Productivité'. Il offre une expérience utilisateur fluide et repose sur des formats de fichiers standards, ce qui limite le verrouillage technique sur la donnée brute. Cependant, la souveraineté juridique est nulle et la dépendance aux fonctionnalités collaboratives (co-édition, liens de partage) crée un frein puissant à la sortie.",
+  "OneDrive est la solution de stockage et partage des données de Microsoft.",
 )
 
 *Analyse :*
@@ -159,16 +185,36 @@ rôle en deux :
 Ce bloc représente la couche de productivité. Son rôle est de mettre à disposition les exécutables
 nécessaires au travail quotidien.
 
-*Suite bureautique Microsoft :* #score-badge(30)
-
-*Analyse :*
-#text(style: "italic")[
-  Dépendance forte au format propriétaire (MSIX/Win32).
-  // Compléter ici avec la note et l'analyse spécifique...
-]
+#fact-sheet(
+  "Suite bureautique Microsoft",
+  "USA 🇺🇸",
+  "Propriétaire",
+  "SaaS (Abonnement)",
+  9,
+  [
+    - *Données (0,67/5)* : Assujettissement de l'éditeur au Cloud Act et FISA. Même en usage local,
+      la télémétrie et l'incitation forte au stockage Cloud (OneDrive) exposent les données aux
+      juridictions américaines.
+    - *Gouvernance (0,34/5)* : Pilotage commercial unilatéral sans droit de regard des utilisateurs.
+      Les choix d'interface et de fonctionnalités sont imposés, parfois au détriment des habitudes
+      de travail établies.
+    - *Licence (0/5)* : Code source fermé et propriétaire. Interdiction stricte de rétro-ingénierie
+      ou de modification, créant une opacité totale sur les mécanismes internes du logiciel.
+    - *Interopérabilité (2,5/5)* : Formats de fichiers (OOXML) techniquement ouverts mais dont la
+      complexité et les spécificités d'implémentation compliquent la compatibilité parfaite avec les
+      suites alternatives. Forte adhérence technique liée aux macros (VBA).
+    - *Coût (3,67/5)* : Bascule progressive vers un modèle locatif (abonnement) augmentant le coût
+      sur le long terme. Le marché du support est néanmoins très concurrentiel et mature.
+    - *Pérennité (2/5)* : Pérennité économique assurée, mais pérennité matérielle faible.
+      L'inflation des besoins en ressources (RAM/Disque) et l'intégration de fonctionnalités IA
+      alourdissent l'empreinte environnementale.
+  ],
+  "La suite bureautique de Microsoft propose une gamme de produits complète pour l'édition de documents, cependant son adoption entérine une dépendance forte aux formats propriétaires (macro VBA).",
+)
 
 === Sécurité
 Ce bloc agit directement sur le poste. Il assure :
+
 - L'*intégrité du système* via le chiffrement du disque (protection contre le vol physique).
 - La *surveillance comportementale* (@EDR) pour détecter et bloquer les processus malveillants en
   temps réel.
@@ -194,15 +240,8 @@ Ce bloc agit directement sur le poste. Il assure :
     - *Pérennité (3,5/5)* : Pérennité financière assurée. Impact écologique notable dû à l'analyse
       cloud intensive (IA/ML).
   ],
-  "Microsoft Defender est le choix de la 'Performance'. Régulièrement classé leader mondial pour sa capacité de détection et sa facilité de gestion. C'est un standard de fait. Cependant, son score de souveraineté est faible : l'analyse des menaces en temps réel implique l'envoi de métadonnées critiques vers une infrastructure sous juridiction américaine.",
+  "Microsoft Defender est l'outil de sécurisation des postes proposé par Microsoft. Son score IAS est faible : l'analyse des menaces en temps réel implique l'envoi de métadonnées critiques vers une infrastructure sous juridiction américaine.",
 )
-
-*Analyse :*
-#text(style: "italic")[
-  L'intégration de Defender crée une "boîte noire" qui exfiltre des métadonnées comportementales
-  vers le cloud de l'éditeur pour analyse.
-  // Compléter ici avec la note et l'analyse spécifique...
-]
 
 === Collaboration
 
@@ -213,14 +252,60 @@ Il agrège :
   (Agenda/Calendrier).
 - *La co-édition* : Capacité à travailler à plusieurs en temps réel sur le même document.
 
+#fact-sheet(
+  "Teams",
+  "USA 🇺🇸",
+  "Propriétaire",
+  "SaaS (Abonnement)",
+  30,
+  [
+    - *Données (0,67/5)* : Soumission aux lois extra-territoriales américaines (FISA, Cloud Act). Le
+      chiffrement est géré par la plateforme, exposant les métadonnées et contenus aux requêtes
+      administratives tierces.
+    - *Gouvernance (0,33/5)* : Stratégie produit décidée unilatéralement par une entité commerciale
+      cotée. Aucune influence des utilisateur⸱ice⸱s sur la roadmap ou la pérennité des
+      fonctionnalités.
+    - *Licence (0/5)* : Architecture fermée et code source inaccessible. Impossibilité d'auditer le
+      fonctionnement interne ou de dupliquer l'infrastructure indépendamment de l'éditeur.
+    - *Interopérabilité (3/5)* : API (Microsoft Graph) étendue permettant de nombreuses
+      intégrations, contrebalancée par une forte complexité d'extraction des données (conversations,
+      wikis) hors de l'écosystème.
+    - *Coût (3/5)* : Modèle de rente, coût par licence.
+    - *Pérennité (2/5)* : Pérennité de l'éditeur assurée. Le client lourd (basé sur
+      Electron/WebView) est gourmand en ressources (RAM/CPU), accélérant l'obsolescence du parc
+      matériel.
+  ],
+  "Teams est une plateforme de messagerie instantanée et de collaboration, cependant son adoption implique une dépendance technologique forte et une exposition à l'extraterritorialité du droit américain.",
+)
+
 *Teams :* #score-badge(30)
 
-*Exchange online :* #score-badge(41)
-
-*Analyse :*
-#text(style: "italic")[
-  //TODO: faire mieux
-]
+#fact-sheet(
+  "Exchange Online",
+  "USA 🇺🇸",
+  "Propriétaire",
+  "SaaS (Abonnement)",
+  41,
+  [
+    - *Données (0,67/5)* : Soumission directe au droit extra-territorial américain (FISA 702, Cloud
+      Act). Le chiffrement est géré par l'éditeur, permettant techniquement l'accès ou l'indexation
+      des contenus hébergés.
+    - *Gouvernance (0,3/5)* : Pilotage centralisé par une société cotée. Les choix d'évolution
+      (roadmap) sont unilatéraux, incluant l'arrêt de protocoles historiques sans validation
+      communautaire.
+    - *Licence (0/5)* Code source inaccessible. Pas de possibilité d'audit de sécurité indépendant,
+      de modification ou de redistribution autonome.
+    - *Interopérabilité (4/5)* : Support étendu des standards de messagerie (SMTP, IMAP) et API
+      complète (Microsoft Graph). L'export complet des données reste néanmoins complexe (formats
+      propriétaires PST).
+    - *Coût (3,67/5)* : Modèle de rente (SaaS) sujet aux évolutions tarifaires. L'écosystème de
+      maintenance est cependant vaste et ouvert, permettant une mise en concurrence des prestataires
+      de support.
+    - *Pérennité (3,67/5)* : Stabilité financière de l'éditeur assurée. La politique de cycle de vie
+      impose des mises à jour régulières des clients et des protocoles de sécurité.
+  ],
+  "Exchange online est une solution de messagerie structurellement inadaptée au traitement de données souveraines en raison de sa juridiction et de son modèle d'hébergement dans le Cloud, où les clés de chiffrements ne sont pas gérés par le client.",
+)
 
 == Évaluation et Conclusion
 

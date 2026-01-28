@@ -96,4 +96,55 @@
       R&D et d'ingénierie industrielle @scibian_debconf @scibian_org.
     ],
   ),
+  (
+    key: "FIM",
+    long: "File Integrity Monitoring",
+    description: [
+      Technologie de surveillance de l'intégrité des fichiers permettant de détecter en temps réel
+      toute modification, création ou suppression non autorisée de fichiers critiques du système.
+      Cette fonctionnalité est une composante essentielle des solutions de sécurité de type @EDR,
+      pour assurer la conformité et détecter les tentatives d'intrusion ou de corruption du système.
+    ],
+  ),
+  (
+    key: "ecs",
+    long: "Elastic Common Schema",
+    description: [
+      Spécification de format de données open source définissant un ensemble commun de champs à
+      utiliser lors du stockage de données de journaux (logs) et de métriques dans Elasticsearch. Ce
+      standard facilite l'interopérabilité et l'analyse croisée des données provenant de sources
+      hétérogènes au sein d'un écosystème de sécurité.
+    ],
+  ),
+  (
+    key: "ml",
+    long: "Machine Learning (Apprentissage Automatique)",
+    description: [
+      Champ d'étude de l'intelligence artificielle qui s'appuie sur des approches mathématiques et
+      statistiques pour permettre aux ordinateurs d'apprendre à partir de données. Dans le contexte
+      des solutions de sécurité comme Elastic Security, ces fonctions avancées sont utilisées pour
+      la détection d'anomalies comportementales, mais font souvent l'objet d'une tarification
+      spécifique.
+    ],
+  ),
+  (
+    key: "opex",
+    long: "Operating Expense (Dépenses d'exploitation)",
+    description: [
+      Charges courantes nécessaires au fonctionnement quotidien d'une organisation. Dans le modèle
+      informatique propriétaire, l'OpEx inclut les abonnements @saas et les rentes de licences
+      logicielles, souvent caractérisés par une absence de levier de négociation et une captivité
+      vis-à-vis de l'éditeur.
+    ],
+  ),
+  (
+    key: "capex",
+    long: "Capital Expenditure (Dépenses d'investissement)",
+    description: [
+      Investissements destinés à créer une valeur durable ou à acquérir des actifs à long terme. La
+      migration vers le logiciel libre permet de transformer une part de l'OpEx en CapEx en
+      investissant dans le capital humain, l'expertise interne et la pérennité du système
+      d'information.
+    ],
+  ),
 )

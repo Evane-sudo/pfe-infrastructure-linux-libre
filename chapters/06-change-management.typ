@@ -9,10 +9,11 @@ opérant un parc GNU/Linux. Nous allons nous concentrer ici sur l'analyse des m�
 sein d'organisations d'envergure, notamment la Gendarmerie nationale
 @libre_a_vous_gendarmerie_nationale, diverses collectivités territoriales françaises, telles que les
 villes de Fontaine, d'Échirolles @passer_au_libre_c_est_changer_de_monde, de Saint-Martin d'Uriage
-@saint_martin_duriage_livre, différentes administrations européennes (Danemark, Allemagne, ...),
-ainsi que la gestion du parc informatique GNU/Linux chez EDF @scibian_debconf. Au-delà de
-l'identification de facteurs clés de succès, cette analyse s'attache spécifiquement à isoler les
-déterminants structurels et humains qui permettent de prémunir le projet contre l'échec.
+@saint_martin_duriage_livre, différentes administrations européennes (Danemark, Allemagne, ...)
+@schleswig_opensource_strategy, ainsi que la gestion du parc informatique GNU/Linux chez EDF
+@scibian_debconf. Au-delà de l'identification de facteurs clés de succès, cette analyse s'attache
+spécifiquement à isoler les déterminants structurels et humains qui permettent de prémunir le projet
+contre l'échec.
 
 @etude_marche_support_interministeriel_poste_linux
 @etude_marche_support_interministeriel_poste_linux_retour_exp
@@ -44,8 +45,8 @@ transfert de charges vers l'investissement intellectuel. Les économies réalis�
 doivent être réinjectées, au moins partiellement, dans l'expertise technique. L'administration d'un
 parc Linux, bien que souvent plus stable et automatisable, requiert des compétences pointues qui
 peuvent être plus onéreuses sur le marché du travail que celles liées aux environnements Microsoft
-standardisés. Le modèle économique bascule donc d'une logique de consommation de produits (OpEx)
-vers une logique de construction de compétences et de maîtrise interne (CapEx).
+standardisés. Le modèle économique bascule donc d'une logique de consommation de produits (@opex)
+vers une logique de construction de compétences et de maîtrise interne (@capex).
 
 === Le piège de la réduction des coûts comme objectif unique
 
@@ -153,7 +154,7 @@ pas nécessairement des utilisateur⸱ice⸱s finaux, mais paradoxalement des é
 passage à un environnement à base de logiciels libres peut être perçu par les administrateur⸱ice⸱s
 système comme une obsolescence de leurs compétences acquises sur les écosystèmes propriétaires,
 générant un sentiment de mise en danger professionnelle. La conduite du changement doit donc
-intégrer un volet Ressources Humaines prioritaire, visant à valoriser la montée en compétence sur
+intégrer un volet "Ressources Humaines" prioritaire, visant à valoriser la montée en compétence sur
 les technologies libres et à adapter les profils de recrutement pour soutenir cette nouvelle
 trajectoire technologique.
 

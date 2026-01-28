@@ -33,7 +33,7 @@ facto de l'Open Source.
     - *Coût (5/5)* : Licence 0€. Modèle économique basé sur le service. @TCO maîtrisé.
     - *Pérennité (4,5/5)* : Communauté massive, releases fréquentes. Risque technologique nul.
   ],
-  "Wazuh représente le choix rationnel pour concilier sécurité avancée et souveraineté. Sa note de 81/100 reflète une adéquation quasi-parfaite, ne concédant des points que sur la nationalité US de l'entité support, risque mitigé par la licence GPLv2 qui sanctuarise le code.",
+  "Wazuh représente le choix rationnel pour concilier sécurité avancée et souveraineté. Sa note de 80/100 reflète une adéquation quasi-parfaite, ne concédant des points que sur la nationalité US de l'entité support, risque mitigé par la licence GPLv2 qui sanctuarise le code.",
 )
 
 === HarfangLab
@@ -55,7 +55,7 @@ faible empreinte en ressource mémoire et CPU.
       libertés logicielles.
     - *Interopérabilité (2,75/5)* : API documentée et connecteurs, mais pas de standards ouverts
       intrinsèques.
-    - *Coût (3/5)* : Licence commerciale récurrente (OPEX). Coût non négligeable comparé au libre.
+    - *Coût (3/5)* : Licence commerciale récurrente (@opex). Coût non négligeable comparé au libre.
     - *Pérennité (3,5/5)* : Entreprise en croissance (Scale-up), mais ne dispose pas de la
       communauté massive d'un projet historique.
   ],
@@ -78,9 +78,9 @@ au XDR.
     - *Gouvernance (1,33/5)* : Société cotée (NYSE). Pressions financières dictant la roadmap.
     - *Licence (2,33/5)* : N'est plus Open Source (OSI). Licence 'Source Available' restrictive sur
       l'usage commercial.
-    - *Interopérabilité (5/5)* : Standard de marché (ECS). Écosystème de connecteurs immense.
-    - *Coût (3/5)* : Modèle complexe. Fonctions avancées (ML) souvent payantes.
-    - *Pérennité (4,5/5)* : Référence mondiale incontournable de la Data.
+    - *Interopérabilité (5/5)* : Standard de marché (@ecs). Écosystème de connecteurs immense.
+    - *Coût (3/5)* : Modèle complexe. Fonctions avancées (@ml) souvent payantes.
+    - *Pérennité (4,5/5)* : Référence mondiale incontournable dans la gestion de données.
   ],
   "Un challenger technique puissant pour l'investigation (Threat Hunting). Toutefois, son statut de société cotée et sa licence non-libre constituent des freins pour l'autonomie stratégique absolue.",
 )
@@ -97,17 +97,17 @@ illustrer l'écart en matière de souveraineté.
     stroke: none,
     table.header([], [*Wazuh*], [*HarfangLab*], [*Elastic*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score IASSN*], score-badge(81), score-badge(58), score-badge(68),
+    [*Score IASSN*], score-badge(80), score-badge(58), score-badge(68),
     [*Licence*], [GPLv2], [Propriétaire], [SSPL],
     [*Point fort*], [Souveraineté], [Performance], [Investigation],
   ),
   caption: [Comparatif synthétique des scores EDR],
 )
 
-*Recommandation :* *Wazuh* est retenu comme la solution cible (Note 81/100). Il offre le meilleur
-compromis entre couverture fonctionnelle (FIM, Réponse active), maîtrise des coûts et indépendance
-technologique. *HarfangLab* (58/100) reste une alternative crédible si des besoins de performance
-extrêmes ou une certification ANSSI deviennent bloquants.
+*Recommandation :* *Wazuh* est retenu comme la solution cible (Note 80/100). Il offre le meilleur
+compromis entre couverture fonctionnelle (@FIM, réponse active), maîtrise des coûts et indépendance
+technologique. *HarfangLab* (58/100) reste une alternative crédible pour des besoins de performance
+ou s'il y a necessité d'une certification ANSSI.
 
 #radar_solutions(
   titre: "Comparatif des solutions EDR",

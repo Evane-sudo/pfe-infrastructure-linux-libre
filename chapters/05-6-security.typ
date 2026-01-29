@@ -97,7 +97,7 @@ illustrer l'écart en matière de souveraineté.
     stroke: none,
     table.header([], [*Wazuh*], [*HarfangLab*], [*Elastic*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score IASSN*], score-badge(80), score-badge(58), score-badge(68),
+    [*Score IASSN*], score-badge(80), score-badge(57.5), score-badge(65),
     [*Licence*], [GPLv2], [Propriétaire], [SSPL],
     [*Point fort*], [Souveraineté], [Performance], [Investigation],
   ),

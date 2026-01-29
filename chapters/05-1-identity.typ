@@ -96,7 +96,7 @@ au prix d’une forte complexité opérationnelle.
     stroke: none,
     table.header([], [*FreeIPA*], [*Samba AD*], [*OpenLDAP*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score IASSN*], score-badge(4.7), score-badge(3.6), score-badge(3.2),
+    [*Score IASSN*], score-badge(76), score-badge(83), score-badge(90),
     [*Licence*], [GPLv3], [GPLv3], [BSD/MIT],
     [*Orientation*], [Linux natif], [Transition AD], [Expertise interne],
   ),

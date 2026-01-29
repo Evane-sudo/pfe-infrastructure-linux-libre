@@ -97,6 +97,48 @@ par son système d'extensions, permettant de modifier son interface.
   "GNOME est le choix du standard industriel, massivement déployé dans l'écosystème Linux. Par défaut, son ergonomie est déroutante pour un·e utilisateur·ice de Windows. Cependant, il existe des extensions, comme \"Dash to Panel\", \"Arc Menu\", ou les extensions de ZorinOS, qui permettent de transformer GNOME pour offrir une expérience proche de celle de Windows. Cela ajoute malgré tout une dépendance sur des extensions tierces qui se doivent d'être maintenues sur le long terme par leurs développeurs, sous peine de problèmes de compatibilité avec les nouvelles versions majeures de GNOME.",
 )
 
+=== Cinnamon
+
+Cinnamon est un environnement de bureau issu d'un fork de GNOME 3. Il a été créé par l'équipe de la
+distribution Linux Mint, avec comme objectif de conserver une ergonomie traditionnelle de bureau,
+comme c'était le cas pour GNOME avant la refonte de son interface.
+
+#fact-sheet(
+  "Cinnamon",
+  "Irlande 🇮🇪",
+  "GPLv2",
+  "Dons",
+  85,
+  [
+    - *Maîtrise des données & Juridiction (3/5) :* Cinnamon est porté par Linux Mint, une communauté
+      ouverte et indépendante, qui perçoit ses dons à travers l'entreprise irlandaise Linux Mint
+      Ltd.
+    - *Gouvernance (4/5) :* Linux Mint est un projet communautaire indépendant, soutenu par des dons
+      perçus à travers Linux Mint Ltd. Le projet n'a pas d'actionnaires. Les développements sont
+      pilotés par les contributeurs du projet, en tenant compte des idées de la communauté.
+    - *Licence (5/5) :* Cinnamon est sous licence libre GPLv2. Son code source est accessible
+      publiquement, et la GPL permet de le modifier et de le redistribuer.
+    - *Interopérabilité (5/5) :* Cinnamon fonctionne sur la plupart des distributions Linux, et
+      aussi sur les distributions BSD. En tant que fork de GNOME, il est construit avec le framework
+      graphique GTK, qui offre des API documentées et stables pour intéragir avec les éléments
+      graphiques.
+    - *Coût (5/5) :* Cinnamon est gratuit et a pour but de le rester. Sa documentation est moins
+      étoffée que celles de GNOME et KDE Plasma, mais elle reste présente et publiquement
+      accessible. Le forum de Linux Mint possède aussi des catégories dédiées à Cinnamon. Moins
+      d'ESN sont spécialisées sur Cinnamon que sur GNOME et Plasma, mais la base technologique reste
+      standard (GTK), et la documentation est présente.
+    - *Pérennité (3,5/5) :* L'équipe de développement de Cinnamon ne comporte qu'une dizaine de
+      membres, mais elle est active et les mises à jour sont régulières. La communauté apport aussi
+      ses contributions au projet. Linux Mint reçoit environ 40 000\$ de dons mensuels de la part de
+      nombreux individus, et de la part de plusieurs organisations via son programme de parrainage,
+      comprenant entre autres Datadog et eukhost, sans dépendance à un donateur spécifique. La
+      consommation de ressources de Cinnamon est relativement faible, mais il existe malgré tout des
+      alternatives encore plus légères. Les nouvelles versions de Cinnamon sont alignées avec celles
+      de Linux Mint, et sont donc maintenues en LTS pendant 3 ans.
+  ],
+  "Cinnamon est choix pragmatique disposant de plusieurs avantages : son ergonomie est proche de celle de Windows, ses menus de configurations sont moins riches et plus épurés que ceux de KDE Plasma, et sa stabilité est exemplaire, plus forte que celle de GNOME et Plasma. Ces avantages sont nuancés par une présence un peu moins prononcée dans l'écosystème Linux, avec une documentation moins étoffée, une équipe de développement plus petite, et des financements moins conséquents.",
+)
+
 === Synthèse et Recommandation
 
 #radar_solutions(
@@ -104,5 +146,6 @@ par son système d'extensions, permettant de modifier son interface.
   produits: (
     (name: "KDE Plasma", value: (3, 5, 5, 5, 5, 3.5), color: "#2ecc71"),
     (name: "GNOME", value: (0, 5, 5, 5, 5, 3), color: "#ff0000"),
+    (name: "Cinnamon", value: (3, 4, 5, 5, 5, 3.5), color: "#3498db"),
   ),
 )

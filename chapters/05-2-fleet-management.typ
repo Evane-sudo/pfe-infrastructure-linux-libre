@@ -413,7 +413,7 @@ d’images disque), avec des fonctionnalités de gestion (inventaire, tâches pl
     stroke: none,
     table.header([], [*iPXE + Preseed*], [*FAI*], [*Foreman*], [*FOG*]),
     table.hline(stroke: 0.5pt + black),
-    [*Score IASSN*], score-badge(4.7), score-badge(4.0), score-badge(3.9), score-badge(4.1),
+    [*Score IASSN*], score-badge(94), score-badge(89), score-badge(86), score-badge(72),
     [*Licence*], [Libre], [GPLv2], [GPLv3], [GPL],
     [*Orientation*],
     [Léger & souverain],

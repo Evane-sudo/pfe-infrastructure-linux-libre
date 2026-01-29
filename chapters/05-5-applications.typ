@@ -139,7 +139,19 @@ comme c'était le cas pour GNOME avant la refonte de son interface.
   "Cinnamon est choix pragmatique disposant de plusieurs avantages : son ergonomie est proche de celle de Windows, ses menus de configurations sont moins riches et plus épurés que ceux de KDE Plasma, et sa stabilité est exemplaire, plus forte que celle de GNOME et Plasma. Ces avantages sont nuancés par une présence un peu moins prononcée dans l'écosystème Linux, avec une documentation moins étoffée, une équipe de développement plus petite, et des financements moins conséquents.",
 )
 
-=== Synthèse et Recommandation
+=== Synthèse et recommandation
+
+*Recommandation :* KDE Plasma est la solution recommandée. Son score IAS est le plus élevé. Côté
+souveraineté, son siège est en Allemagne, sa juridiction est donc européenne. Côté technique, c'est
+l'une des propositions les plus légères et configurables. Plasma peut être configuré nativement pour
+avoir une interface semblable à celle de Windows, ce qui est un point non négligeable dans le
+contexte d'une migration. Si la problématique prioritaire est la stabilité et la possibilité de
+déploiement sans configuration, alors Cinnamon est une bonne alternative. Elle est aussi européenne
+et légère en ressources. Enfin, si la standardisation avec facilité de support entreprise est
+nécessaire, alors GNOME peut être un choix pertinent. Bien que son siège soit américain, sa
+robustesse lui a permis de s'imposer comme la solution la plus répandue dans l'écosystème. Il faudra
+néanmoins prévoir un effort de configuration via des extensions pour adapter son ergonomie aux
+habitudes des utilisateurs venant de Windows.
 
 #radar_solutions(
   titre: "Comparatif des environnements de bureau",

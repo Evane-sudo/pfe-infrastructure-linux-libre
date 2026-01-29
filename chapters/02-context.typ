@@ -8,7 +8,8 @@ Cette étude vise à dresser un état des lieux de la dépendance technologique 
 de travail Windows.
 
 Elle propose ensuite une trajectoire de migration vers un environnement numérique souverain, en
-s'appuyant sur des alternatives éprouvées afin de garantir l'autonomie stratégique de l'organisation.
+s'appuyant sur des alternatives éprouvées afin de garantir l'autonomie stratégique de
+l'organisation.
 
 == Le constat des dépendances
 

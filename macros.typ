@@ -138,7 +138,7 @@
 ) = {
   let axes_fixes = (
     (
-      name: "Maîtrise Données\n& Juridiction",
+      name: "AS1 | Maîtrise Données & Juridiction\n",
       max: 5,
       axisLabel: (
         "show": true,
@@ -147,11 +147,11 @@
         showMaxLabel: true,
       ),
     ),
-    (name: "Gouvernance", max: 5),
-    (name: "Licence & Ouverture", max: 5),
-    (name: "Interopérabilité", max: 5),
-    (name: "Coût & Support", max: 5),
-    (name: "Pérennité & Sobriété", max: 5),
+    (name: "AS2 | Gouvernance", max: 5),
+    (name: "AS3 | Licence & Ouverture", max: 5),
+    (name: "AS4 | Interopérabilité & Réversibilité", max: 5),
+    (name: "AS5 | Coût & Support", max: 5),
+    (name: "AS6 | Pérennité & Sobriété", max: 5),
   )
 
   (
@@ -164,7 +164,7 @@
         radar: (
           indicator: axes_fixes,
           shape: "circle",
-          radius: "60%",
+          radius: "56%",
           splitNumber: 5,
           splitArea: ("show": false),
         ),

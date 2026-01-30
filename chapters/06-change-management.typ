@@ -110,7 +110,7 @@ commun et agnostique sur l'environnement Windows existant. Cette stratégie de d
 être considérée comme une phase préparatoire, mais comme le pivot central de la réduction des
 risques du projet.
 
-L'unanimité des retours d'expérience démontrent que l'adhérence des utilisateur⸱ice⸱s réside
+L'unanimité des retours d'expérience démontrent que l'adhérence des utilisateur⸱rice⸱s réside
 majoritairement dans leurs outils quotidiens - navigateur web, suite bureautique, client de
 messagerie - plutôt que dans le système d'exploitation lui-même. En généralisant proactivement des
 solutions libres, respectant des formats interopérables et multiplateformes telles que Firefox,
@@ -121,7 +121,7 @@ courbe d'apprentissage sur plusieurs années et de traiter les problématiques d
 bureau.
 
 Dès lors, la bascule ultérieure vers GNU/Linux change de nature : elle cesse d'être une rupture
-d'usage pour devenir une opération quasi transparente pour un⸱e utilisateur⸱ice retrouvant
+d'usage pour devenir une opération quasi transparente pour un⸱e utilisateur⸱rice retrouvant
 instantanément ses logiciels de travail habituel. La priorité de la DSI doit donc porter sur la
 standardisation de ce socle applicatif, qui constitue à lui seul le garant de la réversibilité et de
 l'autonomie stratégique, le système d'exploitation n'étant in fine que le vecteur d'exécution de ces
@@ -150,7 +150,7 @@ standard s'impose de lui-même par sa pertinence opérationnelle et non par la c
 == Gestion du capital humain et traitement des résistances
 
 L’analyse des différents retours révèle que la résistance au changement la plus critique ne provient
-pas nécessairement des utilisateur⸱ice⸱s finaux, mais paradoxalement des équipes techniques. Le
+pas nécessairement des utilisateur⸱rice⸱s finaux, mais paradoxalement des équipes techniques. Le
 passage à un environnement à base de logiciels libres peut être perçu par les administrateur⸱ice⸱s
 système comme une obsolescence de leurs compétences acquises sur les écosystèmes propriétaires,
 générant un sentiment de mise en danger professionnelle. La conduite du changement doit donc
@@ -158,7 +158,7 @@ intégrer un volet "Ressources Humaines" prioritaire, visant à valoriser la mon
 les technologies libres et à adapter les profils de recrutement pour soutenir cette nouvelle
 trajectoire technologique.
 
-L’acceptation du changement par les utilisateur⸱ice⸱s finaux ne se décrète pas ; elle se construit
+L’acceptation du changement par les utilisateur⸱rice⸱s finaux ne se décrète pas ; elle se construit
 par une stratégie de marketing interne visant à rendre le nouvel environnement désirable plutôt que
 subi. Les retours d’expérience confirment que l’un des leviers d’adhésion les plus efficaces
 consiste à synchroniser la migration logicielle avec un renouvellement matériel. Cette association
@@ -199,7 +199,7 @@ sur les postes Windows existants en déployant des solutions libres cibles (Fire
 Thunderbird, ...), rendant la bascule définitive du système d'exploitation quasiment transparente,
 permettant de réduire le choc cognitif.
 
-Cette première étape vise à découpler l'environnement de travail de l'utilisateur⸱ice de la couche
+Cette première étape vise à découpler l'environnement de travail de l'utilisateur⸱rice de la couche
 système sous-jacente. Il s'agit de permettre à l'organisation de recouvrer la maîtrise de ses
 données en s'affranchissant des formats de documents propriétaires. En basculant vers des standards
 ouverts, l'organisation neutralise les adhérences techniques (macros, polices, mises en page) qui
@@ -225,7 +225,7 @@ travail GNU/Linux à la réalité diversifiée des métiers de l'organisation. E
 un échantillon représentatif, la DSI est en mesure d'identifier les cas d'usage complexes, les
 incompatibilités logicielles périphériques ou les besoins spécifiques non détectés lors du cadrage
 initial. Cette phase permet de consolider les stratégies de remédiation et de rassurer les futur⸱e⸱s
-utilisateur⸱ice⸱s grâce à l'existence d'une base installée fonctionnelle et visible au sein de
+utilisateur⸱rice⸱s grâce à l'existence d'une base installée fonctionnelle et visible au sein de
 chaque service.
 
 === Industrialisation par opportunité de renouvellement
@@ -234,7 +234,7 @@ L'industrialisation du déploiement ne s'opère pas par une bascule massive, mai
 cycle de vie naturel du matériel informatique. Durant cette période, qui dure généralement quatre
 ans ou plus selon les cycles d'amortissement, chaque renouvellement de poste physique est l'occasion
 de proposer systématiquement la machine sous GNU/Linux. La stratégie repose ici sur l'incitation
-plutôt que la contrainte : l'utilisateur⸱ice conserve la possibilité de refuser et de demander un
+plutôt que la contrainte : l'utilisateur⸱rice conserve la possibilité de refuser et de demander un
 poste Windows, mais l'association de GNU/Linux avec un matériel neuf et performant favorise son
 adoption. Cette approche permet de faire monter la charge progressivement, d'atteindre une
 couverture significative du parc sans heurts, et de mesurer précisément la résistance au changement
@@ -242,7 +242,7 @@ résiduelle.
 
 === Inversion de la norme et gestion des exceptions
 
-La dernière phase intervient lorsque la masse critique d'utilisateur⸱ice⸱s est atteinte et que la
+La dernière phase intervient lorsque la masse critique d'utilisateur⸱rice⸱s est atteinte et que la
 maturité de la solution est avérée. La logique de mise à disposition du poste s'inverse alors pour
 instituer le poste de travail GNU/Linux comme le standard par défaut de l'organisation. Dès lors,
 l'attribution d'un poste Windows ne relève plus d'un choix mais devient une exception qui doit être
@@ -252,7 +252,7 @@ insolubles. Généralement les besoins métiers spécifiques nécessitent un mai
 
 Cette méthode de déploiement progressive permet de migrer la majorité de l'organisation vers un
 environnement GNU/Linux tout en assurant la continuité opérationnelle sans contraindre ni brusquer
-les utilisateur⸱ice⸱s.
+les utilisateur⸱rice⸱s.
 
 == Accessibilité numérique
 
@@ -282,7 +282,7 @@ profit d’un pragmatisme technique garantissant la continuité des opérations.
 reconnaître que certaines applications métiers spécifiques, ne disposent pas d’équivalents libres.
 Pour ces périmètres incompressibles, la DSI peut mettre en œuvre des solutions de virtualisation ou
 d’accès distant (VDI, usage de protocoles RDP via des clients comme Remmina), permettant aux
-utilisateur⸱ice⸱s d’accéder à leurs applications Windows critiques depuis leur environnement
+utilisateur⸱rice⸱s d’accéder à leurs applications Windows critiques depuis leur environnement
 GNU/Linux de manière transparente.
 
 Cette architecture hybride permet de contourner les blocages techniques sans remettre en cause la

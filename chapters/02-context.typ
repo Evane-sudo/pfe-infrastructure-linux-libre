@@ -32,11 +32,12 @@ pour suivre l'évolution logicielle.
 L'usage massif de solutions @saas et cloud expose les données européennes au droit américain. Des
 dispositifs comme le @cloud-act @cloud_act permettent aux autorités américaines d'accéder aux
 données hébergées par leurs entreprises, quelle que soit leur localisation géographique. En effet,
-des incidents récents (comme les sanctions technologiques touchant l'Iran @ostraca_iran, ou les
+des incidents récents (comme les sanctions technologiques touchant l'Iran @ostraca_iran, les
 restrictions d'accès à des services cloud pour certaines institutions internationales
-@next_sanctions_cpi) démontrent que les infrastructures numériques (OS, Cloud, systèmes de paiement)
-peuvent être utilisées comme des leviers de politique étrangère, menaçant la continuité d'activité
-des entités dépendantes.
+@next_sanctions_cpi, ou encore le témoignage édifiant d'un juge de la Cour Pénale Internationale,
+expliquant ce que c'est de vivre sous sanctions américaines @temoignage_juge_cpi) démontrent que les
+infrastructures numériques (OS, Cloud, systèmes de paiement) peuvent être utilisées comme des
+leviers de politique étrangère, menaçant la continuité d'activité des entités dépendantes.
 
 De plus, ce modèle entraîne des coûts récurrents élevés (licences, abonnements) sur lesquels les
 organisations n'ont presque pas de levier de négociation.

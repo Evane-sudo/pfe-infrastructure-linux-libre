@@ -24,7 +24,7 @@ Le schéma ci-dessous modélise l'architecture en distinguant deux sphères logi
 - *La zone d’administration* : matérialisant l'environnement géré par les administrateur⸱ice⸱s
   (identité, mécanismes de gouvernance, ...).
 - *La zone poste de travail* : matérialisant l'environnement numérique manipulé par les
-  utilisateur⸱ice⸱s (applications, suite bureautique, collaboration, ...).
+  utilisateur⸱rice⸱s (applications, suite bureautique, collaboration, ...).
 
 #figure(
   image("../assets/schema-gestion-parc-windows.png", width: auto),
@@ -40,7 +40,7 @@ essentielles s'architecturant autour d'un poste de travail.
 
 Ce bloc a pour rôle de :
 
-- *Authentifier* les utilisateur⸱ice⸱s et les machines.
+- *Authentifier* les utilisateur⸱rice⸱s et les machines.
 - *Autoriser* l'accès aux ressources
 - *Gouverner la donnée* en appliquant des étiquettes de sensibilité qui suivent l'information
   partout où elle transite.
@@ -145,7 +145,7 @@ Il s'agit des services de bas niveau indispensables à la communication.
 
 Ce bloc gère la conservation du patrimoine informationnel. L'architecture actuelle tend à scinder ce
 rôle en deux :
-- Le *stockage personnel synchronisé*, permettant la mobilité de l'utilisateur⸱ice (accès aux
+- Le *stockage personnel synchronisé*, permettant la mobilité de l'utilisateur⸱rice (accès aux
   fichiers depuis n'importe quel terminal).
 - Le *stockage partagé*, structurant les dossiers d'équipe et les archives froides de
   l'organisation.
@@ -263,7 +263,7 @@ Il agrège :
       chiffrement est géré par la plateforme, exposant les métadonnées et contenus aux requêtes
       administratives tierces.
     - *Gouvernance (0,33/5)* : Stratégie produit décidée unilatéralement par une entité commerciale
-      cotée. Aucune influence des utilisateur⸱ice⸱s sur la roadmap ou la pérennité des
+      cotée. Aucune influence des utilisateur⸱rice⸱s sur la roadmap ou la pérennité des
       fonctionnalités.
     - *Licence (0/5)* : Architecture fermée et code source inaccessible. Impossibilité d'auditer le
       fonctionnement interne ou de dupliquer l'infrastructure indépendamment de l'éditeur.
@@ -329,7 +329,7 @@ L’autonomie stratégique du poste de travail actuel est, par conséquent, fort
 Afin de garantir la faisabilité et la pertinence de la recherche d'alternatives, il est nécessaire
 de circonscrire strictement le périmètre du "Poste Bureautique".
 
-L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur⸱ice ou
+L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur⸱rice ou
 nécessaires à la maintenance du terminal :
 - *Système d'exploitation (OS)* : L'environnement d'exécution (remplacement de Windows).
 - *Sécurité du Poste* : Protection résidente (@EDR) et mécanismes de durcissement.

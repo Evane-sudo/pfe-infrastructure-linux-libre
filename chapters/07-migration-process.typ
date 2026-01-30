@@ -7,7 +7,7 @@ ayant obtenu le meilleur score IAS (Indice d'Autonomie Stratégique) dans notre 
 == Socle commun et formats ouverts
 
 La première étape consiste à sanctuariser un socle applicatif commun entre les postes Windows et le
-futur système d'exploitation GNU/Linux. L'objectif est d'habituer les utilisateur⸱ice⸱s à des outils
+futur système d'exploitation GNU/Linux. L'objectif est d'habituer les utilisateur⸱rice⸱s à des outils
 libres, et de basculer les formats de fichiers vers des formats ouverts et interopérables.
 
 En prenant le besoin de classification en termes de confidentialité suivant :
@@ -108,10 +108,10 @@ a migré ses 1 200 collaborateur⸱ice⸱s vers Nextcloud pour garantir sa souve
 ==== Le découplage Frontend / Backend
 
 La stratégie mise en œuvre par le BMWET repose sur une architecture hybride transitoire. L'objectif
-est de dissocier l'interface utilisateur⸱ice (le *Frontend*) de l'infrastructure de stockage des
+est de dissocier l'interface utilisateur⸱rice (le *Frontend*) de l'infrastructure de stockage des
 données (le *Backend*).
 
-Dans cette configuration, les utilisateur⸱ice⸱s conservent initialement leurs interfaces habituelles
+Dans cette configuration, les utilisateur⸱rice⸱s conservent initialement leurs interfaces habituelles
 (Microsoft Outlook, Microsoft Teams) pour limiter la friction cognitive et le besoin de formation
 immédiat. Tandis que le stockage dans le cloud propriétaire (OneDrive, SharePoint) est
 progressivement désactivé et remplacé par Nextcloud, hébergé sur les infrastructures propres de
@@ -120,7 +120,7 @@ l'organisation (On-Premise).
 Cette intégration est rendue possible, par des connecteurs tiers (tels que l'add-in *Sendent*
 @sendent utilisé par le ministère autrichien) qui s'interfacent directement dans les menus
 d'Outlook, de Teams et des applications Microsoft (Word, Powerpoint, ...). Concrètement, lorsqu'un⸱e
-utilisateur⸱ice envoie une pièce jointe volumineuse ou partage un fichier dans une conversation
+utilisateur⸱rice envoie une pièce jointe volumineuse ou partage un fichier dans une conversation
 Teams, le fichier est stocké de manière transparente sur le serveur Nextcloud sécurisé de
 l'organisation, et non sur le cloud public américain.
 
@@ -133,7 +133,7 @@ renforce l'autonomie de l'organisation sans bloquer la production.
 
 Dans le même temps, il est préconisé de déployer une offre de logiciels libres sur les postes de
 travail Windows existants, sans pour autant retirer immédiatement les outils propriétaires
-habituels. Cette stratégie vise à acculturer les utilisateur⸱ice⸱s en douceur, en laissant
+habituels. Cette stratégie vise à acculturer les utilisateur⸱rice⸱s en douceur, en laissant
 temporairement le choix de l'outil.
 
 L'objectif est de démontrer la valeur ajoutée des solutions libres par la preuve et l'usage
@@ -150,7 +150,7 @@ avantages immédiats pour l'agent⸱e :
 - Paramétrage par défaut des moteurs de recherche respectueux de la vie privée.
 - Synchronisation des marque-pages sécurisée.
 
-L'utilisateur⸱ice conserve la liberté d'utiliser Chrome, mais l'expérience "nettoyée" et optimisée
+L'utilisateur⸱rice conserve la liberté d'utiliser Chrome, mais l'expérience "nettoyée" et optimisée
 de Firefox agit comme un levier naturel d'adoption.
 
 ==== Collaboratif
@@ -163,7 +163,7 @@ Il est préconisé de favoriser une transition douce. Comme montré par l'exempl
 de 30.000 boîtes mail, effectué par l'état germanique Schleswig-Holstein @schleswig_email_migration
 le montre, *Mozilla Thunderbird* peut être déployé et configuré par défaut sur les postes Windows.
 Dans un premier temps ce dernier est relié à Exchange Online ce qui permet d'habituer les
-utilisateur⸱ice⸱s à son interface. Une fois la bascule vers une messagerie internalisée, la
+utilisateur⸱rice⸱s à son interface. Une fois la bascule vers une messagerie internalisée, la
 configuration de *Mozilla Thunderbird* sera adaptée afin de pouvoir se connecter de manière
 transparente au nouvel environnement mail.
 
@@ -202,7 +202,7 @@ applicatif étant déjà familier et maîtrisé.
 == Transition au niveau du système d'exploitation
 
 Une fois le découplage entre le système d'exploitation et les logiciels effectué, le socle
-applicatif commun adopté par la majorité des utilisateur⸱ice⸱s, la migration du système
+applicatif commun adopté par la majorité des utilisateur⸱rice⸱s, la migration du système
 d'exploitation peut s'engager.
 
 === Phase 1 : Validation technique (POC)
@@ -232,7 +232,7 @@ inversant ainsi la charge de l'inertie.
 
 Il faut prévoir un utilitaire permettant de migrer les données locales du poste de travail Windows
 vers le poste de travail GNU/Linux. Pour ce qui est des logiciels du socle commun applicatif,
-l'utilisateur⸱ice retrouvera les mêmes outils que sur son poste Windows.
+l'utilisateur⸱rice retrouvera les mêmes outils que sur son poste Windows.
 
 === Phase 4 : Inversion de la norme
 

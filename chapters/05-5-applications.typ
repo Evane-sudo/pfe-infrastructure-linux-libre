@@ -89,12 +89,12 @@ par son système d'extensions, permettant de modifier son interface.
       GNOME étant l'environnement de bureau le plus utilisé dans les distributions Linux
       professionnelles, il est maîtrisé par les ESN.
     - *Pérennité (3/5) :* Le projet GNOME reçoit annuellement des contributions d'environ 1 000
-      contributeurs répartis internationalement. Il est financé par des dons individuels, ainsi que
+      contributeur⸱rice⸱s réparti⸱e⸱s internationalement. Il est financé par des dons individuels, ainsi que
       par plusieurs organisations via son programme d'adhésion au conseil consultatif, comprenant
       entre autres Canonical, Debian, Google, Red Hat, SUSE, sans dépendance unique sur une
       organisation donnée.
   ],
-  "GNOME est le choix du standard industriel, massivement déployé dans l'écosystème Linux. Par défaut, son ergonomie est déroutante pour un·e utilisateur·ice de Windows. Cependant, il existe des extensions, comme \"Dash to Panel\", \"Arc Menu\", ou les extensions de ZorinOS, qui permettent de transformer GNOME pour offrir une expérience proche de celle de Windows. Cela ajoute malgré tout une dépendance sur des extensions tierces qui se doivent d'être maintenues sur le long terme par leurs développeurs, sous peine de problèmes de compatibilité avec les nouvelles versions majeures de GNOME.",
+  "GNOME est le choix du standard industriel, massivement déployé dans l'écosystème Linux. Par défaut, son ergonomie est déroutante pour un·e utilisateur·ice de Windows. Cependant, il existe des extensions, comme \"Dash to Panel\", \"Arc Menu\", ou les extensions de ZorinOS, qui permettent de transformer GNOME pour offrir une expérience proche de celle de Windows. Cela ajoute malgré tout une dépendance sur des extensions tierces qui se doivent d'être maintenues sur le long terme par leurs développeur⸱euse⸱s, sous peine de problèmes de compatibilité avec les nouvelles versions majeures de GNOME.",
 )
 
 === Cinnamon
@@ -151,7 +151,7 @@ et légère en ressources. Enfin, si la standardisation avec facilité de suppor
 nécessaire, alors GNOME peut être un choix pertinent. Bien que son siège soit américain, sa
 robustesse lui a permis de s'imposer comme la solution la plus répandue dans l'écosystème. Il faudra
 néanmoins prévoir un effort de configuration via des extensions pour adapter son ergonomie aux
-habitudes des utilisateurs venant de Windows.
+habitudes des utilisateur⸱rice⸱s venant de Windows.
 
 #radar_solutions(
   titre: "Comparatif des environnements de bureau",

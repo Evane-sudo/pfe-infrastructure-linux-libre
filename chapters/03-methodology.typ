@@ -48,7 +48,7 @@ choix de ses outils numériques afin d'assurer une maîtrise des dépendances cr
 
 === Logiciel Libre, Open Source et Propriétaire
 
-Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisateur⸱ice sur le
+Chaque logiciel est soumis à une licence qui définit le pouvoir de l'utilisateur⸱rice sur le
 logiciel. Si l'accès au code source est une condition _sine qua non_ de l'auditabilité, c'est bien
 la nature juridique de la licence qui accorde (ou non) les "4 libertés" fondamentales.
 // TODO: Reformuler ça c'est pas très clair à la relecture
@@ -386,7 +386,7 @@ six piliers fondamentaux. La grille d'évaluation est trouvable et téléchargea
 
 Il est fondamental de dissocier la note IAS de la qualité intrinsèque d'une solution. L'IAS mesure
 la résilience et l'indépendance, et non la performance fonctionnelle ou l'expérience
-utilisateur⸱ice.
+utilisateur⸱rice.
 
 Une note faible ne signifie pas que le produit est "mauvais" ou inefficace. Elle signale une dette
 de souveraineté.

@@ -287,6 +287,15 @@
   return product
 }
 
+#let ias-pillar-names = (
+  jurisdiction: "Maîtrise Données & juridiction",
+  governance: "Gouvernance",
+  openness: "Licence & ouverture",
+  interoperability: "Interopérabilité & réversibilité",
+  support: "Coût & support",
+  sustainability: "Pérennité & sobriété",
+)
+
 #let ias-details-schema = (
   type: dictionary,
   properties: (
@@ -324,16 +333,11 @@
       #line(length: 100%, stroke: 0.5pt + luma(200))
 
       *Analyse IAS :*
-      #let pillars = product.ias.pillars
-      - *Maîtrise des données & juridiction (#pillars.jurisdiction/#max-ias-pillar-score) :*
-        #details.jurisdiction
-      - *Gouvernance (#pillars.governance/#max-ias-pillar-score) :* #details.governance
-      - *Licence & ouverture (#pillars.openness/#max-ias-pillar-score) :* #details.openness
-      - *Interopérabilité & réversibilité (#pillars.interoperability/#max-ias-pillar-score) :*
-        #details.interoperability
-      - *Coût & support (#pillars.support/#max-ias-pillar-score) :* #details.support
-      - *Pérennité & sobriété (#pillars.sustainability/#max-ias-pillar-score) :*
-        #details.sustainability
+      #for (pillar, name) in ias-pillar-names {
+        [
+          - *#name (#product.ias.pillars.at(pillar)/#max-ias-pillar-score) :* #details.at(pillar)
+        ]
+      }
 
       #v(0.5em)
       #text(style: "italic", analysis)
@@ -355,16 +359,9 @@
   for i in range(products.len()) {
     products.at(i) += (color: colors.at(calc.rem(i, colors.len())))
   }
-
-  let pillar-names = (
-    "Maîtrise Données\n& juridiction",
-    "Gouvernance",
-    "Licence & ouverture",
-    "Interopérabilité & réversibilité",
-    "Coût & support",
-    "Pérennité & sobriété",
-  )
-  let radar-indicator = pillar-names.map(name => (name: name, max: max-ias-pillar-score))
+  let radar-indicator = ias-pillar-names
+    .values()
+    .map(name => (name: name, max: max-ias-pillar-score))
   radar-indicator.at(0) += (
     axisLabel: (
       "show": true,

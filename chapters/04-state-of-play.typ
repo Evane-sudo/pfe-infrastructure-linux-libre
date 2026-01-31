@@ -329,8 +329,8 @@ L’autonomie stratégique du poste de travail actuel est, par conséquent, fort
 Afin de garantir la faisabilité et la pertinence de la recherche d'alternatives, il est nécessaire
 de circonscrire strictement le périmètre du "Poste Bureautique".
 
-L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur⸱rice ou
-nécessaires à la maintenance du terminal :
+L'étude se concentrera sur les composants logiciels en interaction directe avec l'utilisateur⸱rice
+ou nécessaires à la maintenance du terminal :
 - *Système d'exploitation (OS)* : L'environnement d'exécution (remplacement de Windows).
 - *Sécurité du Poste* : Protection résidente (@EDR) et mécanismes de durcissement.
 - *Suite Bureautique* : Traitement de texte, tableur et présentation.

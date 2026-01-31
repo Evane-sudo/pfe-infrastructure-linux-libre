@@ -7,8 +7,8 @@ ayant obtenu le meilleur score IAS (Indice d'Autonomie Stratégique) dans notre 
 == Socle commun et formats ouverts
 
 La première étape consiste à sanctuariser un socle applicatif commun entre les postes Windows et le
-futur système d'exploitation GNU/Linux. L'objectif est d'habituer les utilisateur⸱rice⸱s à des outils
-libres, et de basculer les formats de fichiers vers des formats ouverts et interopérables.
+futur système d'exploitation GNU/Linux. L'objectif est d'habituer les utilisateur⸱rice⸱s à des
+outils libres, et de basculer les formats de fichiers vers des formats ouverts et interopérables.
 
 En prenant le besoin de classification en termes de confidentialité suivant :
 
@@ -111,9 +111,9 @@ La stratégie mise en œuvre par le BMWET repose sur une architecture hybride tr
 est de dissocier l'interface utilisateur⸱rice (le *Frontend*) de l'infrastructure de stockage des
 données (le *Backend*).
 
-Dans cette configuration, les utilisateur⸱rice⸱s conservent initialement leurs interfaces habituelles
-(Microsoft Outlook, Microsoft Teams) pour limiter la friction cognitive et le besoin de formation
-immédiat. Tandis que le stockage dans le cloud propriétaire (OneDrive, SharePoint) est
+Dans cette configuration, les utilisateur⸱rice⸱s conservent initialement leurs interfaces
+habituelles (Microsoft Outlook, Microsoft Teams) pour limiter la friction cognitive et le besoin de
+formation immédiat. Tandis que le stockage dans le cloud propriétaire (OneDrive, SharePoint) est
 progressivement désactivé et remplacé par Nextcloud, hébergé sur les infrastructures propres de
 l'organisation (On-Premise).
 

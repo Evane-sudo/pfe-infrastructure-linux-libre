@@ -16,18 +16,6 @@
   text(fill: primary-color, weight: "bold")[#word]
 }
 
-// Fonctions utilitaires pour le scoring
-#let score-badge(score, color, text-color: white) = box(
-  fill: color,
-  outset: 3pt,
-  radius: 2pt,
-  text(weight: "bold", fill: text-color, size: 0.8em)[#score],
-)
-
-#let critical = score-badge("1/5", rgb("#e74c3c")) // Rouge
-#let medium = score-badge("3/5", rgb("#f39c12")) // Orange
-#let sovereign = score-badge("5/5", rgb("#27ae60")) // Vert
-
 // Définition de fonctions helper pour le style et le calcul de score
 #let score-badge(val) = {
   let color = if val < 50 { rgb("#d32f2f") } else if val < 70 {
@@ -73,15 +61,6 @@
     ],
   )
 }
-
-#let crit_style(color) = (
-  rect.with(
-    fill: color.lighten(80%),
-    stroke: 0.5pt + color,
-    inset: 5pt,
-    radius: 3pt,
-  )
-)
 
 #let score_0 = rgb("#b42b2b") // Rouge
 #let score_1 = rgb("#e67e22") // Orange

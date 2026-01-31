@@ -288,12 +288,12 @@
 }
 
 #let ias-pillar-names = (
-  jurisdiction: "Maîtrise Données & juridiction",
-  governance: "Gouvernance",
-  openness: "Licence & ouverture",
-  interoperability: "Interopérabilité & réversibilité",
-  support: "Coût & support",
-  sustainability: "Pérennité & sobriété",
+  jurisdiction: "AS1 | Maîtrise Données & Juridiction",
+  governance: "AS2 | Gouvernance",
+  openness: "AS3 | Licence & Ouverture",
+  interoperability: "AS4 | Interopérabilité & Réversibilité",
+  support: "AS5 | Coût & Support",
+  sustainability: "AS6 | Pérennité & Sobriété",
 )
 
 #let ias-details-schema = (
@@ -380,7 +380,7 @@
       radar: (
         indicator: radar-indicator,
         shape: "circle",
-        radius: "60%",
+        radius: "56%",
         splitNumber: 5,
         splitArea: ("show": false),
       ),

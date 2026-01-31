@@ -385,7 +385,10 @@ internes compétents familiarisés avec ces distributions. Ubuntu est le choix l
 accusant d'une intégration progressive avec le Snap Store propriétaire, et d'une démarcation plus
 floue entre gouvernance communautaire et gouvernance commerciale.
 
-#products-radar-comparison((debian, opensuse, fedora, ubuntu))
+#products-radar-comparison(
+  (debian, opensuse, fedora, ubuntu),
+  title: "Comparatif des systèmes d'exploitation pour les postes utilisateurs",
+)
 
 == Brique fonctionnelle : Gestion des politiques et configurations du parc
 

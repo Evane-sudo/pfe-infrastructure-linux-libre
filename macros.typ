@@ -239,12 +239,12 @@
 // The maximum score that any IAS pillar can have.
 #let max-ias-pillar-score = 5
 
+// The following two schemas are used in `make-product()` to validate the argument `product`.
 #let ias-score-schema = (
   type: (int, float),
   minimum: 0,
   maximum: max-ias-pillar-score,
 )
-
 #let product-schema = (
   type: dictionary,
   properties: (
@@ -296,6 +296,7 @@
   sustainability: "AS6 | Pérennité & Sobriété",
 )
 
+// The following schema is used in `product-fact-sheet()` to validate the argument `details`.
 #let ias-details-schema = (
   type: dictionary,
   properties: (

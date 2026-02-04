@@ -165,3 +165,240 @@
       + label
   )
 }
+
+// Validates data against a schema. Heavily inspired by JSON-schema (https://json-schema.org/docs).
+// Helps ensuring consistency and avoiding errors that are hard to notice.
+// Example: #{
+//   let schema = (
+//     type: dictionary,
+//     properties: (
+//       answer-to-life: (
+//         type: int,
+//       ),
+//     ),
+//   )
+//   let valid-data = (
+//     answer-to-life: 42,
+//   )
+//   let invalid-data = (
+//     foo: "bar",
+//   )
+//   validate-schema(schema, valid-data) // success
+//   validate-schema(schema, invalid-data) // throws a compilation error
+// }
+#let validate-schema(schema, data) = {
+  // `schema.type` can either be a type or an array of types. We use an if statement to distinguish
+  // between the two cases.
+  if type(schema.type) == type {
+    assert.eq(
+      type(data),
+      schema.type,
+      message: "Schema error: Expected type '"
+        + str(schema.type)
+        + "', but got '"
+        + str(type(data))
+        + "'",
+    )
+  } else {
+    assert(
+      type(data) in schema.type,
+      message: "Schema error: Expected one of types '"
+        + repr(schema.type)
+        + "', but got '"
+        + str(type(data))
+        + "'",
+    )
+  }
+  if schema.type == dictionary {
+    for (key, sub-schema) in schema.properties {
+      assert(key in data, message: "Schema error: Missing required key '" + key + "' in dictionary")
+      validate-schema(sub-schema, data.at(key))
+    }
+  } else if schema.type == int {
+    if "minimum" in schema {
+      assert(
+        data >= schema.minimum,
+        message: "Schema error: Value "
+          + str(data)
+          + " is smaller than minimum "
+          + str(schema.minimum),
+      )
+    }
+    if "maximum" in schema {
+      assert(
+        data <= schema.maximum,
+        message: "Schema error: Value "
+          + str(data)
+          + " is greater than maximum "
+          + str(schema.maximum),
+      )
+    }
+  }
+}
+
+// The maximum score that any IAS pillar can have.
+#let max-ias-pillar-score = 5
+
+// The following two schemas are used in `make-product()` to validate the argument `product`.
+#let ias-score-schema = (
+  type: (int, float),
+  minimum: 0,
+  maximum: max-ias-pillar-score,
+)
+#let product-schema = (
+  type: dictionary,
+  properties: (
+    name: (type: str),
+    vendor: (type: str),
+    origin: (type: str),
+    license: (type: str),
+    business-model: (type: str),
+    ias: (
+      type: dictionary,
+      properties: (
+        pillars: (
+          type: dictionary,
+          properties: (
+            jurisdiction: ias-score-schema,
+            governance: ias-score-schema,
+            openness: ias-score-schema,
+            interoperability: ias-score-schema,
+            support: ias-score-schema,
+            sustainability: ias-score-schema,
+          ),
+        ),
+      ),
+    ),
+  ),
+)
+
+// Computes that global IAS score from each individual IAS pillar score. The argument `ias` must
+// come from an object that has been validated with the function `make-product()`.
+#let ias-global-score(ias) = {
+  let pillar-scores = ias.pillars.values()
+  let percentage = pillar-scores.sum() * 100 / (pillar-scores.len() * max-ias-pillar-score)
+  return calc.round(percentage)
+}
+
+// Validates the schema of a product, then adds properties to it (such as the global IAS score).
+#let make-product(product) = {
+  validate-schema(product-schema, product)
+  product.ias += (score: ias-global-score(product.ias))
+  return product
+}
+
+#let ias-pillar-names = (
+  jurisdiction: "AS1 | Maîtrise Données & Juridiction",
+  governance: "AS2 | Gouvernance",
+  openness: "AS3 | Licence & Ouverture",
+  interoperability: "AS4 | Interopérabilité & Réversibilité",
+  support: "AS5 | Coût & Support",
+  sustainability: "AS6 | Pérennité & Sobriété",
+)
+
+// The following schema is used in `product-fact-sheet()` to validate the argument `details`.
+#let ias-details-schema = (
+  type: dictionary,
+  properties: (
+    jurisdiction: (type: (str, content)),
+    governance: (type: (str, content)),
+    openness: (type: (str, content)),
+    interoperability: (type: (str, content)),
+    support: (type: (str, content)),
+    sustainability: (type: (str, content)),
+  ),
+)
+
+// The argument `product` must have been validated with the function `make-product()`.
+#let product-fact-sheet(product, details: (), analysis: "") = {
+  validate-schema(ias-details-schema, details)
+  block(
+    fill: luma(250),
+    stroke: (left: 4pt + luma(100)),
+    inset: 12pt,
+    width: 100%,
+    below: 2em,
+    [
+      #grid(
+        columns: (1fr, auto),
+        align: (left, right),
+        [#text(fill: primary-color, weight: "bold", size: 12pt, product.name)],
+        score-badge(product.ias.score),
+      )
+
+      *Éditeur :* #product.vendor \
+      *Origine :* #product.origin \
+      *Licence :* #product.license \
+      *Modèle Économique :* #product.business-model
+
+      #line(length: 100%, stroke: 0.5pt + luma(200))
+
+      *Analyse IAS :*
+      #for (pillar, name) in ias-pillar-names {
+        [
+          - *#name (#product.ias.pillars.at(pillar)/#max-ias-pillar-score) :* #details.at(pillar)
+        ]
+      }
+
+      #v(0.5em)
+      #text(style: "italic", analysis)
+    ],
+  )
+}
+
+// The elements of the argument `products` must have been validated with the function
+// `make-product()`.
+#let products-radar-comparison(products, title: "Comparatif des solutions") = {
+  // We start by sorting products by descending IAS score. We do this because the higher a product's
+  // score, the larger its canvas will be on the radar chart. We want to render bigger canvas first,
+  // and overlay the smaller ones on top, because it looks better in terms of color.
+  products = products.sorted(key: p => p.ias.score, by: (l, r) => l >= r)
+
+  // We assign a color to each product. If there are more products than available colors, multiple
+  // products will end up with the same color.
+  //              green      blue       red        purple
+  let colors = ("#00AC31", "#1F96FF", "#F04C54", "#B06BC7")
+  for i in range(products.len()) {
+    products.at(i) += (color: colors.at(calc.rem(i, colors.len())))
+  }
+
+  let radar-indicator = ias-pillar-names
+    .values()
+    .map(name => (name: name, max: max-ias-pillar-score))
+  radar-indicator.at(0) += (
+    axisLabel: (
+      "show": true,
+      fontSize: 10,
+    ),
+  )
+
+  figure(
+    caption: title,
+    gap: 0em,
+    echarm.render(width: 100%, height: 400pt, options: (
+      legend: (
+        top: "0%",
+        data: products.map(p => p.name),
+      ),
+      radar: (
+        indicator: radar-indicator,
+        shape: "circle",
+        radius: "56%",
+        splitNumber: max-ias-pillar-score,
+        splitArea: ("show": false),
+      ),
+      series: (
+        (
+          type: "radar",
+          symbol: "none",
+          data: products.map(p => (
+            name: p.name,
+            value: p.ias.pillars.values(),
+            itemStyle: (color: p.color),
+            areaStyle: (opacity: 0.2, color: p.color),
+          )),
+        )
+      ),
+    )),
+  )
+}

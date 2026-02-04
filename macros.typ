@@ -369,12 +369,12 @@
     axisLabel: (
       "show": true,
       fontSize: 10,
-      color: "#333333",
-      showMaxLabel: true,
     ),
   )
 
   figure(
+    caption: title,
+    gap: 0em,
     echarm.render(width: 100%, height: 400pt, options: (
       legend: (
         top: "0%",
@@ -384,7 +384,7 @@
         indicator: radar-indicator,
         shape: "circle",
         radius: "56%",
-        splitNumber: 5,
+        splitNumber: max-ias-pillar-score,
         splitArea: ("show": false),
       ),
       series: (
@@ -400,6 +400,5 @@
         )
       ),
     )),
-    caption: title,
   )
 }

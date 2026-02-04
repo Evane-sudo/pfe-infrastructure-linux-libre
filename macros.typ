@@ -356,10 +356,12 @@
 
   // We assign a color to each product. If there are more products than available colors, multiple
   // products will end up with the same color.
-  let colors = ("#2ecc71", "#ff0000", "#3498db", "#d946ef")
+  //              green      blue       red        purple
+  let colors = ("#00AC31", "#1F96FF", "#F04C54", "#B06BC7")
   for i in range(products.len()) {
     products.at(i) += (color: colors.at(calc.rem(i, colors.len())))
   }
+
   let radar-indicator = ias-pillar-names
     .values()
     .map(name => (name: name, max: max-ias-pillar-score))
